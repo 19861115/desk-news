@@ -1,77 +1,277 @@
 {
-  "updatedAt": "2026-11-27T11:45:34.404Z",
+  "updatedAt": "2026-11-29T23:00:51.915Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 老舗レンタルサーバ「ロリポップ！」に不正アクセス　平文保存のパスワード約12万件など流出",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003538/",
+      "pubDate": "2026-11-29T22:16:28.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "秋篠宮さま 皇族の定年制に言及",
+      "link": "https://news.yahoo.co.jp/pickup/6604485?source=rss",
+      "pubDate": "2026-11-29T22:10:29.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 7月のパッチ適用済みvCenterが破られた　公表前から悪用された認証回避脆弱性、侵入経路は",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/27/news036.html",
+      "pubDate": "2026-11-29T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 月1000件の請求書を1人で承認……「気付けば半日経過」　長谷工コーポレーション、経理の属人化をどう解消した？",
+      "link": "https://www.itmedia.co.jp/business/articles/2611/30/news009.html",
+      "pubDate": "2026-11-29T22:00:00.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "文科相「辞任すべきだ」63% 毎日",
+      "link": "https://news.yahoo.co.jp/pickup/6604483?source=rss",
+      "pubDate": "2026-11-29T21:56:46.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "空港で邦人転落死 マレーシア報道",
+      "link": "https://news.yahoo.co.jp/pickup/6604482?source=rss",
+      "pubDate": "2026-11-29T21:40:13.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] “あの大規模障害”の教訓はどう生かされたか？　Microsoftが進めるWindowsのセキュリティ基準引き上げとOS保護の取り組み",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news041.html",
+      "pubDate": "2026-11-29T21:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] MIXI、部長の年収下限を「840万→1260万円」に引き上げ　「管理職は大変そう……」を払拭できるか？",
+      "link": "https://www.itmedia.co.jp/business/articles/2611/30/news011.html",
+      "pubDate": "2026-11-29T20:30:00.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "政府 国内間通信監視へ検討本格化",
+      "link": "https://news.yahoo.co.jp/pickup/6604474?source=rss",
+      "pubDate": "2026-11-29T13:52:09.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "ゼロデイ攻撃 AI悪用で拡大恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6604473?source=rss",
+      "pubDate": "2026-11-29T13:42:25.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "「ダークパターン」手口 識者指摘",
+      "link": "https://news.yahoo.co.jp/pickup/6604470?source=rss",
+      "pubDate": "2026-11-29T13:26:06.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
-      "title": "新種のクラゲ 不老不死能力持つ?",
-      "link": "https://news.yahoo.co.jp/pickup/6604231?source=rss",
-      "pubDate": "2026-11-27T11:18:38.000Z"
+      "title": "卵巣がん判明 結婚式はキャンセル",
+      "link": "https://news.yahoo.co.jp/pickup/6604469?source=rss",
+      "pubDate": "2026-11-29T13:22:59.000Z"
     },
     {
-      "category": "国内",
+      "category": "科学",
       "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "ふるさと納税仲介料上限 政府検討",
-      "link": "https://news.yahoo.co.jp/pickup/6604225?source=rss",
-      "pubDate": "2026-11-27T10:41:27.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "防衛省がAI活用新指針 3つの課題",
-      "link": "https://news.yahoo.co.jp/pickup/6604211?source=rss",
-      "pubDate": "2026-11-27T10:33:40.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "神崎武法さん死去 語ったCM内幕",
-      "link": "https://news.yahoo.co.jp/pickup/6604224?source=rss",
-      "pubDate": "2026-11-27T10:32:28.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ブラックフライデーで安く買えるGalaxy製品は？　S26 UltraやZ Fold8 Ultra、Galaxy Tabの注目モデルと選び方",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news091.html",
-      "pubDate": "2026-11-27T10:15:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 12GBメモリ＋7000mAhバッテリー搭載「motorola edge 70 fusion」が13％オフの6万2820円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news090.html",
-      "pubDate": "2026-11-27T09:51:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ブラックフライデーで安くなっているApple製品まとめ　iPhone Airは23％オフの14万5900円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news087.html",
-      "pubDate": "2026-11-27T09:40:00.000Z"
+      "badgeClass": "badge-science",
+      "title": "ヒョウ死ぬ 同居したオスが首かみ",
+      "link": "https://news.yahoo.co.jp/pickup/6604471?source=rss",
+      "pubDate": "2026-11-29T13:19:26.000Z"
     },
     {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
-      "title": "GMO サイバー攻撃防ぐ構想発表",
-      "link": "https://news.yahoo.co.jp/pickup/6604216?source=rss",
-      "pubDate": "2026-11-27T09:37:15.000Z"
+      "title": "首相会見の分析記事 朝日公開停止",
+      "link": "https://news.yahoo.co.jp/pickup/6604462?source=rss",
+      "pubDate": "2026-11-29T12:19:03.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 7000mAhバッテリー搭載の「OPPO Reno15 A（8GB＋128GB）」が19％オフの5万2633円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news088.html",
-      "pubDate": "2026-11-27T09:37:00.000Z"
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "スペイン総選挙 争点は住宅問題",
+      "link": "https://news.yahoo.co.jp/pickup/6604456?source=rss",
+      "pubDate": "2026-11-29T11:42:38.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "「米頼み」の安全保障 各国で変化",
+      "link": "https://news.yahoo.co.jp/pickup/6604455?source=rss",
+      "pubDate": "2026-11-29T11:38:25.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "内閣不支持率が支持率を逆転 毎日",
+      "link": "https://news.yahoo.co.jp/pickup/6604454?source=rss",
+      "pubDate": "2026-11-29T11:36:02.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "息子と血縁ないとわかり 頭真っ白",
+      "link": "https://news.yahoo.co.jp/pickup/6604448?source=rss",
+      "pubDate": "2026-11-29T11:04:03.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "32歳で失語症 再就職後も続く苦悩",
+      "link": "https://news.yahoo.co.jp/pickup/6604447?source=rss",
+      "pubDate": "2026-11-29T10:56:03.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "抜歯手術受けたアザラシ 元気な姿",
+      "link": "https://news.yahoo.co.jp/pickup/6604445?source=rss",
+      "pubDate": "2026-11-29T10:28:46.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "焼肉店の倒産が高止まり 逆風続く",
+      "link": "https://news.yahoo.co.jp/pickup/6604438?source=rss",
+      "pubDate": "2026-11-29T09:17:14.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "SNS規制の豪 年齢確認が機能せず",
+      "link": "https://news.yahoo.co.jp/pickup/6604431?source=rss",
+      "pubDate": "2026-11-29T08:30:44.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "東京コミコン謝罪 手数料過剰請求",
+      "link": "https://news.yahoo.co.jp/pickup/6604427?source=rss",
+      "pubDate": "2026-11-29T07:56:33.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "「ドパ親」自覚 スマホ離れられず",
+      "link": "https://news.yahoo.co.jp/pickup/6604419?source=rss",
+      "pubDate": "2026-11-29T07:23:05.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "TOTO 半導体ビジネスで急成長",
+      "link": "https://news.yahoo.co.jp/pickup/6604401?source=rss",
+      "pubDate": "2026-11-29T04:59:58.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
+      "pubDate": "2026-11-29T04:52:22.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」と「XF50-140mmF2.8 R LM OIS WR II」のリーク画像（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/x-t6xf50-140mmf28-r-lm-ois-wr.html",
+      "pubDate": "2026-11-29T03:53:50.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "中国 台湾選挙の結果受けて声明",
+      "link": "https://news.yahoo.co.jp/pickup/6604392?source=rss",
+      "pubDate": "2026-11-29T03:25:56.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "中国のぽっちゃりヒョウ 減量中止",
+      "link": "https://news.yahoo.co.jp/pickup/6604390?source=rss",
+      "pubDate": "2026-11-29T03:13:14.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "小2から株式投資 金融教育に関心",
+      "link": "https://news.yahoo.co.jp/pickup/6604380?source=rss",
+      "pubDate": "2026-11-29T01:52:18.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "マッチョ積極採用 介護業界で挑戦",
+      "link": "https://news.yahoo.co.jp/pickup/6604377?source=rss",
+      "pubDate": "2026-11-29T01:21:56.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "自治体ネット安全強化 実証実験へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604362?source=rss",
+      "pubDate": "2026-11-28T23:15:19.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」のスペックや価格に関する情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/x-t6-11.html",
+      "pubDate": "2026-11-28T08:07:16.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが1月にハイエンドカメラ（α7SIV？）を発表するのは確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/1-46.html",
+      "pubDate": "2026-11-28T02:13:37.000Z"
     },
     {
       "category": "デジカメinfo",
@@ -80,206 +280,6 @@
       "title": "ニコン「D850」の生産終了が販売店に通知（デジカメinfo）",
       "link": "https://digicame-info.com/2026/11/d850-20.html",
       "pubDate": "2026-11-27T09:35:02.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 光学10倍超望遠や2億画素カメラ搭載の「OPPO Find X9 Ultra」が24％オフの20万9800円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/27/news086.html",
-      "pubDate": "2026-11-27T09:31:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "問責案否決 重く受け止めると関氏",
-      "link": "https://news.yahoo.co.jp/pickup/6604220?source=rss",
-      "pubDate": "2026-11-27T09:29:53.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "文科相の問責決議案 紙一重の否決",
-      "link": "https://news.yahoo.co.jp/pickup/6604218?source=rss",
-      "pubDate": "2026-11-27T09:13:14.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "マイナアプリ 旧Ver.に脆弱性",
-      "link": "https://news.yahoo.co.jp/pickup/6604215?source=rss",
-      "pubDate": "2026-11-27T09:12:52.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "韓国の入試不正 前年より69.9%増",
-      "link": "https://news.yahoo.co.jp/pickup/6604213?source=rss",
-      "pubDate": "2026-11-27T09:09:00.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "露指示とされる破壊工作 欧州激化",
-      "link": "https://news.yahoo.co.jp/pickup/6604208?source=rss",
-      "pubDate": "2026-11-27T08:37:30.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "「負動産」有料引き取り広がる",
-      "link": "https://news.yahoo.co.jp/pickup/6604200?source=rss",
-      "pubDate": "2026-11-27T07:49:09.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "タイ邦人殺害19年 来年11月時効",
-      "link": "https://news.yahoo.co.jp/pickup/6604195?source=rss",
-      "pubDate": "2026-11-27T07:31:46.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "熊本ふっこう応援割 第2弾実施へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604192?source=rss",
-      "pubDate": "2026-11-27T06:53:26.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "新INFOBAR 日本の若者に刺さるか",
-      "link": "https://news.yahoo.co.jp/pickup/6604193?source=rss",
-      "pubDate": "2026-11-27T06:51:08.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "インド最大野党 メタと政府を提訴",
-      "link": "https://news.yahoo.co.jp/pickup/6604190?source=rss",
-      "pubDate": "2026-11-27T06:23:19.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "AIの果実を国民へ 米台韓で動き",
-      "link": "https://news.yahoo.co.jp/pickup/6604165?source=rss",
-      "pubDate": "2026-11-27T04:24:22.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ライカが12月3日に「Q3 43モノクローム」を発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/123q3-43.html",
-      "pubDate": "2026-11-27T03:26:49.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "マック 休止の新チキン商品再開へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604171?source=rss",
-      "pubDate": "2026-11-27T03:20:40.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "「バブみ」メイク 下まぶたがキモ",
-      "link": "https://news.yahoo.co.jp/pickup/6604169?source=rss",
-      "pubDate": "2026-11-27T03:12:58.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」はIBISの性能が8段分に改善される？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6ibis8.html",
-      "pubDate": "2026-11-27T02:18:54.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "絶滅危惧種ペンギン 人工授精成功",
-      "link": "https://news.yahoo.co.jp/pickup/6604156?source=rss",
-      "pubDate": "2026-11-27T01:17:35.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "JAXA 日本人宇宙飛行士を募集へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604153?source=rss",
-      "pubDate": "2026-11-27T00:52:49.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "「ひとり情シス」役場職員の不安",
-      "link": "https://news.yahoo.co.jp/pickup/6604146?source=rss",
-      "pubDate": "2026-11-26T23:57:20.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "国内絶滅危惧のラン 新たな自生地",
-      "link": "https://news.yahoo.co.jp/pickup/6604144?source=rss",
-      "pubDate": "2026-11-26T23:57:11.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "実刑判決 AIとの会話履歴が証拠に",
-      "link": "https://news.yahoo.co.jp/pickup/6604140?source=rss",
-      "pubDate": "2026-11-26T23:28:06.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ロシア 高市氏との首脳対話認める",
-      "link": "https://news.yahoo.co.jp/pickup/6604138?source=rss",
-      "pubDate": "2026-11-26T23:17:23.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "介護やケア 長女に頼った母の後悔",
-      "link": "https://news.yahoo.co.jp/pickup/6604104?source=rss",
-      "pubDate": "2026-11-26T11:10:56.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが12月1日に何らかの発表を行う？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/121-4.html",
-      "pubDate": "2026-11-26T03:55:15.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「XF50-140mmF2.8II」は小型化されるが引き続きインナーズームを採用？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii.html",
-      "pubDate": "2026-11-26T03:10:53.000Z"
     }
   ]
 }
