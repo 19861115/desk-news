@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:30:44.271Z",
+  "updatedAt": "2026-11-29T23:45:34.066Z",
   "items": [
     {
       "category": "国内",
@@ -16,6 +16,14 @@
       "title": "スペイン総選挙 左派政権が敗北",
       "link": "https://news.yahoo.co.jp/pickup/6604496?source=rss",
       "pubDate": "2026-11-29T23:16:48.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「日経ID」ユーザー情報539万件流出　「KARTE」への不正アクセスで",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
+      "pubDate": "2026-11-29T23:13:17.000Z"
     },
     {
       "category": "国際",
@@ -37,6 +45,30 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] PHP脆弱性“再来”で考える　個人情報の流出が止まらない「根本的原因」",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news008.html",
+      "pubDate": "2026-11-29T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 「もう逃げられない」と国税庁OB　AIで「税務調査」の“打率“アップ、“ごまかし“利かない中、企業は何を見直すべき？",
+      "link": "https://www.itmedia.co.jp/business/articles/2611/30/news024.html",
+      "pubDate": "2026-11-29T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 日本の大企業の95％、「デジタル主権」の課題を経験　IBM調査が明かす「過信ギャップ」の中身",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news026.html",
+      "pubDate": "2026-11-29T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
       "title": "[ITmedia News] 老舗レンタルサーバ「ロリポップ！」に不正アクセス　平文保存のパスワード約12万件など流出",
       "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003538/",
       "pubDate": "2026-11-29T22:47:37.000Z"
@@ -48,22 +80,6 @@
       "title": "秋篠宮さま 皇族の定年制に言及",
       "link": "https://news.yahoo.co.jp/pickup/6604485?source=rss",
       "pubDate": "2026-11-29T22:10:29.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 7月のパッチ適用済みvCenterが破られた　公表前から悪用された認証回避脆弱性、侵入経路は",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/27/news036.html",
-      "pubDate": "2026-11-29T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 月1000件の請求書を1人で承認……「気付けば半日経過」　長谷工コーポレーション、経理の属人化をどう解消した？",
-      "link": "https://www.itmedia.co.jp/business/articles/2611/30/news009.html",
-      "pubDate": "2026-11-29T22:00:00.000Z"
     },
     {
       "category": "国内",
@@ -80,22 +96,6 @@
       "title": "空港で邦人転落死 マレーシア報道",
       "link": "https://news.yahoo.co.jp/pickup/6604482?source=rss",
       "pubDate": "2026-11-29T21:40:13.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] “あの大規模障害”の教訓はどう生かされたか？　Microsoftが進めるWindowsのセキュリティ基準引き上げとOS保護の取り組み",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news041.html",
-      "pubDate": "2026-11-29T21:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] MIXI、部長の年収下限を「840万→1260万円」に引き上げ　「管理職は大変そう……」を払拭できるか？",
-      "link": "https://www.itmedia.co.jp/business/articles/2611/30/news011.html",
-      "pubDate": "2026-11-29T20:30:00.000Z"
     },
     {
       "category": "国内",
@@ -210,6 +210,22 @@
       "pubDate": "2026-11-29T04:59:58.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
+      "pubDate": "2026-11-29T04:52:22.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」と「XF50-140mmF2.8 R LM OIS WR II」のリーク画像（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/x-t6xf50-140mmf28-r-lm-ois-wr.html",
+      "pubDate": "2026-11-29T03:53:50.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +256,30 @@
       "title": "自治体ネット安全強化 実証実験へ",
       "link": "https://news.yahoo.co.jp/pickup/6604362?source=rss",
       "pubDate": "2026-11-28T23:15:19.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」のスペックや価格に関する情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/x-t6-11.html",
+      "pubDate": "2026-11-28T08:07:16.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが1月にハイエンドカメラ（α7SIV？）を発表するのは確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/1-46.html",
+      "pubDate": "2026-11-28T02:13:37.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコン「D850」の生産終了が販売店に通知（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/d850-20.html",
+      "pubDate": "2026-11-27T09:35:02.000Z"
     }
   ]
 }
