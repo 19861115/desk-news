@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-29T23:15:32.774Z",
+  "updatedAt": "2026-11-29T23:30:44.271Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "「ぶつかり族」4人に1人遭遇 調査",
+      "link": "https://news.yahoo.co.jp/pickup/6604497?source=rss",
+      "pubDate": "2026-11-29T23:22:54.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "スペイン総選挙 左派政権が敗北",
+      "link": "https://news.yahoo.co.jp/pickup/6604496?source=rss",
+      "pubDate": "2026-11-29T23:16:48.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -133,25 +149,9 @@
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
-      "title": "スペイン総選挙 争点は住宅問題",
-      "link": "https://news.yahoo.co.jp/pickup/6604456?source=rss",
-      "pubDate": "2026-11-29T11:42:38.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
       "title": "「米頼み」の安全保障 各国で変化",
       "link": "https://news.yahoo.co.jp/pickup/6604455?source=rss",
       "pubDate": "2026-11-29T11:38:25.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "内閣不支持率が支持率を逆転 毎日",
-      "link": "https://news.yahoo.co.jp/pickup/6604454?source=rss",
-      "pubDate": "2026-11-29T11:36:02.000Z"
     },
     {
       "category": "科学",
@@ -210,22 +210,6 @@
       "pubDate": "2026-11-29T04:59:58.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
-      "pubDate": "2026-11-29T04:52:22.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」と「XF50-140mmF2.8 R LM OIS WR II」のリーク画像（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6xf50-140mmf28-r-lm-ois-wr.html",
-      "pubDate": "2026-11-29T03:53:50.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -256,30 +240,6 @@
       "title": "自治体ネット安全強化 実証実験へ",
       "link": "https://news.yahoo.co.jp/pickup/6604362?source=rss",
       "pubDate": "2026-11-28T23:15:19.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」のスペックや価格に関する情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6-11.html",
-      "pubDate": "2026-11-28T08:07:16.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが1月にハイエンドカメラ（α7SIV？）を発表するのは確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/1-46.html",
-      "pubDate": "2026-11-28T02:13:37.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「D850」の生産終了が販売店に通知（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/d850-20.html",
-      "pubDate": "2026-11-27T09:35:02.000Z"
     }
   ]
 }
