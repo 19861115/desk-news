@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:30:44.441Z",
+  "updatedAt": "2026-11-30T00:45:33.811Z",
   "items": [
     {
       "category": "国際",
@@ -16,6 +16,14 @@
       "title": "昭和HD 会社更生手続き開始決定",
       "link": "https://news.yahoo.co.jp/pickup/6604503?source=rss",
       "pubDate": "2026-11-30T00:03:18.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
+      "pubDate": "2026-11-30T00:00:00.000Z"
     },
     {
       "category": "IT",
@@ -96,14 +104,6 @@
       "title": "[ITmedia エンタープライズ] 日本の大企業の95％、「デジタル主権」の課題を経験　IBM調査が明かす「過信ギャップ」の中身",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news026.html",
       "pubDate": "2026-11-29T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 老舗レンタルサーバ「ロリポップ！」に不正アクセス　平文保存のパスワード約12万件など流出",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003538/",
-      "pubDate": "2026-11-29T22:47:37.000Z"
     },
     {
       "category": "国内",
