@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-11-30T07:00:52.013Z",
+  "updatedAt": "2026-11-30T07:15:34.749Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "プルデンシャル 業務改善計画提出",
+      "link": "https://news.yahoo.co.jp/pickup/6604557?source=rss",
+      "pubDate": "2026-11-30T07:13:06.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "タクシー カスハラ「降りて」可に",
+      "link": "https://news.yahoo.co.jp/pickup/6604555?source=rss",
+      "pubDate": "2026-11-30T07:11:39.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 老舗ゲーム「チョコットランド」不正アクセスで終了前倒し　メンテ明けないまま20年の歴史に幕",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003561/",
+      "pubDate": "2026-11-30T06:41:17.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] オプテージ、050通話アプリ「LaLa Call」を2027年11月30日に終了　部材費や人件費の高騰で",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news069.html",
+      "pubDate": "2026-11-30T06:27:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -40,22 +72,6 @@
       "title": "[ITmedia Mobile] ミッドレンジ「motorola edge 60 pro（12GB＋256GB）」が29％オフの5万6520円に",
       "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news067.html",
       "pubDate": "2026-11-30T05:47:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 米国営業「数千ドル使ってほぼ成果なし」だった製麺会社　突破口はまさかの“全米ラーメン店デジタルマップ”",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003493/",
-      "pubDate": "2026-11-30T05:45:38.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 手持ちのPCを“NAS化”できるUSB外付けデバイス「FanX NAS Drive X3」　Makuakeでプロジェクトを開始",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news066.html",
-      "pubDate": "2026-11-30T05:35:00.000Z"
     },
     {
       "category": "経済",
@@ -120,22 +136,6 @@
       "title": "家族系YouTuber物議 問題の本質",
       "link": "https://news.yahoo.co.jp/pickup/6604526?source=rss",
       "pubDate": "2026-11-30T02:47:52.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "iDeCoの掛け金上限 12月から拡大",
-      "link": "https://news.yahoo.co.jp/pickup/6604521?source=rss",
-      "pubDate": "2026-11-30T02:23:29.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "TDS インディ・ジョーンズが再開",
-      "link": "https://news.yahoo.co.jp/pickup/6604523?source=rss",
-      "pubDate": "2026-11-30T02:14:07.000Z"
     },
     {
       "category": "国内",
