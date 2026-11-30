@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-30T07:15:34.749Z",
+  "updatedAt": "2026-11-30T07:30:45.690Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "開明墨汁が事業終了へ 感謝の声",
+      "link": "https://news.yahoo.co.jp/pickup/6604560?source=rss",
+      "pubDate": "2026-11-30T07:18:10.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -72,14 +80,6 @@
       "title": "[ITmedia Mobile] ミッドレンジ「motorola edge 60 pro（12GB＋256GB）」が29％オフの5万6520円に",
       "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news067.html",
       "pubDate": "2026-11-30T05:47:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "餃子の王将が苦境 値上げでも減益",
-      "link": "https://news.yahoo.co.jp/pickup/6604547?source=rss",
-      "pubDate": "2026-11-30T05:18:22.000Z"
     },
     {
       "category": "国内",
