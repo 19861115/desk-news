@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-30T11:00:53.372Z",
+  "updatedAt": "2026-11-30T11:15:34.975Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「iモード」の取材でケータイ業界にどっぷり　世界をリードした日本のモバイルビジネスをiPhoneが継承",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news078.html",
+      "pubDate": "2026-11-30T10:21:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -160,14 +168,6 @@
       "title": "タクシー カスハラ「降りて」可に",
       "link": "https://news.yahoo.co.jp/pickup/6604555?source=rss",
       "pubDate": "2026-11-30T07:11:39.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] 福岡・ワンビルで顔認証決済「人間は何も持たなくていい時代に」村重杏奈さんがアピール",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2611/30/2000003537/",
-      "pubDate": "2026-11-30T07:00:16.000Z"
     },
     {
       "category": "国際",
