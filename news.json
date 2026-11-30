@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:15:33.915Z",
+  "updatedAt": "2026-11-30T09:30:48.841Z",
   "items": [
     {
       "category": "国内",
@@ -170,14 +170,6 @@
       "pubDate": "2026-11-30T04:09:45.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」と「X-T5」のサイズとスペックの比較（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6x-t5.html",
-      "pubDate": "2026-11-30T03:10:50.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -248,38 +240,6 @@
       "title": "東京コミコン謝罪 手数料過剰請求",
       "link": "https://news.yahoo.co.jp/pickup/6604427?source=rss",
       "pubDate": "2026-11-29T07:56:33.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
-      "pubDate": "2026-11-29T04:52:22.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」と「XF50-140mmF2.8 R LM OIS WR II」のリーク画像（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6xf50-140mmf28-r-lm-ois-wr.html",
-      "pubDate": "2026-11-29T03:53:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」のスペックや価格に関する情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6-11.html",
-      "pubDate": "2026-11-28T08:07:16.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが1月にハイエンドカメラ（α7SIV？）を発表するのは確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/1-46.html",
-      "pubDate": "2026-11-28T02:13:37.000Z"
     }
   ]
 }
