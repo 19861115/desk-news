@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-30T08:30:48.372Z",
+  "updatedAt": "2026-11-30T08:45:36.850Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "韓国の中学校に男侵入 2人を刺傷",
+      "link": "https://news.yahoo.co.jp/pickup/6604575?source=rss",
+      "pubDate": "2026-11-30T08:31:19.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -24,6 +32,14 @@
       "title": "1日は季節外れの暖かさ 東京20℃",
       "link": "https://news.yahoo.co.jp/pickup/6604569?source=rss",
       "pubDate": "2026-11-30T08:08:52.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ソースネクスト、スマホから手軽に印刷できる熱転写式ラベルプリンタ　税込み3980円",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news074.html",
+      "pubDate": "2026-11-30T08:03:00.000Z"
     },
     {
       "category": "国内",
@@ -93,17 +109,17 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 老舗ゲーム「チョコットランド」不正アクセスで終了前倒し　メンテ明けないまま20年の歴史に幕",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003561/",
-      "pubDate": "2026-11-30T06:41:17.000Z"
+      "title": "[ITmedia Mobile] auが「つながる大感謝祭」開催　月額料金を1年間割引、iPhone Duoに機種変更で2万7500円割引など",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news071.html",
+      "pubDate": "2026-11-30T06:59:00.000Z"
     },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] オプテージ、050通話アプリ「LaLa Call」を2027年11月30日に終了　部材費や人件費の高騰で",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news069.html",
-      "pubDate": "2026-11-30T06:27:00.000Z"
+      "title": "[ITmedia News] 老舗ゲーム「チョコットランド」不正アクセスで終了前倒し　メンテ明けないまま20年の歴史に幕",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003561/",
+      "pubDate": "2026-11-30T06:41:17.000Z"
     },
     {
       "category": "経済",
@@ -112,14 +128,6 @@
       "title": "JR磁気きっぷ終焉へ 特急券もQR",
       "link": "https://news.yahoo.co.jp/pickup/6604551?source=rss",
       "pubDate": "2026-11-30T05:56:51.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 日本企業のAIエージェント活用、なぜ部分最適で止まるのか？　ServiceNow Japan社長に聞いた",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html",
-      "pubDate": "2026-11-30T05:55:00.000Z"
     },
     {
       "category": "国内",
@@ -154,20 +162,20 @@
       "pubDate": "2026-11-30T04:09:45.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」と「X-T5」のサイズとスペックの比較（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/x-t6x-t5.html",
+      "pubDate": "2026-11-30T03:10:50.000Z"
+    },
+    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "金正恩氏が訪中へ 習近平氏が招待",
       "link": "https://news.yahoo.co.jp/pickup/6604516?source=rss",
       "pubDate": "2026-11-30T01:38:56.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米大統領 スペイン政権敗北を歓迎",
-      "link": "https://news.yahoo.co.jp/pickup/6604511?source=rss",
-      "pubDate": "2026-11-30T01:10:35.000Z"
     },
     {
       "category": "科学",
@@ -240,6 +248,38 @@
       "title": "「ドパ親」自覚 スマホ離れられず",
       "link": "https://news.yahoo.co.jp/pickup/6604419?source=rss",
       "pubDate": "2026-11-29T07:23:05.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
+      "pubDate": "2026-11-29T04:52:22.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」と「XF50-140mmF2.8 R LM OIS WR II」のリーク画像（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/x-t6xf50-140mmf28-r-lm-ois-wr.html",
+      "pubDate": "2026-11-29T03:53:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」のスペックや価格に関する情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/x-t6-11.html",
+      "pubDate": "2026-11-28T08:07:16.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが1月にハイエンドカメラ（α7SIV？）を発表するのは確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/1-46.html",
+      "pubDate": "2026-11-28T02:13:37.000Z"
     }
   ]
 }
