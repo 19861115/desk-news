@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-30T23:30:43.372Z",
+  "updatedAt": "2026-11-30T23:45:34.413Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "裁量労働 長時間なら適用除外検討",
+      "link": "https://news.yahoo.co.jp/pickup/6604637?source=rss",
+      "pubDate": "2026-11-30T23:35:05.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +16,22 @@
       "title": "NVIDIA AI半導体の輸出管理を強化",
       "link": "https://news.yahoo.co.jp/pickup/6604634?source=rss",
       "pubDate": "2026-11-30T23:27:46.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] IIJ、ISP向けメールシステムに不正アクセス　メアドとパスワード最大30万件超漏えいか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003581/",
+      "pubDate": "2026-11-30T23:06:15.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 世界は音であふれていると知る、MoN Takanawa「Feel the Sound」展レポート",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/01/2000003564/",
+      "pubDate": "2026-11-30T23:00:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -48,22 +72,6 @@
       "title": "金正恩氏 中国に向けて平壌を出発",
       "link": "https://news.yahoo.co.jp/pickup/6604625?source=rss",
       "pubDate": "2026-11-30T22:06:50.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] SAPのGitHub環境に不正アクセスか　SAPセキュリティの専門企業が促す「5つの対策」",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/01/news027.html",
-      "pubDate": "2026-11-30T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] OpenAIとAnthropicが2強寡占に入ると、世界の企業が「利益を奪われる」理由",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/01/news025.html",
-      "pubDate": "2026-11-30T22:00:00.000Z"
     },
     {
       "category": "国内",
@@ -176,14 +184,6 @@
       "title": "俳優高橋洋子さん死去 肺がん解説",
       "link": "https://news.yahoo.co.jp/pickup/6604572?source=rss",
       "pubDate": "2026-11-30T08:16:33.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "1日は季節外れの暖かさ 東京20℃",
-      "link": "https://news.yahoo.co.jp/pickup/6604569?source=rss",
-      "pubDate": "2026-11-30T08:08:52.000Z"
     },
     {
       "category": "国際",
