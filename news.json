@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-30T23:00:53.292Z",
+  "updatedAt": "2026-11-30T23:15:37.996Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Google、検索履歴のAI学習利用を拒否可能に　履歴保存は維持",
+      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
+      "pubDate": "2026-11-30T22:52:34.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -47,14 +55,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia ビジネスオンライン] OpenAIとAnthropicが2強寡占に入ると、世界の企業が「利益を奪われる」理由",
       "link": "https://www.itmedia.co.jp/business/articles/2612/01/news025.html",
-      "pubDate": "2026-11-30T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 助けてOpenAI！――年1550時間かかる「図面探し」、AIで楽にしたい　福岡の老舗メーカーが挑んだ現場DX",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/01/news013.html",
       "pubDate": "2026-11-30T22:00:00.000Z"
     },
     {
