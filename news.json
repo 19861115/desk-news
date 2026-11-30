@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-11-30T02:00:52.260Z",
+  "updatedAt": "2026-11-30T02:15:32.982Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "文科相 同名パーティー25年に8回",
+      "link": "https://news.yahoo.co.jp/pickup/6604519?source=rss",
+      "pubDate": "2026-11-30T02:11:06.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい　最大約594万人分の注文情報など",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
+      "pubDate": "2026-11-30T01:54:57.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 6.7型の大画面「iPhone 16 Plus」がセール　256GBは14％オフの13万6900円",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news052.html",
+      "pubDate": "2026-11-30T01:39:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +32,14 @@
       "title": "金正恩氏が訪中へ 習近平氏が招待",
       "link": "https://news.yahoo.co.jp/pickup/6604516?source=rss",
       "pubDate": "2026-11-30T01:38:56.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「iPhone 17 Pro Max」がAmazonでセールに　512GBは8％オフの22万8900円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news051.html",
+      "pubDate": "2026-11-30T01:31:00.000Z"
     },
     {
       "category": "経済",
@@ -50,14 +82,6 @@
       "pubDate": "2026-11-30T01:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] LINEヤフーは「処理時間2倍」の壁をどう突破した　戸田建設の事例と読むAIレディなデータ基盤",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news018.html",
-      "pubDate": "2026-11-30T00:30:00.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -72,14 +96,6 @@
       "title": "昭和HD 会社更生手続き開始決定",
       "link": "https://news.yahoo.co.jp/pickup/6604503?source=rss",
       "pubDate": "2026-11-30T00:03:18.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 「Fit to Standardの限界」とは何か？　AI時代におけるERPの役割を矢野経済研究所に聞く",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
-      "pubDate": "2026-11-30T00:00:00.000Z"
     },
     {
       "category": "IT",
@@ -130,14 +146,6 @@
       "pubDate": "2026-11-29T23:06:51.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] PHP脆弱性“再来”で考える　個人情報の流出が止まらない「根本的原因」",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news008.html",
-      "pubDate": "2026-11-29T23:00:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -152,14 +160,6 @@
       "title": "文科相「辞任すべきだ」63% 毎日",
       "link": "https://news.yahoo.co.jp/pickup/6604483?source=rss",
       "pubDate": "2026-11-29T21:56:46.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "政府 国内間通信監視へ検討本格化",
-      "link": "https://news.yahoo.co.jp/pickup/6604474?source=rss",
-      "pubDate": "2026-11-29T13:52:09.000Z"
     },
     {
       "category": "IT",
