@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-11-30T01:00:56.257Z",
+  "updatedAt": "2026-11-30T01:15:35.002Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米大統領 スペイン政権敗北を歓迎",
+      "link": "https://news.yahoo.co.jp/pickup/6604511?source=rss",
+      "pubDate": "2026-11-30T01:10:35.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "中国宇宙船 初の外国人飛行士帰還",
+      "link": "https://news.yahoo.co.jp/pickup/6604512?source=rss",
+      "pubDate": "2026-11-30T01:08:19.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] LINEヤフーは「処理時間2倍」の壁をどう突破した　戸田建設の事例と読むAIレディなデータ基盤",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news018.html",
+      "pubDate": "2026-11-30T00:30:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -98,14 +122,6 @@
       "pubDate": "2026-11-29T23:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 日本の大企業の95％、「デジタル主権」の課題を経験　IBM調査が明かす「過信ギャップ」の中身",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news026.html",
-      "pubDate": "2026-11-29T23:00:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -178,14 +194,6 @@
       "pubDate": "2026-11-29T12:19:03.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "「米頼み」の安全保障 各国で変化",
-      "link": "https://news.yahoo.co.jp/pickup/6604455?source=rss",
-      "pubDate": "2026-11-29T11:38:25.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -234,12 +242,44 @@
       "pubDate": "2026-11-29T04:59:58.000Z"
     },
     {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "中国のぽっちゃりヒョウ 減量中止",
-      "link": "https://news.yahoo.co.jp/pickup/6604390?source=rss",
-      "pubDate": "2026-11-29T03:13:14.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
+      "pubDate": "2026-11-29T04:52:22.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」と「XF50-140mmF2.8 R LM OIS WR II」のリーク画像（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/x-t6xf50-140mmf28-r-lm-ois-wr.html",
+      "pubDate": "2026-11-29T03:53:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」のスペックや価格に関する情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/x-t6-11.html",
+      "pubDate": "2026-11-28T08:07:16.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが1月にハイエンドカメラ（α7SIV？）を発表するのは確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/1-46.html",
+      "pubDate": "2026-11-28T02:13:37.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコン「D850」の生産終了が販売店に通知（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/d850-20.html",
+      "pubDate": "2026-11-27T09:35:02.000Z"
     }
   ]
 }
