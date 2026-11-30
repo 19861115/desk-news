@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:30:47.976Z",
+  "updatedAt": "2026-11-30T06:45:36.506Z",
   "items": [
     {
       "category": "経済",
@@ -15,6 +15,14 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] 日本企業のAIエージェント活用、なぜ部分最適で止まるのか？　ServiceNow Japan社長に聞いた",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news065.html",
+      "pubDate": "2026-11-30T05:55:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「OPPO Reno16 5G」がセールで1万3021円引きに　6700mAhバッテリーや光学3.5倍カメラ搭載",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news068.html",
       "pubDate": "2026-11-30T05:55:00.000Z"
     },
     {
@@ -48,14 +56,6 @@
       "title": "[ITmedia PC USER] 手持ちのPCを“NAS化”できるUSB外付けデバイス「FanX NAS Drive X3」　Makuakeでプロジェクトを開始",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news066.html",
       "pubDate": "2026-11-30T05:35:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「RSA暗号がAIに破られた」うわさ拡散　平将明・元デジタル相、政府に「対応の準備を」",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003559/",
-      "pubDate": "2026-11-30T05:19:49.000Z"
     },
     {
       "category": "経済",
