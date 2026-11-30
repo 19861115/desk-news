@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T02:30:44.464Z",
+  "updatedAt": "2026-11-30T02:45:34.095Z",
   "items": [
     {
       "category": "経済",
@@ -8,6 +8,14 @@
       "title": "iDeCoの掛け金上限 12月から拡大",
       "link": "https://news.yahoo.co.jp/pickup/6604521?source=rss",
       "pubDate": "2026-11-30T02:23:29.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] NHK文化センター、受講者約121万人分の個人情報漏えい　不正アクセスでサイト停止",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003549/",
+      "pubDate": "2026-11-30T02:17:30.000Z"
     },
     {
       "category": "経済",
@@ -24,6 +32,14 @@
       "title": "文科相 同名パーティー25年に8回",
       "link": "https://news.yahoo.co.jp/pickup/6604519?source=rss",
       "pubDate": "2026-11-30T02:11:06.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
+      "pubDate": "2026-11-30T02:00:49.000Z"
     },
     {
       "category": "ITmedia",
@@ -80,22 +96,6 @@
       "title": "中国宇宙船 初の外国人飛行士帰還",
       "link": "https://news.yahoo.co.jp/pickup/6604512?source=rss",
       "pubDate": "2026-11-30T01:08:19.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 【3COINS】550円の「シリコンマグネットガジェットホルダー3個セット」　マグネット吸着ですっきり整理",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news010.html",
-      "pubDate": "2026-11-30T01:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 寝る前のスマホは「ブルーライト」が悪い？　最新研究が示す意外な事実、本当に必要な対策とは",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news046.html",
-      "pubDate": "2026-11-30T01:00:00.000Z"
     },
     {
       "category": "国際",
