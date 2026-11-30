@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-30T11:15:34.975Z",
+  "updatedAt": "2026-11-30T11:30:46.366Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "過疎地スーパー維持へ税優遇調整",
+      "link": "https://news.yahoo.co.jp/pickup/6604596?source=rss",
+      "pubDate": "2026-11-30T11:18:27.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -160,14 +168,6 @@
       "title": "プルデンシャル 業務改善計画提出",
       "link": "https://news.yahoo.co.jp/pickup/6604557?source=rss",
       "pubDate": "2026-11-30T07:13:06.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "タクシー カスハラ「降りて」可に",
-      "link": "https://news.yahoo.co.jp/pickup/6604555?source=rss",
-      "pubDate": "2026-11-30T07:11:39.000Z"
     },
     {
       "category": "国際",
