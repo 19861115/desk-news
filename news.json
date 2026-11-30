@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-11-30T03:30:46.235Z",
+  "updatedAt": "2026-11-30T03:45:32.248Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい　最大約594万人分の注文情報など",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
+      "pubDate": "2026-11-30T03:22:02.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] マイナアプリに脆弱性　不正リンクからフィッシングサイトに誘導される恐れ　最新版に更新を",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003554/",
+      "pubDate": "2026-11-30T03:21:16.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 時代はやっぱりAM4!?――PCIe 4.0対応の新CPU「Ryzen 5 5500F」が約1.7万円で登場",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news042.html",
+      "pubDate": "2026-11-30T03:10:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「ダークパターン」年間被害は推計3兆円規模　ネット上の意に反した誘導に気をつけて",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003553/",
+      "pubDate": "2026-11-30T03:05:41.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +40,14 @@
       "title": "高速道路逆走 遭遇したらどうする",
       "link": "https://news.yahoo.co.jp/pickup/6604527?source=rss",
       "pubDate": "2026-11-30T03:03:11.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 楽天証券の情報漏えい、パスワード流出なしでも警戒すべき理由と「今すぐやるべき4つの対策」",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news059.html",
+      "pubDate": "2026-11-30T03:02:00.000Z"
     },
     {
       "category": "国内",
@@ -18,44 +58,12 @@
       "pubDate": "2026-11-30T02:47:52.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] GravaStar、スケルトン筐体を採用したゲーミングキーボード「Mercury V60／K98」に日本語配列モデルを追加",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news058.html",
-      "pubDate": "2026-11-30T02:31:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AIエージェント本番運用は79％、専用ツール導入は2％　SailPointがゼロトラストだけでは足りないとする理由",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news028.html",
-      "pubDate": "2026-11-30T02:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 「運用負担が減った」は48％から32％に　脱VDIでデータレスクライアントに移った企業の本音",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/30/news029.html",
-      "pubDate": "2026-11-30T02:30:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "iDeCoの掛け金上限 12月から拡大",
       "link": "https://news.yahoo.co.jp/pickup/6604521?source=rss",
       "pubDate": "2026-11-30T02:23:29.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] NHK文化センター、受講者約121万人分の個人情報漏えい　不正アクセスでサイト停止",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003549/",
-      "pubDate": "2026-11-30T02:17:30.000Z"
     },
     {
       "category": "経済",
@@ -72,14 +80,6 @@
       "title": "文科相 同名パーティー25年に8回",
       "link": "https://news.yahoo.co.jp/pickup/6604519?source=rss",
       "pubDate": "2026-11-30T02:11:06.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003548/",
-      "pubDate": "2026-11-30T02:00:49.000Z"
     },
     {
       "category": "国際",
