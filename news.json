@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:30:43.291Z",
+  "updatedAt": "2026-11-30T04:45:34.004Z",
   "items": [
     {
       "category": "国際",
@@ -8,6 +8,14 @@
       "title": "アリューシャン列島でM7.5の地震",
       "link": "https://news.yahoo.co.jp/pickup/6604539?source=rss",
       "pubDate": "2026-11-30T04:09:45.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 米国営業「数千ドル使ってほぼ成果なし」だった製麺会社　突破口はまさかの“全米ラーメン店デジタルマップ”",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003493/",
+      "pubDate": "2026-11-30T04:00:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -48,14 +56,6 @@
       "title": "[ITmedia PC USER] 時代はやっぱりAM4!?――PCIe 4.0対応の新CPU「Ryzen 5 5500F」が約1.7万円で登場",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news042.html",
       "pubDate": "2026-11-30T03:10:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「ダークパターン」年間被害は推計3兆円規模　ネット上の意に反した誘導に気をつけて",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003553/",
-      "pubDate": "2026-11-30T03:05:41.000Z"
     },
     {
       "category": "国内",
