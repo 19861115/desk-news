@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-11-30T07:30:45.690Z",
+  "updatedAt": "2026-11-30T07:45:34.646Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "自民が高齢者定義見直し議論 狙い",
+      "link": "https://news.yahoo.co.jp/pickup/6604565?source=rss",
+      "pubDate": "2026-11-30T07:41:12.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "投稿物議の大阪総領事 中国に帰国",
+      "link": "https://news.yahoo.co.jp/pickup/6604563?source=rss",
+      "pubDate": "2026-11-30T07:31:25.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "松山政司氏側 党本部の寄付不記載",
+      "link": "https://news.yahoo.co.jp/pickup/6604561?source=rss",
+      "pubDate": "2026-11-30T07:31:05.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +32,14 @@
       "title": "開明墨汁が事業終了へ 感謝の声",
       "link": "https://news.yahoo.co.jp/pickup/6604560?source=rss",
       "pubDate": "2026-11-30T07:18:10.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「裏が黒いきっぷ」はあと数年で見納め？　JRグループがきっぷを「磁気」から「二次元コード」に置き換えへ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news072.html",
+      "pubDate": "2026-11-30T07:15:00.000Z"
     },
     {
       "category": "経済",
@@ -24,6 +56,14 @@
       "title": "タクシー カスハラ「降りて」可に",
       "link": "https://news.yahoo.co.jp/pickup/6604555?source=rss",
       "pubDate": "2026-11-30T07:11:39.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 福岡・ワンビルで顔認証決済「人間は何も持たなくていい時代に」村重杏奈さんがアピール",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2611/30/2000003537/",
+      "pubDate": "2026-11-30T07:00:16.000Z"
     },
     {
       "category": "ITmedia",
@@ -58,28 +98,12 @@
       "pubDate": "2026-11-30T05:55:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「OPPO Reno16 5G」がセールで1万3021円引きに　6700mAhバッテリーや光学3.5倍カメラ搭載",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news068.html",
-      "pubDate": "2026-11-30T05:55:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "TDR 初カプセルトイ専門店開店へ",
       "link": "https://news.yahoo.co.jp/pickup/6604549?source=rss",
       "pubDate": "2026-11-30T05:53:24.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ミッドレンジ「motorola edge 60 pro（12GB＋256GB）」が29％オフの5万6520円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news067.html",
-      "pubDate": "2026-11-30T05:47:00.000Z"
     },
     {
       "category": "国内",
@@ -125,25 +149,9 @@
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
-      "title": "高速道路逆走 遭遇したらどうする",
-      "link": "https://news.yahoo.co.jp/pickup/6604527?source=rss",
-      "pubDate": "2026-11-30T03:03:11.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
       "title": "家族系YouTuber物議 問題の本質",
       "link": "https://news.yahoo.co.jp/pickup/6604526?source=rss",
       "pubDate": "2026-11-30T02:47:52.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "文科相 同名パーティー25年に8回",
-      "link": "https://news.yahoo.co.jp/pickup/6604519?source=rss",
-      "pubDate": "2026-11-30T02:11:06.000Z"
     },
     {
       "category": "国際",
@@ -168,14 +176,6 @@
       "title": "中国宇宙船 初の外国人飛行士帰還",
       "link": "https://news.yahoo.co.jp/pickup/6604512?source=rss",
       "pubDate": "2026-11-30T01:08:19.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ICC分担金前倒し拠出 欧州で拡大",
-      "link": "https://news.yahoo.co.jp/pickup/6604506?source=rss",
-      "pubDate": "2026-11-30T00:23:08.000Z"
     },
     {
       "category": "IT",
