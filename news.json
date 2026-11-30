@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T10:15:34.132Z",
+  "updatedAt": "2026-11-30T10:30:47.771Z",
   "items": [
     {
       "category": "国際",
@@ -56,6 +56,14 @@
       "title": "[ITmedia Mobile] イオンモバイル、「誰でも10分無料」のスマホ相談窓口を設置　本州／四国の全145店舗で",
       "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news075.html",
       "pubDate": "2026-11-30T08:42:00.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ヨドバシの11月上期のランキングで「X-T30III」が初めて首位に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/11-10.html",
+      "pubDate": "2026-11-30T08:37:28.000Z"
     },
     {
       "category": "国際",
@@ -272,14 +280,6 @@
       "title": "富士フイルム「X-T6」のスペックや価格に関する情報（デジカメinfo）",
       "link": "https://digicame-info.com/2026/11/x-t6-11.html",
       "pubDate": "2026-11-28T08:07:16.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが1月にハイエンドカメラ（α7SIV？）を発表するのは確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/1-46.html",
-      "pubDate": "2026-11-28T02:13:37.000Z"
     }
   ]
 }
