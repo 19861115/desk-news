@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-30T05:30:45.106Z",
+  "updatedAt": "2026-11-30T05:45:34.353Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「RSA暗号がAIに破られた」うわさ拡散　平将明・元デジタル相、政府に「対応の準備を」",
+      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003559/",
+      "pubDate": "2026-11-30T05:19:49.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -16,6 +24,14 @@
       "title": "日中関係「改善すべき」45% 毎日",
       "link": "https://news.yahoo.co.jp/pickup/6604544?source=rss",
       "pubDate": "2026-11-30T05:15:03.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 最大8000Hz＆静電容量式スティック搭載！　Razerの新型ハイエンドパッド「Wolverine V4 Pro」を試す",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news055.html",
+      "pubDate": "2026-11-30T05:00:00.000Z"
     },
     {
       "category": "国際",
@@ -64,22 +80,6 @@
       "title": "[ITmedia News] 米国営業「数千ドル使ってほぼ成果なし」だった製麺会社　突破口はまさかの“全米ラーメン店デジタルマップ”",
       "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003493/",
       "pubDate": "2026-11-30T04:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 電脳甲板工廠、ジョイスティック＋ダイヤルを備えた左手デバイス「GBC24」の一般販売を開始",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news061.html",
-      "pubDate": "2026-11-30T03:41:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい　最大約594万人分の注文情報など",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
-      "pubDate": "2026-11-30T03:22:02.000Z"
     },
     {
       "category": "デジカメinfo",
