@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-30T04:45:34.004Z",
+  "updatedAt": "2026-11-30T05:00:53.265Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "韓国の少子化 急回復の一方問題も",
+      "link": "https://news.yahoo.co.jp/pickup/6604533?source=rss",
+      "pubDate": "2026-11-30T04:55:03.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "皇族の「定年」に言及 識者の見解",
+      "link": "https://news.yahoo.co.jp/pickup/6604543?source=rss",
+      "pubDate": "2026-11-30T04:52:22.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -168,22 +184,6 @@
       "title": "日本の「ぶつかり族」海外も報道",
       "link": "https://news.yahoo.co.jp/pickup/6604501?source=rss",
       "pubDate": "2026-11-29T23:46:14.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "スペイン総選挙 左派政権が敗北",
-      "link": "https://news.yahoo.co.jp/pickup/6604496?source=rss",
-      "pubDate": "2026-11-29T23:16:48.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "空自の輸送機に長射程弾 導入へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604493?source=rss",
-      "pubDate": "2026-11-29T23:06:51.000Z"
     },
     {
       "category": "IT",
