@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-30T02:15:32.982Z",
+  "updatedAt": "2026-11-30T02:30:44.464Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "iDeCoの掛け金上限 12月から拡大",
+      "link": "https://news.yahoo.co.jp/pickup/6604521?source=rss",
+      "pubDate": "2026-11-30T02:23:29.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "TDS インディ・ジョーンズが再開",
+      "link": "https://news.yahoo.co.jp/pickup/6604523?source=rss",
+      "pubDate": "2026-11-30T02:14:07.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -194,14 +210,6 @@
       "pubDate": "2026-11-29T13:19:26.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "首相会見の分析記事 朝日公開停止",
-      "link": "https://news.yahoo.co.jp/pickup/6604462?source=rss",
-      "pubDate": "2026-11-29T12:19:03.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -216,14 +224,6 @@
       "title": "抜歯手術受けたアザラシ 元気な姿",
       "link": "https://news.yahoo.co.jp/pickup/6604445?source=rss",
       "pubDate": "2026-11-29T10:28:46.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "焼肉店の倒産が高止まり 逆風続く",
-      "link": "https://news.yahoo.co.jp/pickup/6604438?source=rss",
-      "pubDate": "2026-11-29T09:17:14.000Z"
     },
     {
       "category": "IT",
