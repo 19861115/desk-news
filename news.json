@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-11-30T09:30:48.841Z",
+  "updatedAt": "2026-11-30T09:45:39.302Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] マウスコンピューターのノートPCが9万9800円！　ゲーミングデスクトップPCディスプレイもお得！",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news039.html",
+      "pubDate": "2026-11-30T09:20:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -32,6 +40,14 @@
       "title": "裁量労働制 適用者の約9割が満足",
       "link": "https://news.yahoo.co.jp/pickup/6604576?source=rss",
       "pubDate": "2026-11-30T08:53:39.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] イオンモバイル、「誰でも10分無料」のスマホ相談窓口を設置　本州／四国の全145店舗で",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news075.html",
+      "pubDate": "2026-11-30T08:42:00.000Z"
     },
     {
       "category": "国際",
@@ -136,22 +152,6 @@
       "title": "[ITmedia エグゼクティブ] 福岡・ワンビルで顔認証決済「人間は何も持たなくていい時代に」村重杏奈さんがアピール",
       "link": "https://mag.executive.itmedia.co.jp/executive/article/2611/30/2000003537/",
       "pubDate": "2026-11-30T07:00:16.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] auが「つながる大感謝祭」開催　月額料金を1年間割引、iPhone Duoに機種変更で2万7500円割引など",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2611/30/news071.html",
-      "pubDate": "2026-11-30T06:59:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 老舗ゲーム「チョコットランド」不正アクセスで終了前倒し　メンテ明けないまま20年の歴史に幕",
-      "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003561/",
-      "pubDate": "2026-11-30T06:41:17.000Z"
     },
     {
       "category": "国際",
