@@ -1,13 +1,29 @@
 {
-  "updatedAt": "2026-11-29T23:45:34.066Z",
+  "updatedAt": "2026-11-30T00:00:51.414Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "炒めロボット 中華料理店で広がる",
+      "link": "https://news.yahoo.co.jp/pickup/6604502?source=rss",
+      "pubDate": "2026-11-29T23:52:49.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ファミマの海苔弁当がヒット なぜ",
+      "link": "https://news.yahoo.co.jp/pickup/6604499?source=rss",
+      "pubDate": "2026-11-29T23:46:42.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
-      "title": "「ぶつかり族」4人に1人遭遇 調査",
-      "link": "https://news.yahoo.co.jp/pickup/6604497?source=rss",
-      "pubDate": "2026-11-29T23:22:54.000Z"
+      "title": "日本の「ぶつかり族」海外も報道",
+      "link": "https://news.yahoo.co.jp/pickup/6604501?source=rss",
+      "pubDate": "2026-11-29T23:46:14.000Z"
     },
     {
       "category": "国際",
@@ -237,25 +253,9 @@
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
-      "title": "小2から株式投資 金融教育に関心",
-      "link": "https://news.yahoo.co.jp/pickup/6604380?source=rss",
-      "pubDate": "2026-11-29T01:52:18.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
       "title": "マッチョ積極採用 介護業界で挑戦",
       "link": "https://news.yahoo.co.jp/pickup/6604377?source=rss",
       "pubDate": "2026-11-29T01:21:56.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "自治体ネット安全強化 実証実験へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604362?source=rss",
-      "pubDate": "2026-11-28T23:15:19.000Z"
     },
     {
       "category": "デジカメinfo",
