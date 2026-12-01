@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-01T09:00:54.407Z",
+  "updatedAt": "2026-12-01T09:15:29.872Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "「書道」無形文化遺産に登録決定",
+      "link": "https://news.yahoo.co.jp/pickup/6604701?source=rss",
+      "pubDate": "2026-12-01T09:02:18.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "日産元代表取締役 一部有罪確定へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604698?source=rss",
+      "pubDate": "2026-12-01T09:02:08.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -130,14 +146,6 @@
       "pubDate": "2026-12-01T02:37:57.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "日本版DBS改修困難 新規開発へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604651?source=rss",
-      "pubDate": "2026-12-01T02:06:44.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
@@ -160,14 +168,6 @@
       "title": "核禁条約 初の再検討会議が開幕",
       "link": "https://news.yahoo.co.jp/pickup/6604635?source=rss",
       "pubDate": "2026-11-30T23:46:38.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "NVIDIA AI半導体の輸出管理を強化",
-      "link": "https://news.yahoo.co.jp/pickup/6604634?source=rss",
-      "pubDate": "2026-11-30T23:27:46.000Z"
     },
     {
       "category": "IT",
