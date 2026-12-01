@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T03:00:58.359Z",
+  "updatedAt": "2026-12-01T03:15:34.969Z",
   "items": [
     {
       "category": "国内",
@@ -10,12 +10,36 @@
       "pubDate": "2026-12-01T02:56:36.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める　SUUMOの打開策は“理想の家生成AI”",
+      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003587/",
+      "pubDate": "2026-12-01T02:51:53.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "餃子 2つの「王将」で異なる利益",
       "link": "https://news.yahoo.co.jp/pickup/6604658?source=rss",
       "pubDate": "2026-12-01T02:37:57.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「ロリポップ!」漏えい、なぜパスワードを平文保存？　GMOペパボに聞いてみたけれど……",
+      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
+      "pubDate": "2026-12-01T02:28:54.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ドコモが12月1日（きょう）から値上げ　 ahamoは3段階制に移行、既存プランも改定",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news058.html",
+      "pubDate": "2026-12-01T02:24:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -42,28 +66,12 @@
       "pubDate": "2026-12-01T02:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] d払い、dポイントのキャンペーンまとめ【12月1日最新版】　最大5万～10万ポイント還元のチャンスあり",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news054.html",
-      "pubDate": "2026-12-01T01:40:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] SES「エンジニアのミカタ」自己破産へ　Xで「経歴詐称」告発後、約2カ月で破綻",
-      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003584/",
-      "pubDate": "2026-12-01T01:33:34.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 9割が「記憶に残る顧客体験」経験ナシの衝撃　企業の「CX改善」がなかなかうまくいかない実態",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/01/news024.html",
-      "pubDate": "2026-12-01T01:25:00.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」のAFはあらゆる面で格段に進化（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6af.html",
+      "pubDate": "2026-12-01T01:25:16.000Z"
     },
     {
       "category": "国内",
@@ -170,6 +178,14 @@
       "pubDate": "2026-11-30T08:54:52.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ヨドバシの11月上期のランキングで「X-T30III」が初めて首位に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/11-10.html",
+      "pubDate": "2026-11-30T08:37:28.000Z"
+    },
+    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -192,6 +208,14 @@
       "title": "投稿物議の大阪総領事 中国に帰国",
       "link": "https://news.yahoo.co.jp/pickup/6604563?source=rss",
       "pubDate": "2026-11-30T07:31:25.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」と「X-T5」のサイズとスペックの比較（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/x-t6x-t5.html",
+      "pubDate": "2026-11-30T03:10:50.000Z"
     },
     {
       "category": "科学",
@@ -240,6 +264,22 @@
       "title": "ヒョウ死ぬ 同居したオスが首かみ",
       "link": "https://news.yahoo.co.jp/pickup/6604471?source=rss",
       "pubDate": "2026-11-29T13:19:26.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
+      "pubDate": "2026-11-29T04:52:22.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」と「XF50-140mmF2.8 R LM OIS WR II」のリーク画像（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/x-t6xf50-140mmf28-r-lm-ois-wr.html",
+      "pubDate": "2026-11-29T03:53:50.000Z"
     }
   ]
 }
