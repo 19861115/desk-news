@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-01T23:15:33.650Z",
+  "updatedAt": "2026-12-01T23:30:42.825Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "「投資の神様」バフェット氏死去",
+      "link": "https://news.yahoo.co.jp/pickup/6604747?source=rss",
+      "pubDate": "2026-12-01T23:25:42.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -176,14 +184,6 @@
       "title": "「書道」無形文化遺産に登録決定",
       "link": "https://news.yahoo.co.jp/pickup/6604701?source=rss",
       "pubDate": "2026-12-01T09:02:18.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "日産元代表取締役 一部有罪確定へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604698?source=rss",
-      "pubDate": "2026-12-01T09:02:08.000Z"
     },
     {
       "category": "科学",
