@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-01T09:30:46.587Z",
+  "updatedAt": "2026-12-01T09:45:35.305Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "第3子以降に1千万円案 首相は難色",
+      "link": "https://news.yahoo.co.jp/pickup/6604704?source=rss",
+      "pubDate": "2026-12-01T09:42:00.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "子の上半身のみ子宮から出し手術",
+      "link": "https://news.yahoo.co.jp/pickup/6604703?source=rss",
+      "pubDate": "2026-12-01T09:34:27.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -112,14 +128,6 @@
       "title": "衆院の定数31減法案 衆院を通過",
       "link": "https://news.yahoo.co.jp/pickup/6604676?source=rss",
       "pubDate": "2026-12-01T05:19:49.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "流行語年間大賞は「りくりゅう」",
-      "link": "https://news.yahoo.co.jp/pickup/6604677?source=rss",
-      "pubDate": "2026-12-01T05:15:57.000Z"
     },
     {
       "category": "国際",
@@ -264,14 +272,6 @@
       "title": "「ダークパターン」手口 識者指摘",
       "link": "https://news.yahoo.co.jp/pickup/6604470?source=rss",
       "pubDate": "2026-11-29T13:26:06.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "卵巣がん判明 結婚式はキャンセル",
-      "link": "https://news.yahoo.co.jp/pickup/6604469?source=rss",
-      "pubDate": "2026-11-29T13:22:59.000Z"
     },
     {
       "category": "デジカメinfo",
