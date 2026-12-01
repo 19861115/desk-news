@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:30:45.990Z",
+  "updatedAt": "2026-12-01T04:45:34.297Z",
   "items": [
     {
       "category": "国際",
@@ -8,6 +8,22 @@
       "title": "金正恩氏が国賓として訪中 狙いは",
       "link": "https://news.yahoo.co.jp/pickup/6604670?source=rss",
       "pubDate": "2026-12-01T04:27:57.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] Fosi Audio、物理ホイールを備えたクラシックスタイルのデジタルオーディオプレーヤー",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/01/news062.html",
+      "pubDate": "2026-12-01T03:56:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Appleが世界各地の報道機関と提携　「Siri AI」の回答へニュースコンテンツを提供",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news061.html",
+      "pubDate": "2026-12-01T03:46:00.000Z"
     },
     {
       "category": "国際",
@@ -58,28 +74,12 @@
       "pubDate": "2026-12-01T02:51:53.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] IIJmioで「スマホ大特価セール」開催　「nubia S2 Lite」が1980円、「OPPO A5 5G」が2990円など",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news059.html",
-      "pubDate": "2026-12-01T02:39:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "餃子 2つの「王将」で異なる利益",
       "link": "https://news.yahoo.co.jp/pickup/6604658?source=rss",
       "pubDate": "2026-12-01T02:37:57.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「ロリポップ!」漏えい、なぜパスワードを平文保存？　GMOペパボに聞いてみたけれど……",
-      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003585/",
-      "pubDate": "2026-12-01T02:28:54.000Z"
     },
     {
       "category": "国内",
