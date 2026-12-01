@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:00:59.055Z",
+  "updatedAt": "2026-12-01T00:15:38.388Z",
   "items": [
     {
       "category": "国際",
@@ -16,6 +16,14 @@
       "title": "裁量労働 長時間なら適用除外検討",
       "link": "https://news.yahoo.co.jp/pickup/6604637?source=rss",
       "pubDate": "2026-11-30T23:35:05.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Apple、「Siri AI」のニュース回答強化で報道機関と商業契約　BBCやAP通信など",
+      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+      "pubDate": "2026-11-30T23:31:38.000Z"
     },
     {
       "category": "経済",
@@ -64,14 +72,6 @@
       "title": "[ITmedia News] Google、アカウントの誤凍結対策を強化　AI利用による停止騒動を受け、SMS認証を拡大",
       "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
       "pubDate": "2026-11-30T22:21:03.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「食べチョク」不正アクセス　退会者含む個人情報漏えい　生産者の口座情報なども",
-      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003578/",
-      "pubDate": "2026-11-30T22:14:20.000Z"
     },
     {
       "category": "国際",
@@ -170,14 +170,6 @@
       "pubDate": "2026-11-30T08:54:52.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの11月上期のランキングで「X-T30III」が初めて首位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/11-10.html",
-      "pubDate": "2026-11-30T08:37:28.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -200,14 +192,6 @@
       "title": "投稿物議の大阪総領事 中国に帰国",
       "link": "https://news.yahoo.co.jp/pickup/6604563?source=rss",
       "pubDate": "2026-11-30T07:31:25.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」と「X-T5」のサイズとスペックの比較（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6x-t5.html",
-      "pubDate": "2026-11-30T03:10:50.000Z"
     },
     {
       "category": "科学",
@@ -256,30 +240,6 @@
       "title": "ヒョウ死ぬ 同居したオスが首かみ",
       "link": "https://news.yahoo.co.jp/pickup/6604471?source=rss",
       "pubDate": "2026-11-29T13:19:26.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
-      "pubDate": "2026-11-29T04:52:22.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」と「XF50-140mmF2.8 R LM OIS WR II」のリーク画像（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6xf50-140mmf28-r-lm-ois-wr.html",
-      "pubDate": "2026-11-29T03:53:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」のスペックや価格に関する情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6-11.html",
-      "pubDate": "2026-11-28T08:07:16.000Z"
     }
   ]
 }
