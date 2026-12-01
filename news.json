@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:00:56.719Z",
+  "updatedAt": "2026-12-01T23:15:33.650Z",
   "items": [
     {
       "category": "経済",
@@ -16,6 +16,14 @@
       "title": "中朝首脳 両国の関係強化で一致",
       "link": "https://news.yahoo.co.jp/pickup/6604742?source=rss",
       "pubDate": "2026-12-01T22:41:20.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 大きめ紳士服の「サカゼン」、18人の“専属モデル“はなんと「AI」?!　運用に至るまでの“四苦八苦”",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/02/news006.html",
+      "pubDate": "2026-12-01T22:30:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -47,14 +55,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] 三菱UFJ銀行、VDIを2万5000台以上の&quot;従来型PC&quot;へ　利用者の約9割が「満足」した理由",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news031.html",
-      "pubDate": "2026-12-01T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] CopilotアプリでWordもExcelも編集へ　Officeアプリはもう開かなくていいのか",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news028.html",
       "pubDate": "2026-12-01T22:00:00.000Z"
     },
     {
