@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-01T05:15:33.782Z",
+  "updatedAt": "2026-12-01T05:30:42.880Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "衆院の定数31減法案 衆院を通過",
+      "link": "https://news.yahoo.co.jp/pickup/6604676?source=rss",
+      "pubDate": "2026-12-01T05:19:49.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "流行語年間大賞は「りくりゅう」",
+      "link": "https://news.yahoo.co.jp/pickup/6604677?source=rss",
+      "pubDate": "2026-12-01T05:15:57.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -58,14 +74,6 @@
       "pubDate": "2026-12-01T03:00:00.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "母親と失踪した小3 気遣う元校長",
-      "link": "https://news.yahoo.co.jp/pickup/6604661?source=rss",
-      "pubDate": "2026-12-01T02:56:36.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -104,14 +112,6 @@
       "title": "知事の公邸 廃止の動きが広がる",
       "link": "https://news.yahoo.co.jp/pickup/6604648?source=rss",
       "pubDate": "2026-12-01T01:03:41.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "季節外れの暖かさ 20℃超続出予想",
-      "link": "https://news.yahoo.co.jp/pickup/6604647?source=rss",
-      "pubDate": "2026-12-01T00:51:38.000Z"
     },
     {
       "category": "経済",
