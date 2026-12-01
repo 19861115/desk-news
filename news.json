@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-01T06:00:49.214Z",
+  "updatedAt": "2026-12-01T06:15:36.347Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] マウス、Radeon AI PRO R9700×2基を備えたローカルAI向けハイエンドデスクトップ",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/01/news068.html",
+      "pubDate": "2026-12-01T05:52:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 楽天モバイル、海外ローミングを月2GBから10GBにアップ　機内ローミングにも対応",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news066.html",
+      "pubDate": "2026-12-01T05:44:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -72,22 +88,6 @@
       "title": "[ITmedia PC USER] Kensingtonが55mm径ボールを備えたハイエンド仕様のワイヤレストラックボールを発売",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/01/news060.html",
       "pubDate": "2026-12-01T03:03:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 解像度は2Kに進化も“削られた機能”あり？　Ringの屋外用カメラ「Spotlight Cam（第2世代）」を従来モデルと比べて分かったこと",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/01/news057.html",
-      "pubDate": "2026-12-01T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める　SUUMOの打開策は“理想の家生成AI”",
-      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003587/",
-      "pubDate": "2026-12-01T02:51:53.000Z"
     },
     {
       "category": "経済",
