@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-01T07:30:43.640Z",
+  "updatedAt": "2026-12-01T07:45:35.547Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "食品スーパー苦境 25年度3割赤字",
+      "link": "https://news.yahoo.co.jp/pickup/6604687?source=rss",
+      "pubDate": "2026-12-01T07:34:55.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "金正恩氏が北京到着 国賓として",
       "link": "https://news.yahoo.co.jp/pickup/6604685?source=rss",
       "pubDate": "2026-12-01T07:18:08.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Amazonで整備済み「Pixel 9a（128GB）」が約6.4万円　多彩なAI機能を搭載【スマホお得情報】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news070.html",
+      "pubDate": "2026-12-01T06:52:00.000Z"
     },
     {
       "category": "科学",
@@ -69,17 +85,17 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] Fosi Audio、物理ホイールを備えたクラシックスタイルのデジタルオーディオプレーヤー",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/01/news062.html",
-      "pubDate": "2026-12-01T03:56:00.000Z"
+      "title": "[ITmedia Mobile] 楽天ペイ、条件達成で最大1万ポイント当たる＆全額還元などの「冬のおトクが盛りだくさん祭」開催",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news064.html",
+      "pubDate": "2026-12-01T05:12:00.000Z"
     },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Appleが世界各地の報道機関と提携　「Siri AI」の回答へニュースコンテンツを提供",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news061.html",
-      "pubDate": "2026-12-01T03:46:00.000Z"
+      "title": "[ITmedia PC USER] Fosi Audio、物理ホイールを備えたクラシックスタイルのデジタルオーディオプレーヤー",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/01/news062.html",
+      "pubDate": "2026-12-01T03:56:00.000Z"
     },
     {
       "category": "国際",
@@ -96,14 +112,6 @@
       "title": "富士フイルム「X-T6」の新しい画像と追加情報（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/x-t6-12.html",
       "pubDate": "2026-12-01T03:09:07.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] Kensingtonが55mm径ボールを備えたハイエンド仕様のワイヤレストラックボールを発売",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/01/news060.html",
-      "pubDate": "2026-12-01T03:03:00.000Z"
     },
     {
       "category": "経済",
@@ -160,14 +168,6 @@
       "title": "NVIDIA AI半導体の輸出管理を強化",
       "link": "https://news.yahoo.co.jp/pickup/6604634?source=rss",
       "pubDate": "2026-11-30T23:27:46.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ルイ・ヴィトンCEO交代 販売不振",
-      "link": "https://news.yahoo.co.jp/pickup/6604629?source=rss",
-      "pubDate": "2026-11-30T22:39:01.000Z"
     },
     {
       "category": "IT",
