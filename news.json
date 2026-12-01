@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:30:44.123Z",
+  "updatedAt": "2026-12-01T01:45:37.413Z",
   "items": [
     {
       "category": "国内",
@@ -8,6 +8,22 @@
       "title": "知事の公邸 廃止の動きが広がる",
       "link": "https://news.yahoo.co.jp/pickup/6604648?source=rss",
       "pubDate": "2026-12-01T01:03:41.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ワイヤレスイヤフォン「AirPods Pro 3」がAmazonで21％オフ、3万3800円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news046.html",
+      "pubDate": "2026-12-01T01:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 国費1480億円の“日本版スターリンク”始動　主導・楽天が挑む2年4カ月の大勝負",
+      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003451/",
+      "pubDate": "2026-12-01T01:00:00.000Z"
     },
     {
       "category": "国内",
@@ -90,28 +106,12 @@
       "pubDate": "2026-11-30T23:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Google、検索履歴のAI学習利用を拒否可能に　履歴保存は維持",
-      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
-      "pubDate": "2026-11-30T22:52:34.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "ルイ・ヴィトンCEO交代 販売不振",
       "link": "https://news.yahoo.co.jp/pickup/6604629?source=rss",
       "pubDate": "2026-11-30T22:39:01.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Google、アカウントの誤凍結対策を強化　AI利用による停止騒動を受け、SMS認証を拡大",
-      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
-      "pubDate": "2026-11-30T22:21:03.000Z"
     },
     {
       "category": "国際",
@@ -170,14 +170,6 @@
       "pubDate": "2026-11-30T08:54:52.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの11月上期のランキングで「X-T30III」が初めて首位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/11-10.html",
-      "pubDate": "2026-11-30T08:37:28.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -200,14 +192,6 @@
       "title": "投稿物議の大阪総領事 中国に帰国",
       "link": "https://news.yahoo.co.jp/pickup/6604563?source=rss",
       "pubDate": "2026-11-30T07:31:25.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」と「X-T5」のサイズとスペックの比較（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6x-t5.html",
-      "pubDate": "2026-11-30T03:10:50.000Z"
     },
     {
       "category": "科学",
@@ -256,30 +240,6 @@
       "title": "ヒョウ死ぬ 同居したオスが首かみ",
       "link": "https://news.yahoo.co.jp/pickup/6604471?source=rss",
       "pubDate": "2026-11-29T13:19:26.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
-      "pubDate": "2026-11-29T04:52:22.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」と「XF50-140mmF2.8 R LM OIS WR II」のリーク画像（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6xf50-140mmf28-r-lm-ois-wr.html",
-      "pubDate": "2026-11-29T03:53:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」のスペックや価格に関する情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6-11.html",
-      "pubDate": "2026-11-28T08:07:16.000Z"
     }
   ]
 }
