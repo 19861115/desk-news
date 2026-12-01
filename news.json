@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-01T05:30:42.880Z",
+  "updatedAt": "2026-12-01T05:45:34.553Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "内規違反パーティか 木原稔氏否定",
+      "link": "https://news.yahoo.co.jp/pickup/6604674?source=rss",
+      "pubDate": "2026-12-01T05:36:07.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -128,14 +136,6 @@
       "title": "地方の20代が東京へ転職理由 分析",
       "link": "https://news.yahoo.co.jp/pickup/6604645?source=rss",
       "pubDate": "2026-12-01T00:30:25.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "住民票削除された子 初の実態調査",
-      "link": "https://news.yahoo.co.jp/pickup/6604644?source=rss",
-      "pubDate": "2026-12-01T00:29:38.000Z"
     },
     {
       "category": "国際",
