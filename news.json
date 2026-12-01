@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-01T08:45:48.806Z",
+  "updatedAt": "2026-12-01T09:00:54.407Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "コメ値下がり でもモチ値上げなぜ",
+      "link": "https://news.yahoo.co.jp/pickup/6604693?source=rss",
+      "pubDate": "2026-12-01T08:55:31.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -106,6 +114,14 @@
       "pubDate": "2026-12-01T03:19:16.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」の新しい画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6-12.html",
+      "pubDate": "2026-12-01T03:09:07.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -122,12 +138,12 @@
       "pubDate": "2026-12-01T02:06:44.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "大宮マルイ閉店へ 44年の歴史に幕",
-      "link": "https://news.yahoo.co.jp/pickup/6604646?source=rss",
-      "pubDate": "2026-12-01T00:46:20.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」のAFはあらゆる面で格段に進化（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6af.html",
+      "pubDate": "2026-12-01T01:25:16.000Z"
     },
     {
       "category": "経済",
@@ -186,6 +202,14 @@
       "pubDate": "2026-11-30T08:54:52.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ヨドバシの11月上期のランキングで「X-T30III」が初めて首位に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/11-10.html",
+      "pubDate": "2026-11-30T08:37:28.000Z"
+    },
+    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -200,6 +224,14 @@
       "title": "俳優高橋洋子さん死去 肺がん解説",
       "link": "https://news.yahoo.co.jp/pickup/6604572?source=rss",
       "pubDate": "2026-11-30T08:16:33.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」と「X-T5」のサイズとスペックの比較（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/x-t6x-t5.html",
+      "pubDate": "2026-11-30T03:10:50.000Z"
     },
     {
       "category": "科学",
@@ -240,6 +272,14 @@
       "title": "卵巣がん判明 結婚式はキャンセル",
       "link": "https://news.yahoo.co.jp/pickup/6604469?source=rss",
       "pubDate": "2026-11-29T13:22:59.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
+      "pubDate": "2026-11-29T04:52:22.000Z"
     }
   ]
 }
