@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T10:30:42.484Z",
+  "updatedAt": "2026-12-01T10:45:34.442Z",
   "items": [
     {
       "category": "IT",
@@ -16,6 +16,14 @@
       "title": "白い恋人 発売50年でデザイン一新",
       "link": "https://news.yahoo.co.jp/pickup/6604707?source=rss",
       "pubDate": "2026-12-01T10:18:38.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合",
+      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003606/",
+      "pubDate": "2026-12-01T10:07:15.000Z"
     },
     {
       "category": "国際",
@@ -128,14 +136,6 @@
       "title": "[ITmedia PC USER] マウス、Radeon AI PRO R9700×2基を備えたローカルAI向けハイエンドデスクトップ",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/01/news068.html",
       "pubDate": "2026-12-01T05:52:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 楽天モバイル、海外ローミングを月2GBから10GBにアップ　機内ローミングにも対応",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news066.html",
-      "pubDate": "2026-12-01T05:44:00.000Z"
     },
     {
       "category": "国内",
