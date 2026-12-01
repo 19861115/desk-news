@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:30:42.825Z",
+  "updatedAt": "2026-12-01T23:45:32.402Z",
   "items": [
     {
       "category": "経済",
@@ -8,6 +8,14 @@
       "title": "「投資の神様」バフェット氏死去",
       "link": "https://news.yahoo.co.jp/pickup/6604747?source=rss",
       "pubDate": "2026-12-01T23:25:42.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] IT部門の半数超、「AIのROI目標未達」　Forrester予測",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news021.html",
+      "pubDate": "2026-12-01T23:00:00.000Z"
     },
     {
       "category": "経済",
@@ -55,14 +63,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] 攻撃用AIの悪用相次ぐ　CISA「手口は同じ」、直ちに取るべき10の対策",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news042.html",
-      "pubDate": "2026-12-01T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 三菱UFJ銀行、VDIを2万5000台以上の&quot;従来型PC&quot;へ　利用者の約9割が「満足」した理由",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news031.html",
       "pubDate": "2026-12-01T22:00:00.000Z"
     },
     {
