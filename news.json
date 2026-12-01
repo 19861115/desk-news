@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-01T04:15:33.539Z",
+  "updatedAt": "2026-12-01T04:30:45.990Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "金正恩氏が国賓として訪中 狙いは",
+      "link": "https://news.yahoo.co.jp/pickup/6604670?source=rss",
+      "pubDate": "2026-12-01T04:27:57.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "米で死刑差し止め 配信を一時計画",
       "link": "https://news.yahoo.co.jp/pickup/6604664?source=rss",
       "pubDate": "2026-12-01T03:19:16.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」の新しい画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6-12.html",
+      "pubDate": "2026-12-01T03:09:07.000Z"
     },
     {
       "category": "ITmedia",
@@ -146,14 +162,6 @@
       "pubDate": "2026-11-30T22:39:01.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "金正恩氏 中国に向けて平壌を出発",
-      "link": "https://news.yahoo.co.jp/pickup/6604625?source=rss",
-      "pubDate": "2026-11-30T22:06:50.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -272,14 +280,6 @@
       "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
       "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
       "pubDate": "2026-11-29T04:52:22.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」と「XF50-140mmF2.8 R LM OIS WR II」のリーク画像（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6xf50-140mmf28-r-lm-ois-wr.html",
-      "pubDate": "2026-11-29T03:53:50.000Z"
     }
   ]
 }
