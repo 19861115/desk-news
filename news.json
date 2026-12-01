@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-01T07:15:33.934Z",
+  "updatedAt": "2026-12-01T07:30:43.640Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "金正恩氏が北京到着 国賓として",
+      "link": "https://news.yahoo.co.jp/pickup/6604685?source=rss",
+      "pubDate": "2026-12-01T07:18:08.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -56,14 +64,6 @@
       "title": "流行語年間大賞は「りくりゅう」",
       "link": "https://news.yahoo.co.jp/pickup/6604677?source=rss",
       "pubDate": "2026-12-01T05:15:57.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "金正恩氏が国賓として訪中 狙いは",
-      "link": "https://news.yahoo.co.jp/pickup/6604670?source=rss",
-      "pubDate": "2026-12-01T04:27:57.000Z"
     },
     {
       "category": "ITmedia",
