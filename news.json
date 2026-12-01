@@ -1,13 +1,133 @@
 {
-  "updatedAt": "2026-12-01T11:45:32.883Z",
+  "updatedAt": "2026-12-01T23:00:56.719Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "嵐山の料理店経営者 脱税疑い告発",
+      "link": "https://news.yahoo.co.jp/pickup/6604743?source=rss",
+      "pubDate": "2026-12-01T22:50:00.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "中朝首脳 両国の関係強化で一致",
+      "link": "https://news.yahoo.co.jp/pickup/6604742?source=rss",
+      "pubDate": "2026-12-01T22:41:20.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] AI時代に存在感を増すAMD　日本企業で広がるその採用事例",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/01/news076.html",
-      "pubDate": "2026-12-01T10:45:00.000Z"
+      "title": "[ITmedia ビジネスオンライン] 預金1000万円で「振込15回無料・還元1.5%」　SMBC「Trunk」は法人口座争奪戦を制するか？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/02/news010.html",
+      "pubDate": "2026-12-01T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] AWSが文書、表計算、スライド作成ツールを発表　AIエージェント前提の設計でOfficeに対抗か",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news025.html",
+      "pubDate": "2026-12-01T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 攻撃用AIの悪用相次ぐ　CISA「手口は同じ」、直ちに取るべき10の対策",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news042.html",
+      "pubDate": "2026-12-01T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 三菱UFJ銀行、VDIを2万5000台以上の&quot;従来型PC&quot;へ　利用者の約9割が「満足」した理由",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news031.html",
+      "pubDate": "2026-12-01T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] CopilotアプリでWordもExcelも編集へ　Officeアプリはもう開かなくていいのか",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news028.html",
+      "pubDate": "2026-12-01T22:00:00.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "新年一般参賀 来年1月2日に予定",
+      "link": "https://news.yahoo.co.jp/pickup/6604739?source=rss",
+      "pubDate": "2026-12-01T21:54:23.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "小沢一郎氏 新党結成巡り月内結論",
+      "link": "https://news.yahoo.co.jp/pickup/6604729?source=rss",
+      "pubDate": "2026-12-01T13:52:56.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "「スマホが睡眠妨げ」20代の4割超",
+      "link": "https://news.yahoo.co.jp/pickup/6604728?source=rss",
+      "pubDate": "2026-12-01T13:48:06.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "長谷川あかり氏 流行語入りに驚き",
+      "link": "https://news.yahoo.co.jp/pickup/6604726?source=rss",
+      "pubDate": "2026-12-01T13:20:04.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "相対評価で降給 ノジマバイト胸中",
+      "link": "https://news.yahoo.co.jp/pickup/6604723?source=rss",
+      "pubDate": "2026-12-01T13:02:19.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "プラダ・グループ 社名変更を発表",
+      "link": "https://news.yahoo.co.jp/pickup/6604725?source=rss",
+      "pubDate": "2026-12-01T13:00:16.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "欧州 日本製エコカー締め出し圧力",
+      "link": "https://news.yahoo.co.jp/pickup/6604722?source=rss",
+      "pubDate": "2026-12-01T12:41:31.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "生態が謎のナマズ13年観察 論文賞",
+      "link": "https://news.yahoo.co.jp/pickup/6604721?source=rss",
+      "pubDate": "2026-12-01T12:29:06.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "金総書記 米中露首脳会談を評価",
+      "link": "https://news.yahoo.co.jp/pickup/6604719?source=rss",
+      "pubDate": "2026-12-01T12:19:15.000Z"
     },
     {
       "category": "IT",
@@ -24,14 +144,6 @@
       "title": "白い恋人 発売50年でデザイン一新",
       "link": "https://news.yahoo.co.jp/pickup/6604707?source=rss",
       "pubDate": "2026-12-01T10:18:38.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合",
-      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003606/",
-      "pubDate": "2026-12-01T10:07:15.000Z"
     },
     {
       "category": "国際",
@@ -74,84 +186,12 @@
       "pubDate": "2026-12-01T09:02:08.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "コメ値下がり でもモチ値上げなぜ",
-      "link": "https://news.yahoo.co.jp/pickup/6604693?source=rss",
-      "pubDate": "2026-12-01T08:55:31.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] iOS版「Google Authenticator」が起動直後にクラッシュする不具合　修正版配信",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news072.html",
-      "pubDate": "2026-12-01T08:13:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "食品スーパー苦境 25年度3割赤字",
-      "link": "https://news.yahoo.co.jp/pickup/6604687?source=rss",
-      "pubDate": "2026-12-01T07:34:55.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "金正恩氏が北京到着 国賓として",
-      "link": "https://news.yahoo.co.jp/pickup/6604685?source=rss",
-      "pubDate": "2026-12-01T07:18:08.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Amazonで整備済み「Pixel 9a（128GB）」が約6.4万円　多彩なAI機能を搭載【スマホお得情報】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/01/news070.html",
-      "pubDate": "2026-12-01T06:52:00.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "イプシロンS 来年2月打ち上げへ",
       "link": "https://news.yahoo.co.jp/pickup/6604681?source=rss",
       "pubDate": "2026-12-01T06:49:10.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "宮内庁 なぜ皇族「定年」に慎重か",
-      "link": "https://news.yahoo.co.jp/pickup/6604657?source=rss",
-      "pubDate": "2026-12-01T06:28:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] サンディスク、NAS運用に適したプロシューマー向けSSDを発表",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/01/news071.html",
-      "pubDate": "2026-12-01T05:56:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "内規違反パーティか 木原稔氏否定",
-      "link": "https://news.yahoo.co.jp/pickup/6604674?source=rss",
-      "pubDate": "2026-12-01T05:36:07.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "衆院の定数31減法案 衆院を通過",
-      "link": "https://news.yahoo.co.jp/pickup/6604676?source=rss",
-      "pubDate": "2026-12-01T05:19:49.000Z"
     },
     {
       "category": "国際",
@@ -170,28 +210,12 @@
       "pubDate": "2026-12-01T03:09:07.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "餃子 2つの「王将」で異なる利益",
-      "link": "https://news.yahoo.co.jp/pickup/6604658?source=rss",
-      "pubDate": "2026-12-01T02:37:57.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
       "title": "富士フイルム「X-T6」のAFはあらゆる面で格段に進化（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/x-t6af.html",
       "pubDate": "2026-12-01T01:25:16.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "核禁条約 初の再検討会議が開幕",
-      "link": "https://news.yahoo.co.jp/pickup/6604635?source=rss",
-      "pubDate": "2026-11-30T23:46:38.000Z"
     },
     {
       "category": "IT",
@@ -210,14 +234,6 @@
       "pubDate": "2026-11-30T12:51:49.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "外国人政策の厳格化 欧米の今",
-      "link": "https://news.yahoo.co.jp/pickup/6604589?source=rss",
-      "pubDate": "2026-11-30T09:46:00.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -234,28 +250,12 @@
       "pubDate": "2026-11-30T08:37:28.000Z"
     },
     {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "俳優高橋洋子さん死去 肺がん解説",
-      "link": "https://news.yahoo.co.jp/pickup/6604572?source=rss",
-      "pubDate": "2026-11-30T08:16:33.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
       "title": "富士フイルム「X-T6」と「X-T5」のサイズとスペックの比較（デジカメinfo）",
       "link": "https://digicame-info.com/2026/11/x-t6x-t5.html",
       "pubDate": "2026-11-30T03:10:50.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "中国宇宙船 初の外国人飛行士帰還",
-      "link": "https://news.yahoo.co.jp/pickup/6604512?source=rss",
-      "pubDate": "2026-11-30T01:08:19.000Z"
     },
     {
       "category": "IT",
