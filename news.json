@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-01T10:15:31.898Z",
+  "updatedAt": "2026-12-01T10:30:42.484Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "K-POP界に激震 AI歌手の曲が1位",
+      "link": "https://news.yahoo.co.jp/pickup/6604709?source=rss",
+      "pubDate": "2026-12-01T10:24:38.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "白い恋人 発売50年でデザイン一新",
+      "link": "https://news.yahoo.co.jp/pickup/6604707?source=rss",
+      "pubDate": "2026-12-01T10:18:38.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -170,14 +186,6 @@
       "pubDate": "2026-12-01T01:25:16.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "地方の20代が東京へ転職理由 分析",
-      "link": "https://news.yahoo.co.jp/pickup/6604645?source=rss",
-      "pubDate": "2026-12-01T00:30:25.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -264,14 +272,6 @@
       "title": "ゼロデイ攻撃 AI悪用で拡大恐れ",
       "link": "https://news.yahoo.co.jp/pickup/6604473?source=rss",
       "pubDate": "2026-11-29T13:42:25.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "「ダークパターン」手口 識者指摘",
-      "link": "https://news.yahoo.co.jp/pickup/6604470?source=rss",
-      "pubDate": "2026-11-29T13:26:06.000Z"
     },
     {
       "category": "デジカメinfo",
