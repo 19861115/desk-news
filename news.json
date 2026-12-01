@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-01T11:00:54.713Z",
+  "updatedAt": "2026-12-01T11:15:32.978Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] AI時代に存在感を増すAMD　日本企業で広がるその採用事例",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/01/news076.html",
+      "pubDate": "2026-12-01T10:45:00.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -128,14 +136,6 @@
       "title": "[ITmedia PC USER] サンディスク、NAS運用に適したプロシューマー向けSSDを発表",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/01/news071.html",
       "pubDate": "2026-12-01T05:56:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] マウス、Radeon AI PRO R9700×2基を備えたローカルAI向けハイエンドデスクトップ",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/01/news068.html",
-      "pubDate": "2026-12-01T05:52:00.000Z"
     },
     {
       "category": "国内",
