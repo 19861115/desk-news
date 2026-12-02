@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T01:15:32.404Z",
+  "updatedAt": "2026-12-02T01:30:42.154Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "著名経営者らバフェット氏を追悼",
+      "link": "https://news.yahoo.co.jp/pickup/6604757?source=rss",
+      "pubDate": "2026-12-02T01:24:11.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -168,14 +176,6 @@
       "title": "K-POP界に激震 AI歌手の曲が1位",
       "link": "https://news.yahoo.co.jp/pickup/6604709?source=rss",
       "pubDate": "2026-12-01T10:24:38.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "白い恋人 発売50年でデザイン一新",
-      "link": "https://news.yahoo.co.jp/pickup/6604707?source=rss",
-      "pubDate": "2026-12-01T10:18:38.000Z"
     },
     {
       "category": "国際",
