@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-02T07:30:44.552Z",
+  "updatedAt": "2026-12-02T07:45:32.730Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ドコモ「ahamo」ユーザーは気を付けて　「上限設定オプション」の注意点とは？",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news085.html",
+      "pubDate": "2026-12-02T07:23:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「Android Drop」の12月版発表　日本も対象の「Family Hub」や「Googleフォト」の「動画メーカー」など",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news084.html",
+      "pubDate": "2026-12-02T07:15:00.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -40,22 +56,6 @@
       "title": "[ITmedia News] ビューカード会員の個人情報4838件漏えい　会員サイト「VIEW&apos;s NET」に不正アクセス、サービス停止",
       "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
       "pubDate": "2026-12-02T06:08:55.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 前面と背面で発電する「タフネスウォッチ「Amazfit T-Rex Dual Solar」を日常使いで試す",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/02/news076.html",
-      "pubDate": "2026-12-02T06:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
-      "pubDate": "2026-12-02T05:32:51.000Z"
     },
     {
       "category": "経済",
