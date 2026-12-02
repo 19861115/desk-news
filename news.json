@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T01:45:33.374Z",
+  "updatedAt": "2026-12-02T02:00:55.451Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "身寄りのない高齢者 搬送時の実態",
+      "link": "https://news.yahoo.co.jp/pickup/6604759?source=rss",
+      "pubDate": "2026-12-02T01:59:12.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -186,14 +194,6 @@
       "pubDate": "2026-12-01T09:54:12.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "第3子以降に1千万円案 首相は難色",
-      "link": "https://news.yahoo.co.jp/pickup/6604704?source=rss",
-      "pubDate": "2026-12-01T09:42:00.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -208,22 +208,6 @@
       "title": "イプシロンS 来年2月打ち上げへ",
       "link": "https://news.yahoo.co.jp/pickup/6604681?source=rss",
       "pubDate": "2026-12-01T06:49:10.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」の新しい画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-12.html",
-      "pubDate": "2026-12-01T03:09:07.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」のAFはあらゆる面で格段に進化（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6af.html",
-      "pubDate": "2026-12-01T01:25:16.000Z"
     },
     {
       "category": "IT",
@@ -242,22 +226,6 @@
       "pubDate": "2026-11-30T08:54:52.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの11月上期のランキングで「X-T30III」が初めて首位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/11-10.html",
-      "pubDate": "2026-11-30T08:37:28.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」と「X-T5」のサイズとスペックの比較（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6x-t5.html",
-      "pubDate": "2026-11-30T03:10:50.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -272,14 +240,6 @@
       "title": "ゼロデイ攻撃 AI悪用で拡大恐れ",
       "link": "https://news.yahoo.co.jp/pickup/6604473?source=rss",
       "pubDate": "2026-11-29T13:42:25.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
-      "pubDate": "2026-11-29T04:52:22.000Z"
     }
   ]
 }
