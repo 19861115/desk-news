@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-02T00:00:52.919Z",
+  "updatedAt": "2026-12-02T00:15:34.938Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "フアンCEO 米議会で疑惑を否定",
+      "link": "https://news.yahoo.co.jp/pickup/6604749?source=rss",
+      "pubDate": "2026-12-02T00:00:09.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 全国の警察に「サイバー被害110番」　企業向け通報窓口、専門人材が受け付け",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003615/",
+      "pubDate": "2026-12-01T23:50:01.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003614/",
+      "pubDate": "2026-12-01T23:43:53.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「109シネマズ」不正アクセスのおそれ、チケットオンライン販売停止　劇場での当日販売のみに",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003613/",
+      "pubDate": "2026-12-01T23:39:03.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -40,30 +72,6 @@
       "title": "[ITmedia ビジネスオンライン] 大きめ紳士服の「サカゼン」、18人の“専属モデル“はなんと「AI」?!　運用に至るまでの“四苦八苦”",
       "link": "https://www.itmedia.co.jp/business/articles/2612/02/news006.html",
       "pubDate": "2026-12-01T22:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 預金1000万円で「振込15回無料・還元1.5%」　SMBC「Trunk」は法人口座争奪戦を制するか？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/02/news010.html",
-      "pubDate": "2026-12-01T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AWSが文書、表計算、スライド作成ツールを発表　AIエージェント前提の設計でOfficeに対抗か",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news025.html",
-      "pubDate": "2026-12-01T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 攻撃用AIの悪用相次ぐ　CISA「手口は同じ」、直ちに取るべき10の対策",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news042.html",
-      "pubDate": "2026-12-01T22:00:00.000Z"
     },
     {
       "category": "国内",
@@ -192,14 +200,6 @@
       "title": "イプシロンS 来年2月打ち上げへ",
       "link": "https://news.yahoo.co.jp/pickup/6604681?source=rss",
       "pubDate": "2026-12-01T06:49:10.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米で死刑差し止め 配信を一時計画",
-      "link": "https://news.yahoo.co.jp/pickup/6604664?source=rss",
-      "pubDate": "2026-12-01T03:19:16.000Z"
     },
     {
       "category": "デジカメinfo",
