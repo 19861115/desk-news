@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-02T10:00:52.275Z",
+  "updatedAt": "2026-12-02T10:15:35.616Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "京都銀行 1万人超個人情報漏えい",
+      "link": "https://news.yahoo.co.jp/pickup/6604828?source=rss",
+      "pubDate": "2026-12-02T10:13:04.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "訪中の金氏 身体情報漏えい警戒か",
+      "link": "https://news.yahoo.co.jp/pickup/6604826?source=rss",
+      "pubDate": "2026-12-02T10:07:33.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -146,14 +162,6 @@
       "pubDate": "2026-12-02T04:35:45.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "正恩氏が国賓訪中 踏み込んだ中国",
-      "link": "https://news.yahoo.co.jp/pickup/6604784?source=rss",
-      "pubDate": "2026-12-02T04:31:53.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -272,14 +280,6 @@
       "title": "炒めロボット 中華料理店で広がる",
       "link": "https://news.yahoo.co.jp/pickup/6604502?source=rss",
       "pubDate": "2026-11-29T23:52:49.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "ゼロデイ攻撃 AI悪用で拡大恐れ",
-      "link": "https://news.yahoo.co.jp/pickup/6604473?source=rss",
-      "pubDate": "2026-11-29T13:42:25.000Z"
     }
   ]
 }
