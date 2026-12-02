@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-02T03:01:03.440Z",
+  "updatedAt": "2026-12-02T03:15:32.274Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "米山隆一元衆院議員 中道を離党へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604765?source=rss",
+      "pubDate": "2026-12-02T03:00:16.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開　商用利用可、コーディングやAIエージェント向け",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
+      "pubDate": "2026-12-02T02:40:52.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 日本の「書道」が無形文化遺産に登録決定　国内24件目、「伝統的酒造り」以来2年ぶり",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/02/2000003625/",
+      "pubDate": "2026-12-02T02:38:01.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -48,22 +72,6 @@
       "title": "[ITmedia Mobile] 大画面と長時間駆動を両立した「Galaxy Z Fold8 Ultra（256GB）」がセールで4万4580円引き",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news065.html",
       "pubDate": "2026-12-02T01:16:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 最上位スマホ「Galaxy S26 Ultra（256GB）」がセールで3万6000円引き",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news064.html",
-      "pubDate": "2026-12-02T01:06:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] au PAYとPontaのキャンペーンまとめ【12月2日最新版】　Amazonで最大40％還元、飲食店やくじで高額還元も",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news063.html",
-      "pubDate": "2026-12-02T01:00:00.000Z"
     },
     {
       "category": "科学",
@@ -120,14 +128,6 @@
       "title": "新年一般参賀 来年1月2日に予定",
       "link": "https://news.yahoo.co.jp/pickup/6604739?source=rss",
       "pubDate": "2026-12-01T21:54:23.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "小沢一郎氏 新党結成巡り月内結論",
-      "link": "https://news.yahoo.co.jp/pickup/6604729?source=rss",
-      "pubDate": "2026-12-01T13:52:56.000Z"
     },
     {
       "category": "科学",
@@ -210,6 +210,22 @@
       "pubDate": "2026-12-01T06:49:10.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」の新しい画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6-12.html",
+      "pubDate": "2026-12-01T03:09:07.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」のAFはあらゆる面で格段に進化（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6af.html",
+      "pubDate": "2026-12-01T01:25:16.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -226,6 +242,22 @@
       "pubDate": "2026-11-30T08:54:52.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ヨドバシの11月上期のランキングで「X-T30III」が初めて首位に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/11-10.html",
+      "pubDate": "2026-11-30T08:37:28.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」と「X-T5」のサイズとスペックの比較（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/x-t6x-t5.html",
+      "pubDate": "2026-11-30T03:10:50.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -240,6 +272,14 @@
       "title": "ゼロデイ攻撃 AI悪用で拡大恐れ",
       "link": "https://news.yahoo.co.jp/pickup/6604473?source=rss",
       "pubDate": "2026-11-29T13:42:25.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
+      "pubDate": "2026-11-29T04:52:22.000Z"
     }
   ]
 }
