@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T23:00:53.157Z",
+  "updatedAt": "2026-12-02T23:15:35.218Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "米フォード SUV70万台をリコール",
+      "link": "https://news.yahoo.co.jp/pickup/6604862?source=rss",
+      "pubDate": "2026-12-02T23:02:51.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -168,14 +176,6 @@
       "title": "韓国で外国人巡る議論が過熱 背景",
       "link": "https://news.yahoo.co.jp/pickup/6604827?source=rss",
       "pubDate": "2026-12-02T09:59:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "福岡グルメ相次ぎ買収 地元は複雑",
-      "link": "https://news.yahoo.co.jp/pickup/6604824?source=rss",
-      "pubDate": "2026-12-02T09:51:27.000Z"
     },
     {
       "category": "国際",
