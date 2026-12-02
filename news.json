@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-02T08:00:51.270Z",
+  "updatedAt": "2026-12-02T08:15:43.405Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "広く暖かい日続く 大掃除チャンス",
+      "link": "https://news.yahoo.co.jp/pickup/6604801?source=rss",
+      "pubDate": "2026-12-02T08:11:07.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "フォード 独での乗用車生産終了へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604800?source=rss",
+      "pubDate": "2026-12-02T08:08:10.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -154,14 +170,6 @@
       "pubDate": "2026-12-02T01:59:12.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "著名経営者らバフェット氏を追悼",
-      "link": "https://news.yahoo.co.jp/pickup/6604757?source=rss",
-      "pubDate": "2026-12-02T01:24:11.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -208,14 +216,6 @@
       "title": "K-POP界に激震 AI歌手の曲が1位",
       "link": "https://news.yahoo.co.jp/pickup/6604709?source=rss",
       "pubDate": "2026-12-01T10:24:38.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "子の上半身のみ子宮から出し手術",
-      "link": "https://news.yahoo.co.jp/pickup/6604703?source=rss",
-      "pubDate": "2026-12-01T09:34:27.000Z"
     },
     {
       "category": "デジカメinfo",
