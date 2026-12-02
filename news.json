@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T01:00:50.022Z",
+  "updatedAt": "2026-12-02T01:15:32.404Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "幕末の大阪でマダイ庶民食?研究",
+      "link": "https://news.yahoo.co.jp/pickup/6604754?source=rss",
+      "pubDate": "2026-12-02T00:59:38.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +16,22 @@
       "title": "新教科書はデジタル併用 大臣指針",
       "link": "https://news.yahoo.co.jp/pickup/6604752?source=rss",
       "pubDate": "2026-12-02T00:54:52.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか　富山赤十字病院など",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003619/",
+      "pubDate": "2026-12-02T00:37:59.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Metaのたまごっちのような「Muse Charm」、299ドルで発売",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003618/",
+      "pubDate": "2026-12-02T00:30:41.000Z"
     },
     {
       "category": "国際",
@@ -50,14 +74,6 @@
       "pubDate": "2026-12-01T23:25:42.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] IT部門の半数超、「AIのROI目標未達」　Forrester予測",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news021.html",
-      "pubDate": "2026-12-01T23:00:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -72,14 +88,6 @@
       "title": "中朝首脳 両国の関係強化で一致",
       "link": "https://news.yahoo.co.jp/pickup/6604742?source=rss",
       "pubDate": "2026-12-01T22:41:20.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 大きめ紳士服の「サカゼン」、18人の“専属モデル“はなんと「AI」?!　運用に至るまでの“四苦八苦”",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/02/news006.html",
-      "pubDate": "2026-12-01T22:30:00.000Z"
     },
     {
       "category": "国内",
@@ -224,14 +232,6 @@
       "title": "首相のX 著作権者の許可得ず投稿",
       "link": "https://news.yahoo.co.jp/pickup/6604615?source=rss",
       "pubDate": "2026-11-30T13:57:56.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "12月スーパームーン 大きさに注目",
-      "link": "https://news.yahoo.co.jp/pickup/6604603?source=rss",
-      "pubDate": "2026-11-30T12:51:49.000Z"
     },
     {
       "category": "IT",
