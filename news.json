@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T05:00:52.597Z",
+  "updatedAt": "2026-12-02T05:15:32.421Z",
   "items": [
     {
       "category": "国際",
@@ -10,12 +10,28 @@
       "pubDate": "2026-12-02T04:55:43.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] Intelが「Core Ultra シリーズ4」の投入を予告　CES 2027で正式発表か",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/02/news078.html",
+      "pubDate": "2026-12-02T04:45:00.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "高市氏 Xに写真「了承得ず」掲載",
       "link": "https://news.yahoo.co.jp/pickup/6604783?source=rss",
       "pubDate": "2026-12-02T04:37:47.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] y.u mobile、料金値上げもデータ容量は倍増　シングルプランは5GB→20GBに",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news077.html",
+      "pubDate": "2026-12-02T04:37:00.000Z"
     },
     {
       "category": "国際",
@@ -64,22 +80,6 @@
       "title": "[ITmedia ビジネスオンライン] 1カ月半で4モデル投入　Google復活の裏にある「AIがAIを作る」競争優位の正体",
       "link": "https://www.itmedia.co.jp/business/articles/2612/02/news056.html",
       "pubDate": "2026-12-02T03:45:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ライカ監修のカメラを備えた「AQUOS R10（512GB）」が10～11％オフの9万円台に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news073.html",
-      "pubDate": "2026-12-02T03:31:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] シャープのフラグシップ「AQUOS R9 pro」が26％オフの14万円台＋15％ポイント還元",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news072.html",
-      "pubDate": "2026-12-02T03:22:00.000Z"
     },
     {
       "category": "国内",
