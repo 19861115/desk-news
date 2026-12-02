@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-02T08:30:43.279Z",
+  "updatedAt": "2026-12-02T08:45:34.088Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ローソンで出来たてラーメン 実証",
+      "link": "https://news.yahoo.co.jp/pickup/6604804?source=rss",
+      "pubDate": "2026-12-02T08:31:04.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 通信アプリで他人のクレカ情報提供か　容疑で男子高校生逮捕　約475万件無料公開も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003646/",
+      "pubDate": "2026-12-02T08:20:27.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -16,6 +32,30 @@
       "title": "フォード 独での乗用車生産終了へ",
       "link": "https://news.yahoo.co.jp/pickup/6604800?source=rss",
       "pubDate": "2026-12-02T08:08:10.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが間もなく「α7SIII」をアップデートする？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siii.html",
+      "pubDate": "2026-12-02T08:05:57.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「出社したら1日5000円」──HENNGEが年間2.5億円をかけてまで“雑談できるオフィス”にこだわるワケ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003645/",
+      "pubDate": "2026-12-02T08:00:15.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] パナソニックHD絶好調、なぜ？　「家電は苦戦」「半導体は撤退」なのに……42年ぶり「過去最高益」予想のウラ側",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/02/news020.html",
+      "pubDate": "2026-12-02T08:00:00.000Z"
     },
     {
       "category": "科学",
@@ -42,14 +82,6 @@
       "pubDate": "2026-12-02T07:15:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] エイサー、約990gの軽量筐体を採用したエントリー14型ノート「Acer Swift Lite 14」",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/02/news083.html",
-      "pubDate": "2026-12-02T06:47:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -64,22 +96,6 @@
       "title": "北朝鮮で物価が60%上昇 韓国銀行",
       "link": "https://news.yahoo.co.jp/pickup/6604792?source=rss",
       "pubDate": "2026-12-02T06:42:04.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AWSからAIネイティブなオフィススイート　「Quick Docs」「Quick Sheets」「Quick Slides」提供へ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
-      "pubDate": "2026-12-02T06:21:43.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ビューカード会員の個人情報4838件漏えい　会員サイト「VIEW&apos;s NET」に不正アクセス、サービス停止",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003639/",
-      "pubDate": "2026-12-02T06:08:55.000Z"
     },
     {
       "category": "経済",
@@ -120,14 +136,6 @@
       "title": "正恩氏が国賓訪中 踏み込んだ中国",
       "link": "https://news.yahoo.co.jp/pickup/6604784?source=rss",
       "pubDate": "2026-12-02T04:31:53.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "バフェット氏死去 生前巨額の寄付",
-      "link": "https://news.yahoo.co.jp/pickup/6604780?source=rss",
-      "pubDate": "2026-12-02T03:59:17.000Z"
     },
     {
       "category": "国内",
@@ -256,14 +264,6 @@
       "title": "ヨドバシの11月上期のランキングで「X-T30III」が初めて首位に（デジカメinfo）",
       "link": "https://digicame-info.com/2026/11/11-10.html",
       "pubDate": "2026-11-30T08:37:28.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」と「X-T5」のサイズとスペックの比較（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6x-t5.html",
-      "pubDate": "2026-11-30T03:10:50.000Z"
     },
     {
       "category": "IT",
