@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T23:15:35.218Z",
+  "updatedAt": "2026-12-02T23:30:44.473Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "九州から東北 突風や強い雨に注意",
+      "link": "https://news.yahoo.co.jp/pickup/6604864?source=rss",
+      "pubDate": "2026-12-02T23:14:59.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -216,14 +224,6 @@
       "title": "ウの戦域拡大に苦言 欧州ジレンマ",
       "link": "https://news.yahoo.co.jp/pickup/6604773?source=rss",
       "pubDate": "2026-12-02T04:55:43.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "高市氏 Xに写真「了承得ず」掲載",
-      "link": "https://news.yahoo.co.jp/pickup/6604783?source=rss",
-      "pubDate": "2026-12-02T04:37:47.000Z"
     },
     {
       "category": "国際",
