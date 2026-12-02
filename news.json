@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T07:00:52.383Z",
+  "updatedAt": "2026-12-02T07:15:31.890Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] エイサー、約990gの軽量筐体を採用したエントリー14型ノート「Acer Swift Lite 14」",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/02/news083.html",
+      "pubDate": "2026-12-02T06:47:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -56,14 +64,6 @@
       "title": "今年の一皿は「背徳グルメ」発表",
       "link": "https://news.yahoo.co.jp/pickup/6604786?source=rss",
       "pubDate": "2026-12-02T05:27:33.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ソースネクスト、VGA撮影に対応した6980円のミニドローンを発売",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/02/news080.html",
-      "pubDate": "2026-12-02T05:16:00.000Z"
     },
     {
       "category": "国際",
