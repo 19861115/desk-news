@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T03:30:41.975Z",
+  "updatedAt": "2026-12-02T03:45:36.849Z",
   "items": [
     {
       "category": "国内",
@@ -8,6 +8,14 @@
       "title": "スマホ記録抽出令状巡り 違法判断",
       "link": "https://news.yahoo.co.jp/pickup/6604768?source=rss",
       "pubDate": "2026-12-02T03:20:25.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ニトリ、頭を両側から支えるネックピロー型ワイヤレススピーカー",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/02/news071.html",
+      "pubDate": "2026-12-02T03:12:00.000Z"
     },
     {
       "category": "国内",
@@ -21,17 +29,33 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Amazon、1.1兆パラメータのオープンウェイトモデル「Ergo」公開　商用利用可、コーディングやAIエージェント向け",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003627/",
-      "pubDate": "2026-12-02T02:40:52.000Z"
+      "title": "[ITmedia PC USER] 万博で入れなかった人も必見！　落合陽一氏の「null2n」が横浜ランドマークプラザに常設オープン 2つの巨大LEDシアターや無響室で五感を揺さぶる",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/02/news067.html",
+      "pubDate": "2026-12-02T03:00:00.000Z"
     },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] 日本の「書道」が無形文化遺産に登録決定　国内24件目、「伝統的酒造り」以来2年ぶり",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/02/2000003625/",
-      "pubDate": "2026-12-02T02:38:01.000Z"
+      "title": "[ITmedia News] AI生成の“修正パッチ”、4回に3回は「欠陥あり」　1PasswordがChatGPT＆Claudeで6080件検証",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+      "pubDate": "2026-12-02T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
+      "pubDate": "2026-12-02T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] なぜ「更新できない」のか？ パッチを先送りする企業の盲点",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news050.html",
+      "pubDate": "2026-12-02T02:50:00.000Z"
     },
     {
       "category": "国内",
@@ -56,30 +80,6 @@
       "title": "著名経営者らバフェット氏を追悼",
       "link": "https://news.yahoo.co.jp/pickup/6604757?source=rss",
       "pubDate": "2026-12-02T01:24:11.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] NVIDIA、宇宙データセンター向け基盤「Kyber Galaxy」発表　SpaceXと共同設計",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003621/",
-      "pubDate": "2026-12-02T01:23:25.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 6.7型の大画面スマホ「Galaxy S26+（256GB）」が15％オフの16万3300円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news066.html",
-      "pubDate": "2026-12-02T01:22:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 大画面と長時間駆動を両立した「Galaxy Z Fold8 Ultra（256GB）」がセールで4万4580円引き",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news065.html",
-      "pubDate": "2026-12-02T01:16:00.000Z"
     },
     {
       "category": "科学",
@@ -210,22 +210,6 @@
       "pubDate": "2026-12-01T06:49:10.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」の新しい画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-12.html",
-      "pubDate": "2026-12-01T03:09:07.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」のAFはあらゆる面で格段に進化（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6af.html",
-      "pubDate": "2026-12-01T01:25:16.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -242,22 +226,6 @@
       "pubDate": "2026-11-30T08:54:52.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの11月上期のランキングで「X-T30III」が初めて首位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/11-10.html",
-      "pubDate": "2026-11-30T08:37:28.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」と「X-T5」のサイズとスペックの比較（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/x-t6x-t5.html",
-      "pubDate": "2026-11-30T03:10:50.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -272,14 +240,6 @@
       "title": "ゼロデイ攻撃 AI悪用で拡大恐れ",
       "link": "https://news.yahoo.co.jp/pickup/6604473?source=rss",
       "pubDate": "2026-11-29T13:42:25.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
-      "pubDate": "2026-11-29T04:52:22.000Z"
     }
   ]
 }
