@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-02T08:45:34.088Z",
+  "updatedAt": "2026-12-02T09:00:53.977Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "アフリカ初の「少女像」除幕中止",
+      "link": "https://news.yahoo.co.jp/pickup/6604808?source=rss",
+      "pubDate": "2026-12-02T08:50:45.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "そうだ 京都、行こう。生まれた訳",
+      "link": "https://news.yahoo.co.jp/pickup/6604807?source=rss",
+      "pubDate": "2026-12-02T08:46:39.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -98,14 +114,6 @@
       "pubDate": "2026-12-02T06:42:04.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "今年の一皿は「背徳グルメ」発表",
-      "link": "https://news.yahoo.co.jp/pickup/6604786?source=rss",
-      "pubDate": "2026-12-02T05:27:33.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -192,14 +200,6 @@
       "title": "フアンCEO 米議会で疑惑を否定",
       "link": "https://news.yahoo.co.jp/pickup/6604749?source=rss",
       "pubDate": "2026-12-02T00:00:09.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "中朝首脳 両国の関係強化で一致",
-      "link": "https://news.yahoo.co.jp/pickup/6604742?source=rss",
-      "pubDate": "2026-12-01T22:41:20.000Z"
     },
     {
       "category": "科学",
