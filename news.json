@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T04:45:32.646Z",
+  "updatedAt": "2026-12-02T05:00:52.597Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "ウの戦域拡大に苦言 欧州ジレンマ",
+      "link": "https://news.yahoo.co.jp/pickup/6604773?source=rss",
+      "pubDate": "2026-12-02T04:55:43.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -90,6 +98,14 @@
       "pubDate": "2026-12-02T03:00:16.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンが2027年初頭に新しいフルサイズカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-3.html",
+      "pubDate": "2026-12-02T02:51:39.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -168,14 +184,6 @@
       "title": "相対評価で降給 ノジマバイト胸中",
       "link": "https://news.yahoo.co.jp/pickup/6604723?source=rss",
       "pubDate": "2026-12-01T13:02:19.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "欧州 日本製エコカー締め出し圧力",
-      "link": "https://news.yahoo.co.jp/pickup/6604722?source=rss",
-      "pubDate": "2026-12-01T12:41:31.000Z"
     },
     {
       "category": "科学",
@@ -272,14 +280,6 @@
       "title": "ゼロデイ攻撃 AI悪用で拡大恐れ",
       "link": "https://news.yahoo.co.jp/pickup/6604473?source=rss",
       "pubDate": "2026-11-29T13:42:25.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「XF50-140mmF2.8II」は旧型から38%軽量化（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/11/xf50-140mmf28ii615g38.html",
-      "pubDate": "2026-11-29T04:52:22.000Z"
     }
   ]
 }
