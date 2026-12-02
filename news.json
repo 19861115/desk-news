@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-02T10:45:36.051Z",
+  "updatedAt": "2026-12-02T11:00:53.975Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "支援金は年27万円超も 財務相示唆",
+      "link": "https://news.yahoo.co.jp/pickup/6604831?source=rss",
+      "pubDate": "2026-12-02T10:55:35.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「XF50-140mmF2.8 R LM OIS WR II」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/xf50-140mmf28-r-lm-ois-wr-ii.html",
+      "pubDate": "2026-12-02T10:33:56.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -202,14 +218,6 @@
       "pubDate": "2026-12-02T02:51:39.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "陸自再編案 10年で定員1万人減",
-      "link": "https://news.yahoo.co.jp/pickup/6604760?source=rss",
-      "pubDate": "2026-12-02T02:03:46.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -248,14 +256,6 @@
       "title": "富士フイルム「X-T6」の新しい画像と追加情報（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/x-t6-12.html",
       "pubDate": "2026-12-01T03:09:07.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」のAFはあらゆる面で格段に進化（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6af.html",
-      "pubDate": "2026-12-01T01:25:16.000Z"
     },
     {
       "category": "IT",
