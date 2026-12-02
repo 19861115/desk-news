@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T05:15:32.421Z",
+  "updatedAt": "2026-12-02T05:30:41.564Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "今年の一皿は「背徳グルメ」発表",
+      "link": "https://news.yahoo.co.jp/pickup/6604786?source=rss",
+      "pubDate": "2026-12-02T05:27:33.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -176,14 +184,6 @@
       "title": "「スマホが睡眠妨げ」20代の4割超",
       "link": "https://news.yahoo.co.jp/pickup/6604728?source=rss",
       "pubDate": "2026-12-01T13:48:06.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "相対評価で降給 ノジマバイト胸中",
-      "link": "https://news.yahoo.co.jp/pickup/6604723?source=rss",
-      "pubDate": "2026-12-01T13:02:19.000Z"
     },
     {
       "category": "科学",
