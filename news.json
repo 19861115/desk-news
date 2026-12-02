@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-02T06:00:50.597Z",
+  "updatedAt": "2026-12-02T06:15:32.762Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "しまむらが新ロゴ「S」モチーフ",
+      "link": "https://news.yahoo.co.jp/pickup/6604789?source=rss",
+      "pubDate": "2026-12-02T06:09:38.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
+      "pubDate": "2026-12-02T05:32:51.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -72,14 +88,6 @@
       "title": "正恩氏が国賓訪中 踏み込んだ中国",
       "link": "https://news.yahoo.co.jp/pickup/6604784?source=rss",
       "pubDate": "2026-12-02T04:31:53.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ソースネクスト、対面通訳を実現したカウンター向け据え置き型翻訳機「ポケトーク X」",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/02/news075.html",
-      "pubDate": "2026-12-02T04:17:00.000Z"
     },
     {
       "category": "経済",
@@ -160,14 +168,6 @@
       "title": "「投資の神様」バフェット氏死去",
       "link": "https://news.yahoo.co.jp/pickup/6604747?source=rss",
       "pubDate": "2026-12-01T23:25:42.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "嵐山の料理店経営者 脱税疑い告発",
-      "link": "https://news.yahoo.co.jp/pickup/6604743?source=rss",
-      "pubDate": "2026-12-01T22:50:00.000Z"
     },
     {
       "category": "国際",
