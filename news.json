@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T07:45:32.730Z",
+  "updatedAt": "2026-12-02T08:00:51.270Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "来春の花粉 飛散早い所多い見込み",
+      "link": "https://news.yahoo.co.jp/pickup/6604795?source=rss",
+      "pubDate": "2026-12-02T07:52:52.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -208,14 +216,6 @@
       "title": "子の上半身のみ子宮から出し手術",
       "link": "https://news.yahoo.co.jp/pickup/6604703?source=rss",
       "pubDate": "2026-12-01T09:34:27.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "イプシロンS 来年2月打ち上げへ",
-      "link": "https://news.yahoo.co.jp/pickup/6604681?source=rss",
-      "pubDate": "2026-12-01T06:49:10.000Z"
     },
     {
       "category": "デジカメinfo",
