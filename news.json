@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T03:15:32.274Z",
+  "updatedAt": "2026-12-02T03:30:41.975Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "スマホ記録抽出令状巡り 違法判断",
+      "link": "https://news.yahoo.co.jp/pickup/6604768?source=rss",
+      "pubDate": "2026-12-02T03:20:25.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -120,14 +128,6 @@
       "title": "中朝首脳 両国の関係強化で一致",
       "link": "https://news.yahoo.co.jp/pickup/6604742?source=rss",
       "pubDate": "2026-12-01T22:41:20.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "新年一般参賀 来年1月2日に予定",
-      "link": "https://news.yahoo.co.jp/pickup/6604739?source=rss",
-      "pubDate": "2026-12-01T21:54:23.000Z"
     },
     {
       "category": "科学",
