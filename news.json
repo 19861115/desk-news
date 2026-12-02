@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T01:30:42.154Z",
+  "updatedAt": "2026-12-02T01:45:33.374Z",
   "items": [
     {
       "category": "経済",
@@ -8,6 +8,46 @@
       "title": "著名経営者らバフェット氏を追悼",
       "link": "https://news.yahoo.co.jp/pickup/6604757?source=rss",
       "pubDate": "2026-12-02T01:24:11.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] NVIDIA、宇宙データセンター向け基盤「Kyber Galaxy」発表　SpaceXと共同設計",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003621/",
+      "pubDate": "2026-12-02T01:23:25.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 大画面と長時間駆動を両立した「Galaxy Z Fold8 Ultra（256GB）」がセールで4万4580円引き",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news065.html",
+      "pubDate": "2026-12-02T01:16:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 最上位スマホ「Galaxy S26 Ultra（256GB）」がセールで3万6000円引き",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news064.html",
+      "pubDate": "2026-12-02T01:06:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] au PAYとPontaのキャンペーンまとめ【12月2日最新版】　Amazonで最大40％還元、飲食店やくじで高額還元も",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news063.html",
+      "pubDate": "2026-12-02T01:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 廉価モデルのスマートウォッチ「Apple Watch SE 3（GPSモデル）」、15％オフの3万5400円",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news051.html",
+      "pubDate": "2026-12-02T01:00:00.000Z"
     },
     {
       "category": "科学",
@@ -26,52 +66,12 @@
       "pubDate": "2026-12-02T00:54:52.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか　富山赤十字病院など",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003619/",
-      "pubDate": "2026-12-02T00:37:59.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Metaのたまごっちのような「Muse Charm」、299ドルで発売",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003618/",
-      "pubDate": "2026-12-02T00:30:41.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "フアンCEO 米議会で疑惑を否定",
       "link": "https://news.yahoo.co.jp/pickup/6604749?source=rss",
       "pubDate": "2026-12-02T00:00:09.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 全国の警察に「サイバー被害110番」　企業向け通報窓口、専門人材が受け付け",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003615/",
-      "pubDate": "2026-12-01T23:50:01.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AWS、AIエージェントのルール違反を自動推論で防ぐ「AWS Greenlight」をプレビュー公開",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003614/",
-      "pubDate": "2026-12-01T23:43:53.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「109シネマズ」不正アクセスのおそれ、チケットオンライン販売停止　劇場での当日販売のみに",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003613/",
-      "pubDate": "2026-12-01T23:39:03.000Z"
     },
     {
       "category": "経済",
