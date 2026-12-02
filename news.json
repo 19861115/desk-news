@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:00:53.975Z",
+  "updatedAt": "2026-12-02T11:15:34.178Z",
   "items": [
     {
       "category": "国内",
@@ -8,6 +8,14 @@
       "title": "支援金は年27万円超も 財務相示唆",
       "link": "https://news.yahoo.co.jp/pickup/6604831?source=rss",
       "pubDate": "2026-12-02T10:55:35.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが1億8000万画素センサーを採用した新型カメラの開発を発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/18000-1.html",
+      "pubDate": "2026-12-02T10:51:50.000Z"
     },
     {
       "category": "デジカメinfo",
@@ -248,14 +256,6 @@
       "title": "K-POP界に激震 AI歌手の曲が1位",
       "link": "https://news.yahoo.co.jp/pickup/6604709?source=rss",
       "pubDate": "2026-12-01T10:24:38.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」の新しい画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-12.html",
-      "pubDate": "2026-12-01T03:09:07.000Z"
     },
     {
       "category": "IT",
