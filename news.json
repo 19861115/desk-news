@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T23:30:44.473Z",
+  "updatedAt": "2026-12-02T23:45:35.286Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "拘束記者「目的外の活動」露当局",
+      "link": "https://news.yahoo.co.jp/pickup/6604866?source=rss",
+      "pubDate": "2026-12-02T23:38:50.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -16,6 +24,30 @@
       "title": "米フォード SUV70万台をリコール",
       "link": "https://news.yahoo.co.jp/pickup/6604862?source=rss",
       "pubDate": "2026-12-02T23:02:51.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] AIエージェントが働く時代、業務と組織をどう変えるべきか――SAP人事トップが語る、人とAIの役割分担",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/03/2000003572/",
+      "pubDate": "2026-12-02T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 6割超の本番AI、KPIを達成できていなかった　IDC調査",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html",
+      "pubDate": "2026-12-02T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 機密情報・個人情報の漏えいは約1.6倍　シャドーITのトラブル経験率をLINE WORKSが発表",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news045.html",
+      "pubDate": "2026-12-02T23:00:00.000Z"
     },
     {
       "category": "経済",
@@ -47,30 +79,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia ビジネスオンライン] ソニーは「プロ文系」、NECは「異動できる人」を重宝　AI時代に必須な“小さな学び直し”",
       "link": "https://www.itmedia.co.jp/business/articles/2612/03/news017.html",
-      "pubDate": "2026-12-02T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 富士フイルム「半導体材料の新工場」竣工　約250億円かけて台湾に作った狙いは？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/03/news015.html",
-      "pubDate": "2026-12-02T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 実は「4月からパニックだった」米国企業、PHP騒動で見えた“差”とは？　有事の対応、日本の強みと手薄な点",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/03/news045.html",
-      "pubDate": "2026-12-02T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] データセンターで“爆もうけ”　住友電工・古河電工・フジクラが上期「過去最高益」　決算比較で分かった“稼ぎ方”",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/03/news008.html",
       "pubDate": "2026-12-02T22:00:00.000Z"
     },
     {
@@ -224,14 +232,6 @@
       "title": "ウの戦域拡大に苦言 欧州ジレンマ",
       "link": "https://news.yahoo.co.jp/pickup/6604773?source=rss",
       "pubDate": "2026-12-02T04:55:43.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米国の人口2026年に減少か 分析",
-      "link": "https://news.yahoo.co.jp/pickup/6604782?source=rss",
-      "pubDate": "2026-12-02T04:35:45.000Z"
     },
     {
       "category": "デジカメinfo",
