@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T10:15:35.616Z",
+  "updatedAt": "2026-12-02T10:30:46.505Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "SNS年齢制限 導入見送りで調整",
+      "link": "https://news.yahoo.co.jp/pickup/6604829?source=rss",
+      "pubDate": "2026-12-02T10:14:01.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -192,14 +200,6 @@
       "title": "陸自再編案 10年で定員1万人減",
       "link": "https://news.yahoo.co.jp/pickup/6604760?source=rss",
       "pubDate": "2026-12-02T02:03:46.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "身寄りのない高齢者 搬送時の実態",
-      "link": "https://news.yahoo.co.jp/pickup/6604759?source=rss",
-      "pubDate": "2026-12-02T01:59:12.000Z"
     },
     {
       "category": "科学",
