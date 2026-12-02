@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T09:00:53.977Z",
+  "updatedAt": "2026-12-02T09:15:35.049Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "「京都行こう」生みの親の原点",
+      "link": "https://news.yahoo.co.jp/pickup/6604818?source=rss",
+      "pubDate": "2026-12-02T09:10:16.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -10,12 +18,12 @@
       "pubDate": "2026-12-02T08:50:45.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "そうだ 京都、行こう。生まれた訳",
-      "link": "https://news.yahoo.co.jp/pickup/6604807?source=rss",
-      "pubDate": "2026-12-02T08:46:39.000Z"
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] スマホのロック解除だけ求めデータ抽出は「違法」　電磁的記録提供命令巡り最高裁が初判断",
+      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/",
+      "pubDate": "2026-12-02T08:38:42.000Z"
     },
     {
       "category": "経済",
@@ -88,14 +96,6 @@
       "title": "[ITmedia Mobile] ドコモ「ahamo」ユーザーは気を付けて　「上限設定オプション」の注意点とは？",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news085.html",
       "pubDate": "2026-12-02T07:23:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「Android Drop」の12月版発表　日本も対象の「Family Hub」や「Googleフォト」の「動画メーカー」など",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news084.html",
-      "pubDate": "2026-12-02T07:15:00.000Z"
     },
     {
       "category": "経済",
