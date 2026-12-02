@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T04:00:50.890Z",
+  "updatedAt": "2026-12-02T04:15:34.322Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "金正恩氏が初の国賓訪中 なぜ今",
+      "link": "https://news.yahoo.co.jp/pickup/6604775?source=rss",
+      "pubDate": "2026-12-02T04:03:53.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +16,30 @@
       "title": "バフェット氏死去 生前巨額の寄付",
       "link": "https://news.yahoo.co.jp/pickup/6604780?source=rss",
       "pubDate": "2026-12-02T03:59:17.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 1カ月半で4モデル投入　Google復活の裏にある「AIがAIを作る」競争優位の正体",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/02/news056.html",
+      "pubDate": "2026-12-02T03:45:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ライカ監修のカメラを備えた「AQUOS R10（512GB）」が10～11％オフの9万円台に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news073.html",
+      "pubDate": "2026-12-02T03:31:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] シャープのフラグシップ「AQUOS R9 pro」が26％オフの14万円台＋15％ポイント還元",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news072.html",
+      "pubDate": "2026-12-02T03:22:00.000Z"
     },
     {
       "category": "国内",
@@ -40,30 +72,6 @@
       "title": "[ITmedia PC USER] 万博で入れなかった人も必見！　落合陽一氏の「null2n」が横浜ランドマークプラザに常設オープン 2つの巨大LEDシアターや無響室で五感を揺さぶる",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/02/news067.html",
       "pubDate": "2026-12-02T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AI生成の“修正パッチ”、4回に3回は「欠陥あり」　1PasswordがChatGPT＆Claudeで6080件検証",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
-      "pubDate": "2026-12-02T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「AIを月200回使え、未達なら罰金」　社員5000人に義務付けた企業の結末",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003598/",
-      "pubDate": "2026-12-02T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] なぜ「更新できない」のか？ パッチを先送りする企業の盲点",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news050.html",
-      "pubDate": "2026-12-02T02:50:00.000Z"
     },
     {
       "category": "国内",
@@ -184,14 +192,6 @@
       "title": "K-POP界に激震 AI歌手の曲が1位",
       "link": "https://news.yahoo.co.jp/pickup/6604709?source=rss",
       "pubDate": "2026-12-01T10:24:38.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "中国 日本人のビザ免除を2年延長",
-      "link": "https://news.yahoo.co.jp/pickup/6604706?source=rss",
-      "pubDate": "2026-12-01T09:54:12.000Z"
     },
     {
       "category": "科学",
