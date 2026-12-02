@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T00:45:31.408Z",
+  "updatedAt": "2026-12-02T01:00:50.022Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "新教科書はデジタル併用 大臣指針",
+      "link": "https://news.yahoo.co.jp/pickup/6604752?source=rss",
+      "pubDate": "2026-12-02T00:54:52.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -184,14 +192,6 @@
       "title": "子の上半身のみ子宮から出し手術",
       "link": "https://news.yahoo.co.jp/pickup/6604703?source=rss",
       "pubDate": "2026-12-01T09:34:27.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "「書道」無形文化遺産に登録決定",
-      "link": "https://news.yahoo.co.jp/pickup/6604701?source=rss",
-      "pubDate": "2026-12-01T09:02:18.000Z"
     },
     {
       "category": "科学",
