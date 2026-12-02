@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-02T11:30:44.010Z",
+  "updatedAt": "2026-12-02T11:45:34.256Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] データはどこに置く？　印刷にかすれがあっても大丈夫？――JRグループの「QRきっぷ」化　気になる点をJR東日本に聞いた",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/02/news092.html",
+      "pubDate": "2026-12-02T11:00:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -152,14 +160,6 @@
       "title": "ソニーが間もなく「α7SIII」をアップデートする？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/7siii.html",
       "pubDate": "2026-12-02T08:05:57.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「出社したら1日5000円」──HENNGEが年間2.5億円をかけてまで“雑談できるオフィス”にこだわるワケ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/02/2000003645/",
-      "pubDate": "2026-12-02T08:00:15.000Z"
     },
     {
       "category": "科学",
