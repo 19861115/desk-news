@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:00:59.848Z",
+  "updatedAt": "2026-12-03T02:15:36.205Z",
   "items": [
     {
       "category": "国内",
@@ -18,12 +18,44 @@
       "pubDate": "2026-12-03T01:48:38.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 社内コードの7割超をAIが書くOracle　新製品で脆弱性の発見と修正もAIに任せる",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news006.html",
+      "pubDate": "2026-12-03T01:40:00.000Z"
+    },
+    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "ノーベル賞委員長 事実上の解任",
       "link": "https://news.yahoo.co.jp/pickup/6604881?source=rss",
       "pubDate": "2026-12-03T01:37:41.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「トイザらス」公式アプリに不正アクセス、個人情報流出のおそれ　認証情報悪用されたか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003672/",
+      "pubDate": "2026-12-03T01:34:37.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] PayPayとPayPayカードのキャンペーンまとめ【12月3日最新版】　スクラッチくじで最大全額還元、対象商品で最大20％還元も",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news053.html",
+      "pubDate": "2026-12-03T01:30:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 財務幹部の54％が人員・コスト削減でAI予算を確保へ　AI定着前に人員を減らすと何が起きるか",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news014.html",
+      "pubDate": "2026-12-03T01:30:00.000Z"
     },
     {
       "category": "経済",
@@ -58,30 +90,6 @@
       "pubDate": "2026-12-03T01:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告　AIによる暗号研究の進展受け",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003670/",
-      "pubDate": "2026-12-03T00:51:45.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「109シネマズ」に不正アクセス、個人情報9万件漏えいか　チケットWeb販売いまだ停止、窓口か券売機のみに",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003669/",
-      "pubDate": "2026-12-03T00:51:39.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 京都銀行、ローン申込者情報1万人分漏えい　免許証やマイナ画像26人分も　NTTデータのシステムに不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003658/",
-      "pubDate": "2026-12-03T00:10:46.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -96,14 +104,6 @@
       "title": "拘束記者「目的外の活動」露当局",
       "link": "https://news.yahoo.co.jp/pickup/6604866?source=rss",
       "pubDate": "2026-12-02T23:38:50.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Google、音声対話モデル「Gemini 4 Live」発表　応答開始まで0.39秒に　70以上の言語の同時通訳モデルも",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003657/",
-      "pubDate": "2026-12-02T23:33:22.000Z"
     },
     {
       "category": "国内",
@@ -154,6 +154,22 @@
       "pubDate": "2026-12-02T12:51:28.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが1億8000万画素センサーを採用した新型カメラの開発を発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/18000-1.html",
+      "pubDate": "2026-12-02T10:51:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「XF50-140mmF2.8 R LM OIS WR II」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/xf50-140mmf28-r-lm-ois-wr-ii.html",
+      "pubDate": "2026-12-02T10:33:56.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -168,6 +184,14 @@
       "title": "訪中の金氏 身体情報漏えい警戒か",
       "link": "https://news.yahoo.co.jp/pickup/6604826?source=rss",
       "pubDate": "2026-12-02T10:07:33.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「X-T6」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6-13.html",
+      "pubDate": "2026-12-02T10:02:31.000Z"
     },
     {
       "category": "国際",
@@ -194,12 +218,28 @@
       "pubDate": "2026-12-02T08:11:07.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが間もなく「α7SIII」をアップデートする？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siii.html",
+      "pubDate": "2026-12-02T08:05:57.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "来春の花粉 飛散早い所多い見込み",
       "link": "https://news.yahoo.co.jp/pickup/6604795?source=rss",
       "pubDate": "2026-12-02T07:52:52.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンが2027年初頭に新しいフルサイズカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-3.html",
+      "pubDate": "2026-12-02T02:51:39.000Z"
     },
     {
       "category": "科学",
