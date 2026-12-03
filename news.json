@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-03T04:30:44.586Z",
+  "updatedAt": "2026-12-03T04:45:33.880Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "9条巡り自民「国防規定を明確に」",
+      "link": "https://news.yahoo.co.jp/pickup/6604910?source=rss",
+      "pubDate": "2026-12-03T04:40:18.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 韓国で広がる「AI眼鏡」不正受験　レンタル業者の正体は高校生　1カ月で26万円の収入　ソウルからヨボセヨ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003680/",
+      "pubDate": "2026-12-03T04:20:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "熊本県で震度4 津波の心配なし",
       "link": "https://news.yahoo.co.jp/pickup/6604906?source=rss",
       "pubDate": "2026-12-03T04:09:47.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+      "pubDate": "2026-12-03T04:06:27.000Z"
     },
     {
       "category": "科学",
@@ -63,22 +87,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia News] 「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
       "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
-      "pubDate": "2026-12-03T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 遺族が最も困る「スマホが開かない」問題を解決へ――死後発動型終活アプリ「SouSou」が実装したパスワード伝達機能「キーバンク」の実力",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news044.html",
-      "pubDate": "2026-12-03T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 「AI企業にデータを渡せば、将来の敵になる」　金融・製薬がAnthropicを拒否した理由",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/03/news059.html",
       "pubDate": "2026-12-03T03:00:00.000Z"
     },
     {
@@ -168,14 +176,6 @@
       "title": "拘束記者「目的外の活動」露当局",
       "link": "https://news.yahoo.co.jp/pickup/6604866?source=rss",
       "pubDate": "2026-12-02T23:38:50.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "九州から東北 突風や強い雨に注意",
-      "link": "https://news.yahoo.co.jp/pickup/6604864?source=rss",
-      "pubDate": "2026-12-02T23:14:59.000Z"
     },
     {
       "category": "科学",
