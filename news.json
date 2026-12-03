@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:00:55.700Z",
+  "updatedAt": "2026-12-03T07:15:33.677Z",
   "items": [
     {
       "category": "国内",
@@ -8,6 +8,14 @@
       "title": "命守るホームドア 現在の設置状況",
       "link": "https://news.yahoo.co.jp/pickup/6604926?source=rss",
       "pubDate": "2026-12-03T06:42:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 手のひらサイズのAIデバイス「VIVEE」の国内販売が開始　税込み1万9900円",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news073.html",
+      "pubDate": "2026-12-03T06:27:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -80,14 +88,6 @@
       "title": "[ITmedia PC USER] ASUS、ローカルAI利用向けのIntel Arc Pro B70搭載AIアクセラレーター",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news066.html",
       "pubDate": "2026-12-03T04:57:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] NTTPC、企業向けネットサービス「Prime ConnectONE」に10Gbps接続対応の新プラン2タイプを追加",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news065.html",
-      "pubDate": "2026-12-03T04:41:00.000Z"
     },
     {
       "category": "国内",
