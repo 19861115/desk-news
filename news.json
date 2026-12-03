@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:00:55.930Z",
+  "updatedAt": "2026-12-03T23:15:32.731Z",
   "items": [
     {
       "category": "国際",
@@ -10,12 +10,28 @@
       "pubDate": "2026-12-03T22:52:20.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める　トランプ大統領はSNSで擁護",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003710/",
+      "pubDate": "2026-12-03T22:48:30.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "おこめ券採用 わずか35市区町村",
       "link": "https://news.yahoo.co.jp/pickup/6604982?source=rss",
       "pubDate": "2026-12-03T22:44:39.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] サンリオ「なんとなく市場調査」から抜け出せたワケ　リサーチャーは「たった2人」、何を変えた？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/04/news007.html",
+      "pubDate": "2026-12-03T22:30:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -39,22 +55,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] 「AI利用率ほぼ100％」はゴールではなかった　DXC Japanが次に「全社員FDE化」を掲げる理由",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news022.html",
-      "pubDate": "2026-12-03T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] ECC 6.0ユーザーの4社に1社が「使い続ける」　2年連続で増える第三者保守",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news033.html",
-      "pubDate": "2026-12-03T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] OpenAIとSalesforceが提携拡大　ChatGPTから商談更新、AIエージェント「dots」にも対応",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news034.html",
       "pubDate": "2026-12-03T22:00:00.000Z"
     },
     {
