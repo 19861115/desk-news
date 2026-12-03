@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-03T03:45:40.086Z",
+  "updatedAt": "2026-12-03T04:00:53.406Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "小惑星に有機リン酸エステル 初",
+      "link": "https://news.yahoo.co.jp/pickup/6604904?source=rss",
+      "pubDate": "2026-12-03T03:49:00.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "読書記録をSNS投稿 若者に広がる",
+      "link": "https://news.yahoo.co.jp/pickup/6604900?source=rss",
+      "pubDate": "2026-12-03T03:45:53.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -178,6 +194,22 @@
       "pubDate": "2026-12-02T12:51:28.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが1億8000万画素センサーを採用した新型カメラの開発を発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/18000-1.html",
+      "pubDate": "2026-12-02T10:51:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「XF50-140mmF2.8 R LM OIS WR II」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/xf50-140mmf28-r-lm-ois-wr-ii.html",
+      "pubDate": "2026-12-02T10:33:56.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -192,6 +224,14 @@
       "title": "訪中の金氏 身体情報漏えい警戒か",
       "link": "https://news.yahoo.co.jp/pickup/6604826?source=rss",
       "pubDate": "2026-12-02T10:07:33.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「X-T6」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6-13.html",
+      "pubDate": "2026-12-02T10:02:31.000Z"
     },
     {
       "category": "国際",
@@ -218,12 +258,20 @@
       "pubDate": "2026-12-02T08:11:07.000Z"
     },
     {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "来春の花粉 飛散早い所多い見込み",
-      "link": "https://news.yahoo.co.jp/pickup/6604795?source=rss",
-      "pubDate": "2026-12-02T07:52:52.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが間もなく「α7SIII」をアップデートする？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siii.html",
+      "pubDate": "2026-12-02T08:05:57.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンが2027年初頭に新しいフルサイズカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-3.html",
+      "pubDate": "2026-12-02T02:51:39.000Z"
     },
     {
       "category": "IT",
@@ -232,14 +280,6 @@
       "title": "K-POP界に激震 AI歌手の曲が1位",
       "link": "https://news.yahoo.co.jp/pickup/6604709?source=rss",
       "pubDate": "2026-12-01T10:24:38.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "首相のX 著作権者の許可得ず投稿",
-      "link": "https://news.yahoo.co.jp/pickup/6604615?source=rss",
-      "pubDate": "2026-11-30T13:57:56.000Z"
     }
   ]
 }
