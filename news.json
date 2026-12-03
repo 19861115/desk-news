@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:30:46.247Z",
+  "updatedAt": "2026-12-03T02:45:35.320Z",
   "items": [
     {
       "category": "経済",
@@ -18,6 +18,46 @@
       "pubDate": "2026-12-03T02:18:23.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 薄型スマホ「iPhone Air」が&quot;厳選目玉商品”として23％オフに　256GBと512GBがおトク",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news060.html",
+      "pubDate": "2026-12-03T02:18:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] モトローラ、メーカー保証対象の即日修理サービスを開始　iCrackedと連携　まずは新宿と横浜で",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news058.html",
+      "pubDate": "2026-12-03T02:14:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 約6.9型のエントリースマホ「moto g06」が27％オフの1万9500円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news057.html",
+      "pubDate": "2026-12-03T02:09:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] りそなHD社長、事業承継支援「自分たちだけでは制約」　M＆Aキャピタル提携で",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/03/2000003676/",
+      "pubDate": "2026-12-03T02:05:16.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 楽天モバイルとY!mobile、ZTE製エントリー5Gスマホ「nubia S3」を12月10日発売　MNPでお得に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news056.html",
+      "pubDate": "2026-12-03T02:01:00.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -34,44 +74,12 @@
       "pubDate": "2026-12-03T01:48:38.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 社内コードの7割超をAIが書くOracle　新製品で脆弱性の発見と修正もAIに任せる",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news006.html",
-      "pubDate": "2026-12-03T01:40:00.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "ノーベル賞委員長 事実上の解任",
       "link": "https://news.yahoo.co.jp/pickup/6604881?source=rss",
       "pubDate": "2026-12-03T01:37:41.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「トイザらス」公式アプリに不正アクセス、個人情報流出のおそれ　認証情報悪用されたか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003672/",
-      "pubDate": "2026-12-03T01:34:37.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] PayPayとPayPayカードのキャンペーンまとめ【12月3日最新版】　スクラッチくじで最大全額還元、対象商品で最大20％還元も",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news053.html",
-      "pubDate": "2026-12-03T01:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 財務幹部の54％が人員・コスト削減でAI予算を確保へ　AI定着前に人員を減らすと何が起きるか",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news014.html",
-      "pubDate": "2026-12-03T01:30:00.000Z"
     },
     {
       "category": "経済",
@@ -96,14 +104,6 @@
       "title": "現役世代の保険料負担軽減へ 調整",
       "link": "https://news.yahoo.co.jp/pickup/6604877?source=rss",
       "pubDate": "2026-12-03T01:14:32.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「Apple Watch Series 12（GPSモデル）」が13％オフで7万円に：Amazonブラックフライデー",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news043.html",
-      "pubDate": "2026-12-03T01:00:00.000Z"
     },
     {
       "category": "経済",
