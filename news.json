@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-03T02:45:35.320Z",
+  "updatedAt": "2026-12-03T03:00:53.081Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "免許証 様式改定かたるメール注意",
+      "link": "https://news.yahoo.co.jp/pickup/6604888?source=rss",
+      "pubDate": "2026-12-03T02:52:45.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -272,14 +280,6 @@
       "title": "首相のX 著作権者の許可得ず投稿",
       "link": "https://news.yahoo.co.jp/pickup/6604615?source=rss",
       "pubDate": "2026-11-30T13:57:56.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "AIが暗号解読のうわさ 懸念広がる",
-      "link": "https://news.yahoo.co.jp/pickup/6604578?source=rss",
-      "pubDate": "2026-11-30T08:54:52.000Z"
     }
   ]
 }
