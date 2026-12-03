@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-03T10:45:34.975Z",
+  "updatedAt": "2026-12-03T11:00:55.939Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "馬喰町駅事件 AIの画像がSNS拡散",
+      "link": "https://news.yahoo.co.jp/pickup/6604955?source=rss",
+      "pubDate": "2026-12-03T10:53:10.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "年末年始 国内旅行者6年ぶり減か",
+      "link": "https://news.yahoo.co.jp/pickup/6604954?source=rss",
+      "pubDate": "2026-12-03T10:48:12.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -210,14 +226,6 @@
       "pubDate": "2026-12-03T02:52:45.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "六本木「ロアビル」21日から解体",
-      "link": "https://news.yahoo.co.jp/pickup/6604887?source=rss",
-      "pubDate": "2026-12-03T02:25:35.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -272,14 +280,6 @@
       "title": "富士フイルムが「X-T6」を正式発表（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/x-t6-13.html",
       "pubDate": "2026-12-02T10:02:31.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "K-POP界に激震 AI歌手の曲が1位",
-      "link": "https://news.yahoo.co.jp/pickup/6604709?source=rss",
-      "pubDate": "2026-12-01T10:24:38.000Z"
     }
   ]
 }
