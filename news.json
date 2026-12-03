@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-03T01:45:35.574Z",
+  "updatedAt": "2026-12-03T02:00:59.848Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "失効免許の流用 10府県警でも確認",
+      "link": "https://news.yahoo.co.jp/pickup/6604883?source=rss",
+      "pubDate": "2026-12-03T01:55:42.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ガソリン価格 3日から補助金縮小",
+      "link": "https://news.yahoo.co.jp/pickup/6604882?source=rss",
+      "pubDate": "2026-12-03T01:48:38.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -130,44 +146,12 @@
       "pubDate": "2026-12-02T14:05:56.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "高市氏 21年の関氏パーティー参加",
-      "link": "https://news.yahoo.co.jp/pickup/6604848?source=rss",
-      "pubDate": "2026-12-02T13:39:40.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "肥満症治療 初の経口薬を承認へ",
       "link": "https://news.yahoo.co.jp/pickup/6604840?source=rss",
       "pubDate": "2026-12-02T12:51:28.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "背徳グルメ 健康志向でなぜ人気",
-      "link": "https://news.yahoo.co.jp/pickup/6604841?source=rss",
-      "pubDate": "2026-12-02T12:48:58.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが1億8000万画素センサーを採用した新型カメラの開発を発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/18000-1.html",
-      "pubDate": "2026-12-02T10:51:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが「XF50-140mmF2.8 R LM OIS WR II」を正式発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/xf50-140mmf28-r-lm-ois-wr-ii.html",
-      "pubDate": "2026-12-02T10:33:56.000Z"
     },
     {
       "category": "IT",
@@ -184,14 +168,6 @@
       "title": "訪中の金氏 身体情報漏えい警戒か",
       "link": "https://news.yahoo.co.jp/pickup/6604826?source=rss",
       "pubDate": "2026-12-02T10:07:33.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが「X-T6」を正式発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-13.html",
-      "pubDate": "2026-12-02T10:02:31.000Z"
     },
     {
       "category": "国際",
@@ -218,28 +194,12 @@
       "pubDate": "2026-12-02T08:11:07.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが間もなく「α7SIII」をアップデートする？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7siii.html",
-      "pubDate": "2026-12-02T08:05:57.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "来春の花粉 飛散早い所多い見込み",
       "link": "https://news.yahoo.co.jp/pickup/6604795?source=rss",
       "pubDate": "2026-12-02T07:52:52.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが2027年初頭に新しいフルサイズカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-3.html",
-      "pubDate": "2026-12-02T02:51:39.000Z"
     },
     {
       "category": "科学",
