@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-03T08:30:43.609Z",
+  "updatedAt": "2026-12-03T08:45:33.989Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "ネパール災害 不明3915人死亡認定",
+      "link": "https://news.yahoo.co.jp/pickup/6604940?source=rss",
+      "pubDate": "2026-12-03T08:34:34.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "丸亀製麺 12/24のディナー休業",
+      "link": "https://news.yahoo.co.jp/pickup/6604938?source=rss",
+      "pubDate": "2026-12-03T08:29:52.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -16,6 +32,14 @@
       "title": "熱中症とアルツハイマー関連 研究",
       "link": "https://news.yahoo.co.jp/pickup/6604935?source=rss",
       "pubDate": "2026-12-03T08:01:04.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 画面に“切り欠きなし”のハイエンド機「nubia Z70 Ultra」が11％オフの10万6800円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news078.html",
+      "pubDate": "2026-12-03T08:00:00.000Z"
     },
     {
       "category": "国内",
@@ -88,14 +112,6 @@
       "title": "命守るホームドア 現在の設置状況",
       "link": "https://news.yahoo.co.jp/pickup/6604926?source=rss",
       "pubDate": "2026-12-03T06:42:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 手のひらサイズのAIデバイス「VIVEE」の国内販売が開始　税込み1万9900円",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news073.html",
-      "pubDate": "2026-12-03T06:27:00.000Z"
     },
     {
       "category": "国内",
@@ -210,28 +226,12 @@
       "pubDate": "2026-12-03T01:55:42.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ガソリン価格 3日から補助金縮小",
-      "link": "https://news.yahoo.co.jp/pickup/6604882?source=rss",
-      "pubDate": "2026-12-03T01:48:38.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "ノーベル賞委員長 事実上の解任",
       "link": "https://news.yahoo.co.jp/pickup/6604881?source=rss",
       "pubDate": "2026-12-03T01:37:41.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "拘束記者「目的外の活動」露当局",
-      "link": "https://news.yahoo.co.jp/pickup/6604866?source=rss",
-      "pubDate": "2026-12-02T23:38:50.000Z"
     },
     {
       "category": "科学",
