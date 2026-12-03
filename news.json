@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:30:44.632Z",
+  "updatedAt": "2026-12-03T07:45:33.806Z",
   "items": [
     {
       "category": "科学",
@@ -8,6 +8,30 @@
       "title": "子の口の異物を放置 歯科医師警鐘",
       "link": "https://news.yahoo.co.jp/pickup/6604930?source=rss",
       "pubDate": "2026-12-03T07:24:24.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] iPhone Duo向けアプリ開発は難しい――「Yahoo!乗換案内」が発売初日に対応するまでの泥臭い舞台裏",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news075.html",
+      "pubDate": "2026-12-03T07:20:00.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが「Z70」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z70-3.html",
+      "pubDate": "2026-12-03T07:14:51.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 実売1万9800円＆国内1年保証の15.6型モバイルディスプレイ「UQ-PM156Q」を試す――65Wパススルー給電と1kg切りの軽さが光る堅実モデル",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news072.html",
+      "pubDate": "2026-12-03T07:00:00.000Z"
     },
     {
       "category": "国内",
@@ -58,14 +82,6 @@
       "pubDate": "2026-12-03T05:22:19.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ロジクール、学校での利用に向くキーボード一体型iPadケース",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news067.html",
-      "pubDate": "2026-12-03T05:22:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -88,14 +104,6 @@
       "title": "露がウ各地に大規模攻撃 24人死亡",
       "link": "https://news.yahoo.co.jp/pickup/6604913?source=rss",
       "pubDate": "2026-12-03T05:04:46.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ASUS、ローカルAI利用向けのIntel Arc Pro B70搭載AIアクセラレーター",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news066.html",
-      "pubDate": "2026-12-03T04:57:00.000Z"
     },
     {
       "category": "国内",
@@ -264,14 +272,6 @@
       "title": "ソニーが間もなく「α7SIII」をアップデートする？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/7siii.html",
       "pubDate": "2026-12-02T08:05:57.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが2027年初頭に新しいフルサイズカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-3.html",
-      "pubDate": "2026-12-02T02:51:39.000Z"
     },
     {
       "category": "IT",
