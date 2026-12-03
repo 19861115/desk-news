@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:30:50.494Z",
+  "updatedAt": "2026-12-03T05:45:33.182Z",
   "items": [
     {
       "category": "国際",
@@ -8,6 +8,14 @@
       "title": "ロシア 北朝鮮との関係悪化を否定",
       "link": "https://news.yahoo.co.jp/pickup/6604917?source=rss",
       "pubDate": "2026-12-03T05:22:19.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ロジクール、学校での利用に向くキーボード一体型iPadケース",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news067.html",
+      "pubDate": "2026-12-03T05:22:00.000Z"
     },
     {
       "category": "経済",
@@ -37,6 +45,14 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ASUS、ローカルAI利用向けのIntel Arc Pro B70搭載AIアクセラレーター",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news066.html",
+      "pubDate": "2026-12-03T04:57:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
       "title": "[ITmedia PC USER] NTTPC、企業向けネットサービス「Prime ConnectONE」に10Gbps接続対応の新プラン2タイプを追加",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news065.html",
       "pubDate": "2026-12-03T04:41:00.000Z"
@@ -48,6 +64,14 @@
       "title": "9条巡り自民「国防規定を明確に」",
       "link": "https://news.yahoo.co.jp/pickup/6604910?source=rss",
       "pubDate": "2026-12-03T04:40:18.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ポケポケ、「ルギア」登場の拡張パック「銀海の伝説」追加　すぐ遊べるレンタルデッキもプレゼント",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news064.html",
+      "pubDate": "2026-12-03T04:32:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -66,14 +90,6 @@
       "pubDate": "2026-12-03T04:09:47.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
-      "pubDate": "2026-12-03T04:06:27.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -88,22 +104,6 @@
       "title": "読書記録をSNS投稿 若者に広がる",
       "link": "https://news.yahoo.co.jp/pickup/6604900?source=rss",
       "pubDate": "2026-12-03T03:45:53.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「日本こそ最良のパートナー」──クアルコムが日本にロボット開発拠点　その狙いは",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003678/",
-      "pubDate": "2026-12-03T03:35:56.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] サムスン若手社員は「Galaxy Z Fold8」の何にほれ込んだのか",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news063.html",
-      "pubDate": "2026-12-03T03:15:00.000Z"
     },
     {
       "category": "経済",
@@ -218,6 +218,22 @@
       "pubDate": "2026-12-02T12:51:28.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが1億8000万画素センサーを採用した新型カメラの開発を発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/18000-1.html",
+      "pubDate": "2026-12-02T10:51:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「XF50-140mmF2.8 R LM OIS WR II」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/xf50-140mmf28-r-lm-ois-wr-ii.html",
+      "pubDate": "2026-12-02T10:33:56.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -226,12 +242,36 @@
       "pubDate": "2026-12-02T10:13:04.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「X-T6」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6-13.html",
+      "pubDate": "2026-12-02T10:02:31.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "広く暖かい日続く 大掃除チャンス",
       "link": "https://news.yahoo.co.jp/pickup/6604801?source=rss",
       "pubDate": "2026-12-02T08:11:07.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが間もなく「α7SIII」をアップデートする？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siii.html",
+      "pubDate": "2026-12-02T08:05:57.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンが2027年初頭に新しいフルサイズカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-3.html",
+      "pubDate": "2026-12-02T02:51:39.000Z"
     },
     {
       "category": "IT",
