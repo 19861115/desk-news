@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-03T09:30:46.269Z",
+  "updatedAt": "2026-12-03T09:45:35.492Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "赤字のクールジャパン機構 廃止へ",
+      "link": "https://news.yahoo.co.jp/pickup/6604949?source=rss",
+      "pubDate": "2026-12-03T09:30:51.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -16,6 +24,14 @@
       "title": "失業後の再就職 早期なら手当増へ",
       "link": "https://news.yahoo.co.jp/pickup/6604947?source=rss",
       "pubDate": "2026-12-03T09:13:30.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 縦折りスマホ「Galaxy Z Flip8」、楽天モバイルにMNPで最大2万8000ポイント還元、2年間5万円台に【スマホお得情報】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news080.html",
+      "pubDate": "2026-12-03T08:51:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -114,14 +130,6 @@
       "pubDate": "2026-12-03T07:14:51.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 実売1万9800円＆国内1年保証の15.6型モバイルディスプレイ「UQ-PM156Q」を試す――65Wパススルー給電と1kg切りの軽さが光る堅実モデル",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news072.html",
-      "pubDate": "2026-12-03T07:00:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -144,14 +152,6 @@
       "title": "ロシア 北朝鮮との関係悪化を否定",
       "link": "https://news.yahoo.co.jp/pickup/6604917?source=rss",
       "pubDate": "2026-12-03T05:22:19.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "フアンCEO NVIDIA離れ寂しかった",
-      "link": "https://news.yahoo.co.jp/pickup/6604914?source=rss",
-      "pubDate": "2026-12-03T05:19:49.000Z"
     },
     {
       "category": "国際",
