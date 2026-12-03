@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-03T23:30:42.791Z",
+  "updatedAt": "2026-12-03T23:45:39.102Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 本番DB削除、単位違いの送金……AIエージェントの“やらかし”108件の再現性をテスト　主要5モデルのミス再発率は最大3割",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003638/",
+      "pubDate": "2026-12-03T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 月4800件の修理「誰かいける人は？」から脱却　UCCグループのコーヒーマシン「出張修理」を変えたアサイン改革",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/04/news009.html",
+      "pubDate": "2026-12-03T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「AI社員」が作った資料、人の書類よりチェックが甘くなる？　ボストン大・BCGが管理職800人で実験",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003675/",
+      "pubDate": "2026-12-03T23:00:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -32,30 +56,6 @@
       "title": "[ITmedia ビジネスオンライン] サンリオ「なんとなく市場調査」から抜け出せたワケ　リサーチャーは「たった2人」、何を変えた？",
       "link": "https://www.itmedia.co.jp/business/articles/2612/04/news007.html",
       "pubDate": "2026-12-03T22:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] Claudeを自社データセンターで稼働、運用はAWS　顧客とAWSが決める「条件」とは",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news037.html",
-      "pubDate": "2026-12-03T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] モスフードサービスが脱「紙とExcel」　基幹システム刷新に向け、統合マスター基盤導入",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news040.html",
-      "pubDate": "2026-12-03T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 「AI利用率ほぼ100％」はゴールではなかった　DXC Japanが次に「全社員FDE化」を掲げる理由",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news022.html",
-      "pubDate": "2026-12-03T22:00:00.000Z"
     },
     {
       "category": "経済",
@@ -194,28 +194,12 @@
       "pubDate": "2026-12-03T08:01:04.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンが「Z DX 8-16mm f/2.8 VR」の開発を発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z-dx-8-16mm-f28-vr.html",
-      "pubDate": "2026-12-03T07:34:33.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "子の口の異物を放置 歯科医師警鐘",
       "link": "https://news.yahoo.co.jp/pickup/6604930?source=rss",
       "pubDate": "2026-12-03T07:24:24.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンが「Z70」を正式発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70-3.html",
-      "pubDate": "2026-12-03T07:14:51.000Z"
     },
     {
       "category": "国際",
@@ -256,30 +240,6 @@
       "title": "免許証 様式改定かたるメール注意",
       "link": "https://news.yahoo.co.jp/pickup/6604888?source=rss",
       "pubDate": "2026-12-03T02:52:45.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが1億8000万画素センサーを採用した新型カメラの開発を発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/18000-1.html",
-      "pubDate": "2026-12-02T10:51:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが「XF50-140mmF2.8 R LM OIS WR II」を正式発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/xf50-140mmf28-r-lm-ois-wr-ii.html",
-      "pubDate": "2026-12-02T10:33:56.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが「X-T6」を正式発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-13.html",
-      "pubDate": "2026-12-02T10:02:31.000Z"
     }
   ]
 }
