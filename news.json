@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:15:35.987Z",
+  "updatedAt": "2026-12-03T10:30:47.647Z",
   "items": [
     {
       "category": "経済",
@@ -98,14 +98,6 @@
       "pubDate": "2026-12-03T07:37:00.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンが「Z DX 8-16mm f/2.8 VR」の開発を発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z-dx-8-16mm-f28-vr.html",
-      "pubDate": "2026-12-03T07:34:33.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -120,14 +112,6 @@
       "title": "[ITmedia Mobile] iPhone Duo向けアプリ開発は難しい――「Yahoo!乗換案内」が発売初日に対応するまでの泥臭い舞台裏",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news075.html",
       "pubDate": "2026-12-03T07:20:00.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンが「Z70」を正式発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70-3.html",
-      "pubDate": "2026-12-03T07:14:51.000Z"
     },
     {
       "category": "国内",
@@ -242,36 +226,12 @@
       "pubDate": "2026-12-02T14:05:56.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが1億8000万画素センサーを採用した新型カメラの開発を発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/18000-1.html",
-      "pubDate": "2026-12-02T10:51:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが「XF50-140mmF2.8 R LM OIS WR II」を正式発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/xf50-140mmf28-r-lm-ois-wr-ii.html",
-      "pubDate": "2026-12-02T10:33:56.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "京都銀行 1万人超個人情報漏えい",
       "link": "https://news.yahoo.co.jp/pickup/6604828?source=rss",
       "pubDate": "2026-12-02T10:13:04.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが「X-T6」を正式発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-13.html",
-      "pubDate": "2026-12-02T10:02:31.000Z"
     },
     {
       "category": "IT",
