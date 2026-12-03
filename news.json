@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-03T00:30:44.707Z",
+  "updatedAt": "2026-12-03T00:45:33.630Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 京都銀行、ローン申込者情報1万人分漏えい　免許証やマイナ画像26人分も　NTTデータのシステムに不正アクセス",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003658/",
+      "pubDate": "2026-12-03T00:10:46.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -55,14 +63,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] 6割超の本番AI、KPIを達成できていなかった　IDC調査",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html",
-      "pubDate": "2026-12-02T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 機密情報・個人情報の漏えいは約1.6倍　シャドーITのトラブル経験率をLINE WORKSが発表",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/02/news045.html",
       "pubDate": "2026-12-02T23:00:00.000Z"
     },
     {
