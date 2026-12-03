@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-03T11:00:55.939Z",
+  "updatedAt": "2026-12-03T11:15:36.859Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "今年の車「エルグランド」に決定",
+      "link": "https://news.yahoo.co.jp/pickup/6604953?source=rss",
+      "pubDate": "2026-12-03T11:09:15.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -200,14 +208,6 @@
       "title": "読書記録をSNS投稿 若者に広がる",
       "link": "https://news.yahoo.co.jp/pickup/6604900?source=rss",
       "pubDate": "2026-12-03T03:45:53.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "シマノ会長 島野容三さんが死去",
-      "link": "https://news.yahoo.co.jp/pickup/6604896?source=rss",
-      "pubDate": "2026-12-03T03:10:31.000Z"
     },
     {
       "category": "科学",
