@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-03T04:00:53.406Z",
+  "updatedAt": "2026-12-03T04:15:36.075Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "熊本県で震度4 津波の心配なし",
+      "link": "https://news.yahoo.co.jp/pickup/6604906?source=rss",
+      "pubDate": "2026-12-03T04:09:47.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -16,6 +24,14 @@
       "title": "読書記録をSNS投稿 若者に広がる",
       "link": "https://news.yahoo.co.jp/pickup/6604900?source=rss",
       "pubDate": "2026-12-03T03:45:53.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「日本こそ最良のパートナー」──クアルコムが日本にロボット開発拠点　その狙いは",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003678/",
+      "pubDate": "2026-12-03T03:35:56.000Z"
     },
     {
       "category": "ITmedia",
@@ -72,14 +88,6 @@
       "title": "免許証 様式改定かたるメール注意",
       "link": "https://news.yahoo.co.jp/pickup/6604888?source=rss",
       "pubDate": "2026-12-03T02:52:45.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 不正ログイン対策サービスに不正アクセス　AOKIのネット通販で個人情報漏えいか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003677/",
-      "pubDate": "2026-12-03T02:46:17.000Z"
     },
     {
       "category": "経済",
@@ -168,14 +176,6 @@
       "title": "九州から東北 突風や強い雨に注意",
       "link": "https://news.yahoo.co.jp/pickup/6604864?source=rss",
       "pubDate": "2026-12-02T23:14:59.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "日米財務相会談を実施へ 円安焦点",
-      "link": "https://news.yahoo.co.jp/pickup/6604856?source=rss",
-      "pubDate": "2026-12-02T21:39:34.000Z"
     },
     {
       "category": "科学",
