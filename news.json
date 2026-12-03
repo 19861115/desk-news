@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-03T00:00:59.130Z",
+  "updatedAt": "2026-12-03T00:15:35.717Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "米フォード SUV80万台をリコール",
+      "link": "https://news.yahoo.co.jp/pickup/6604871?source=rss",
+      "pubDate": "2026-12-03T00:07:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -10,20 +18,28 @@
       "pubDate": "2026-12-02T23:38:50.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Google、音声対話モデル「Gemini 4 Live」発表　応答開始まで0.39秒に　70以上の言語の同時通訳モデルも",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003657/",
+      "pubDate": "2026-12-02T23:33:22.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「ヒューマノイドのハッキングはWebよりもシャレにならない」　日本のロボットベンチャーがわざわざ独自チップを作った理由",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003652/",
+      "pubDate": "2026-12-02T23:30:00.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "九州から東北 突風や強い雨に注意",
       "link": "https://news.yahoo.co.jp/pickup/6604864?source=rss",
       "pubDate": "2026-12-02T23:14:59.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "米フォード SUV70万台をリコール",
-      "link": "https://news.yahoo.co.jp/pickup/6604862?source=rss",
-      "pubDate": "2026-12-02T23:02:51.000Z"
     },
     {
       "category": "ITmedia",
@@ -64,22 +80,6 @@
       "title": "日銀が追加利上げの公算 1.5%に",
       "link": "https://news.yahoo.co.jp/pickup/6604860?source=rss",
       "pubDate": "2026-12-02T22:41:57.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] フィジカルAIに「結局、何を任せたらいい？」　デモに惑わされず、本質を見抜け",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/03/news032.html",
-      "pubDate": "2026-12-02T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] ソニーは「プロ文系」、NECは「異動できる人」を重宝　AI時代に必須な“小さな学び直し”",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/03/news017.html",
-      "pubDate": "2026-12-02T22:00:00.000Z"
     },
     {
       "category": "国内",
