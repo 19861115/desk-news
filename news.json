@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-03T01:30:44.219Z",
+  "updatedAt": "2026-12-03T01:45:35.574Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "ノーベル賞委員長 事実上の解任",
+      "link": "https://news.yahoo.co.jp/pickup/6604881?source=rss",
+      "pubDate": "2026-12-03T01:37:41.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -24,6 +32,14 @@
       "title": "現役世代の保険料負担軽減へ 調整",
       "link": "https://news.yahoo.co.jp/pickup/6604877?source=rss",
       "pubDate": "2026-12-03T01:14:32.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「Apple Watch Series 12（GPSモデル）」が13％オフで7万円に：Amazonブラックフライデー",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news043.html",
+      "pubDate": "2026-12-03T01:00:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -72,14 +88,6 @@
       "title": "[ITmedia News] Google、音声対話モデル「Gemini 4 Live」発表　応答開始まで0.39秒に　70以上の言語の同時通訳モデルも",
       "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003657/",
       "pubDate": "2026-12-02T23:33:22.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「ヒューマノイドのハッキングはWebよりもシャレにならない」　日本のロボットベンチャーがわざわざ独自チップを作った理由",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003652/",
-      "pubDate": "2026-12-02T23:30:00.000Z"
     },
     {
       "category": "国内",
@@ -224,14 +232,6 @@
       "title": "来春の花粉 飛散早い所多い見込み",
       "link": "https://news.yahoo.co.jp/pickup/6604795?source=rss",
       "pubDate": "2026-12-02T07:52:52.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ウの戦域拡大に苦言 欧州ジレンマ",
-      "link": "https://news.yahoo.co.jp/pickup/6604773?source=rss",
-      "pubDate": "2026-12-02T04:55:43.000Z"
     },
     {
       "category": "デジカメinfo",
