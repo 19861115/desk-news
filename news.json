@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-03T08:00:52.269Z",
+  "updatedAt": "2026-12-03T08:15:34.323Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "熱中症とアルツハイマー関連 研究",
+      "link": "https://news.yahoo.co.jp/pickup/6604935?source=rss",
+      "pubDate": "2026-12-03T08:01:04.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "へき地で続く医療撤退 打開の試み",
       "link": "https://news.yahoo.co.jp/pickup/6604929?source=rss",
       "pubDate": "2026-12-03T07:44:37.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「teppay」と「モバイルSuica」はどう使い分ける？　シーン別ポイント獲得術を解説",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news076.html",
+      "pubDate": "2026-12-03T07:37:00.000Z"
     },
     {
       "category": "デジカメinfo",
@@ -50,6 +66,14 @@
       "pubDate": "2026-12-03T07:00:00.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「iFace」「humor」のスマホアクセサリーが最大79％オフになる「Hamee 2027福袋」を数量限定販売",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news068.html",
+      "pubDate": "2026-12-03T07:00:00.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -66,28 +90,12 @@
       "pubDate": "2026-12-03T06:27:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] キヤノン、高品位印字が可能な“インク循環機構”を採用したビジネス向けA4インクジェットプリンタ",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news070.html",
-      "pubDate": "2026-12-03T06:16:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "南鳥島レアアース開発 政府投資へ",
       "link": "https://news.yahoo.co.jp/pickup/6604918?source=rss",
       "pubDate": "2026-12-03T06:00:21.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 顧客数は年初の約4倍　世界で急伸する法務AI「Legora」は日本市場をどう開拓するのか",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news038.html",
-      "pubDate": "2026-12-03T06:00:00.000Z"
     },
     {
       "category": "国際",
@@ -232,14 +240,6 @@
       "title": "ブタの腎臓空輸しサルに移植 成功",
       "link": "https://news.yahoo.co.jp/pickup/6604847?source=rss",
       "pubDate": "2026-12-02T14:05:56.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "肥満症治療 初の経口薬を承認へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604840?source=rss",
-      "pubDate": "2026-12-02T12:51:28.000Z"
     },
     {
       "category": "デジカメinfo",
