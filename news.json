@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-03T03:00:53.081Z",
+  "updatedAt": "2026-12-03T03:15:37.788Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "シマノ会長 島野容三さんが死去",
+      "link": "https://news.yahoo.co.jp/pickup/6604896?source=rss",
+      "pubDate": "2026-12-03T03:10:31.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "つのだじろう氏死去 喉頭がんとは",
+      "link": "https://news.yahoo.co.jp/pickup/6604897?source=rss",
+      "pubDate": "2026-12-03T03:10:12.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -8,6 +24,22 @@
       "title": "免許証 様式改定かたるメール注意",
       "link": "https://news.yahoo.co.jp/pickup/6604888?source=rss",
       "pubDate": "2026-12-03T02:52:45.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 不正ログイン対策サービスに不正アクセス　AOKIのネット通販で個人情報漏えいか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003677/",
+      "pubDate": "2026-12-03T02:46:17.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 「純営業収益5割増・1000億円へ」　SMBC日興が米ジェフリーズと新会社を設立する理由",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/03/news050.html",
+      "pubDate": "2026-12-03T02:30:00.000Z"
     },
     {
       "category": "経済",
@@ -29,7 +61,7 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 薄型スマホ「iPhone Air」が&quot;厳選目玉商品”として23％オフに　256GBと512GBがおトク",
+      "title": "[ITmedia Mobile] 薄型スマホ「iPhone Air」が“厳選目玉商品”として23％オフに　256GBと512GBがおトク",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news060.html",
       "pubDate": "2026-12-03T02:18:00.000Z"
     },
@@ -48,22 +80,6 @@
       "title": "[ITmedia Mobile] 約6.9型のエントリースマホ「moto g06」が27％オフの1万9500円に",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news057.html",
       "pubDate": "2026-12-03T02:09:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] りそなHD社長、事業承継支援「自分たちだけでは制約」　M＆Aキャピタル提携で",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/03/2000003676/",
-      "pubDate": "2026-12-03T02:05:16.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 楽天モバイルとY!mobile、ZTE製エントリー5Gスマホ「nubia S3」を12月10日発売　MNPでお得に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news056.html",
-      "pubDate": "2026-12-03T02:01:00.000Z"
     },
     {
       "category": "国内",
@@ -136,14 +152,6 @@
       "title": "九州から東北 突風や強い雨に注意",
       "link": "https://news.yahoo.co.jp/pickup/6604864?source=rss",
       "pubDate": "2026-12-02T23:14:59.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "専属契約巡りウーバー聴取 公取委",
-      "link": "https://news.yahoo.co.jp/pickup/6604861?source=rss",
-      "pubDate": "2026-12-02T22:42:38.000Z"
     },
     {
       "category": "国内",
@@ -256,14 +264,6 @@
       "title": "キヤノンが2027年初頭に新しいフルサイズカメラを発表？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/2027-3.html",
       "pubDate": "2026-12-02T02:51:39.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "幕末の大阪でマダイ庶民食?研究",
-      "link": "https://news.yahoo.co.jp/pickup/6604754?source=rss",
-      "pubDate": "2026-12-02T00:59:38.000Z"
     },
     {
       "category": "IT",
