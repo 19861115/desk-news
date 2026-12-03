@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-03T06:30:45.024Z",
+  "updatedAt": "2026-12-03T06:45:35.991Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "命守るホームドア 現在の設置状況",
+      "link": "https://news.yahoo.co.jp/pickup/6604926?source=rss",
+      "pubDate": "2026-12-03T06:42:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] キヤノン、高品位印字が可能な“インク循環機構”を採用したビジネス向けA4インクジェットプリンタ",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/03/news070.html",
+      "pubDate": "2026-12-03T06:16:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "南鳥島レアアース開発 政府投資へ",
       "link": "https://news.yahoo.co.jp/pickup/6604918?source=rss",
       "pubDate": "2026-12-03T06:00:21.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 顧客数は年初の約4倍　世界で急伸する法務AI「Legora」は日本市場をどう開拓するのか",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news038.html",
+      "pubDate": "2026-12-03T06:00:00.000Z"
     },
     {
       "category": "国際",
@@ -72,22 +96,6 @@
       "title": "9条巡り自民「国防規定を明確に」",
       "link": "https://news.yahoo.co.jp/pickup/6604910?source=rss",
       "pubDate": "2026-12-03T04:40:18.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ポケポケ、「ルギア」登場の拡張パック「銀海の伝説」追加　すぐ遊べるレンタルデッキもプレゼント",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news064.html",
-      "pubDate": "2026-12-03T04:32:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 韓国で広がる「AI眼鏡」不正受験　レンタル業者の正体は高校生　1カ月で26万円の収入　ソウルからヨボセヨ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003680/",
-      "pubDate": "2026-12-03T04:20:00.000Z"
     },
     {
       "category": "国内",
@@ -184,14 +192,6 @@
       "title": "東京と地方の年収差 最大251万円",
       "link": "https://news.yahoo.co.jp/pickup/6604876?source=rss",
       "pubDate": "2026-12-03T01:22:11.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "文科相巡る問題 野党幕引き許さず",
-      "link": "https://news.yahoo.co.jp/pickup/6604879?source=rss",
-      "pubDate": "2026-12-03T01:21:40.000Z"
     },
     {
       "category": "国際",
