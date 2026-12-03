@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-03T08:15:34.323Z",
+  "updatedAt": "2026-12-03T08:30:43.609Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "三菱自「eK」など22万台リコール",
+      "link": "https://news.yahoo.co.jp/pickup/6604939?source=rss",
+      "pubDate": "2026-12-03T08:28:17.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -216,14 +224,6 @@
       "title": "ノーベル賞委員長 事実上の解任",
       "link": "https://news.yahoo.co.jp/pickup/6604881?source=rss",
       "pubDate": "2026-12-03T01:37:41.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "東京と地方の年収差 最大251万円",
-      "link": "https://news.yahoo.co.jp/pickup/6604876?source=rss",
-      "pubDate": "2026-12-03T01:22:11.000Z"
     },
     {
       "category": "国際",
