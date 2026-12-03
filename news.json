@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-03T07:45:33.806Z",
+  "updatedAt": "2026-12-03T08:00:52.269Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "へき地で続く医療撤退 打開の試み",
+      "link": "https://news.yahoo.co.jp/pickup/6604929?source=rss",
+      "pubDate": "2026-12-03T07:44:37.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが「Z DX 8-16mm f/2.8 VR」の開発を発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z-dx-8-16mm-f28-vr.html",
+      "pubDate": "2026-12-03T07:34:33.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -112,14 +128,6 @@
       "title": "9条巡り自民「国防規定を明確に」",
       "link": "https://news.yahoo.co.jp/pickup/6604910?source=rss",
       "pubDate": "2026-12-03T04:40:18.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "熊本県で震度4 津波の心配なし",
-      "link": "https://news.yahoo.co.jp/pickup/6604906?source=rss",
-      "pubDate": "2026-12-03T04:09:47.000Z"
     },
     {
       "category": "科学",
@@ -264,14 +272,6 @@
       "title": "富士フイルムが「X-T6」を正式発表（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/x-t6-13.html",
       "pubDate": "2026-12-02T10:02:31.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが間もなく「α7SIII」をアップデートする？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7siii.html",
-      "pubDate": "2026-12-02T08:05:57.000Z"
     },
     {
       "category": "IT",
