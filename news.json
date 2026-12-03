@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-03T07:15:33.677Z",
+  "updatedAt": "2026-12-03T07:30:44.632Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "子の口の異物を放置 歯科医師警鐘",
+      "link": "https://news.yahoo.co.jp/pickup/6604930?source=rss",
+      "pubDate": "2026-12-03T07:24:24.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -248,14 +256,6 @@
       "title": "富士フイルムが「X-T6」を正式発表（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/x-t6-13.html",
       "pubDate": "2026-12-02T10:02:31.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "広く暖かい日続く 大掃除チャンス",
-      "link": "https://news.yahoo.co.jp/pickup/6604801?source=rss",
-      "pubDate": "2026-12-02T08:11:07.000Z"
     },
     {
       "category": "デジカメinfo",
