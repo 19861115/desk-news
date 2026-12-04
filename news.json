@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T03:15:33.790Z",
+  "updatedAt": "2026-12-04T03:30:43.359Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "20代 3人に1人「職場で孤独」調査",
+      "link": "https://news.yahoo.co.jp/pickup/6605011?source=rss",
+      "pubDate": "2026-12-04T03:19:20.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -168,14 +176,6 @@
       "title": "露軍へ偽装勧誘相次ぐ 東南アジア",
       "link": "https://news.yahoo.co.jp/pickup/6604959?source=rss",
       "pubDate": "2026-12-03T11:40:32.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "今年の車「エルグランド」に決定",
-      "link": "https://news.yahoo.co.jp/pickup/6604953?source=rss",
-      "pubDate": "2026-12-03T11:09:15.000Z"
     },
     {
       "category": "IT",
