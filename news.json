@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T00:15:33.754Z",
+  "updatedAt": "2026-12-04T00:30:54.651Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米 ロシア政府系テレビ記者を拘束",
+      "link": "https://news.yahoo.co.jp/pickup/6604991?source=rss",
+      "pubDate": "2026-12-04T00:23:56.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -216,14 +224,6 @@
       "title": "ニコンが「Z70」を正式発表（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/z70-3.html",
       "pubDate": "2026-12-03T07:14:51.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "北朝鮮テコンドー 無形文化遺産に",
-      "link": "https://news.yahoo.co.jp/pickup/6604916?source=rss",
-      "pubDate": "2026-12-03T05:19:07.000Z"
     },
     {
       "category": "科学",
