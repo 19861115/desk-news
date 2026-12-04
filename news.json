@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T09:00:52.730Z",
+  "updatedAt": "2026-12-04T09:15:35.397Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] RTX 5070 Laptop搭載ゲーミングノートPC「Lenovo LOQ 15AHP11」が29％オフの24万9280円に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news098.html",
+      "pubDate": "2026-12-04T08:53:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "国民民主党 浅野哲副代表を処分へ",
       "link": "https://news.yahoo.co.jp/pickup/6605046?source=rss",
       "pubDate": "2026-12-04T08:52:23.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 4K有機ELでゲームを高精細に楽しめるゲーミングディスプレイ「MSI MAG 272UP QD-OLED X24」がセールで36％オフの9万9800円に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news097.html",
+      "pubDate": "2026-12-04T08:42:00.000Z"
     },
     {
       "category": "経済",
@@ -21,33 +37,25 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] Wacom Pro Pen 3付属の液晶ペンタブレット「ワコム Cintiq 24」がセールで14％オフの17万7848円に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news096.html",
+      "pubDate": "2026-12-04T08:31:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] クリックの重さや反応位置を好みに調整できるゲーミングマウス「ロジクール G PRO X3 SUPERSTRIKE」がセールで15％オフの2万5000円に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news095.html",
+      "pubDate": "2026-12-04T08:22:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
       "title": "[ITmedia PC USER] 540Hz駆動の27型有機ELゲーミングディスプレイ「ソニー INZONE M10S II」がセールで27％オフの12万7000円に",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news093.html",
       "pubDate": "2026-12-04T08:10:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 大画面で作業しやすいテンキー付き16型ノートPC「HP OmniBook 3 16-bu」がセールで36％オフの14万9800円に",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news092.html",
-      "pubDate": "2026-12-04T08:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ゲームも動画編集もこなせるゲーミングノートPC「Lenovo LOQ 15AHP11」がセールで35％オフの21万9800円に",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news091.html",
-      "pubDate": "2026-12-04T07:56:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] USB Type-C端子のある機器から映像を飛ばせるUGREENのワイヤレスHDMI送受信機が34％オフの9899円で販売中",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news089.html",
-      "pubDate": "2026-12-04T07:36:00.000Z"
     },
     {
       "category": "経済",
@@ -56,14 +64,6 @@
       "title": "109シネマズ 7日は一部除き休館",
       "link": "https://news.yahoo.co.jp/pickup/6605034?source=rss",
       "pubDate": "2026-12-04T07:19:27.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] NTTデータ漏えいで8金融機関がローン申し込みシステム停止　京都銀行はローン申込者情報1万人分漏えい",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
-      "pubDate": "2026-12-04T06:59:52.000Z"
     },
     {
       "category": "経済",
