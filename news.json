@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-04T05:30:51.518Z",
+  "updatedAt": "2026-12-04T05:45:33.417Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AWSとOpenAIが協力してFDEを展開へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+      "pubDate": "2026-12-04T05:08:28.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] スマホのマイナカードで本人確認、メルカリが「DC API」日本初導入　“パスキー乗っ取り”対策に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003727/",
+      "pubDate": "2026-12-04T05:03:01.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] エム・ティ・アイ、ノイズキャンセリングマイクを備えたType-C有線型イヤフォン",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news082.html",
+      "pubDate": "2026-12-04T05:03:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -18,6 +42,14 @@
       "pubDate": "2026-12-04T04:40:00.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ライカが「Q3 43 モノクローム」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/q3-43-2.html",
+      "pubDate": "2026-12-04T04:30:54.000Z"
+    },
+    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -32,30 +64,6 @@
       "title": "丸亀製麺12/24ディナー休業 狙い",
       "link": "https://news.yahoo.co.jp/pickup/6605022?source=rss",
       "pubDate": "2026-12-04T04:25:56.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] JAPANNEXT、200Hz駆動をサポートした27型WQHDゲーミング液晶ディスプレイ",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news080.html",
-      "pubDate": "2026-12-04T04:07:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AIにも&quot;性格&quot;がある　使って分かった任せ方のヒント",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news066.html",
-      "pubDate": "2026-12-04T04:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] AI運行、夜行復権…世界の鉄道技術が集合　ドイツ「イノトランス」に見る最新トレンド",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/04/2000003724/",
-      "pubDate": "2026-12-04T03:54:12.000Z"
     },
     {
       "category": "国際",
@@ -210,12 +218,28 @@
       "pubDate": "2026-12-03T08:01:04.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが「Z DX 8-16mm f/2.8 VR」の開発を発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z-dx-8-16mm-f28-vr.html",
+      "pubDate": "2026-12-03T07:34:33.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "子の口の異物を放置 歯科医師警鐘",
       "link": "https://news.yahoo.co.jp/pickup/6604930?source=rss",
       "pubDate": "2026-12-03T07:24:24.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが「Z70」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z70-3.html",
+      "pubDate": "2026-12-03T07:14:51.000Z"
     },
     {
       "category": "科学",
@@ -240,6 +264,22 @@
       "title": "つのだじろう氏死去 喉頭がんとは",
       "link": "https://news.yahoo.co.jp/pickup/6604897?source=rss",
       "pubDate": "2026-12-03T03:10:12.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが1億8000万画素センサーを採用した新型カメラの開発を発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/18000-1.html",
+      "pubDate": "2026-12-02T10:51:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「XF50-140mmF2.8 R LM OIS WR II」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/xf50-140mmf28-r-lm-ois-wr-ii.html",
+      "pubDate": "2026-12-02T10:33:56.000Z"
     }
   ]
 }
