@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T10:15:34.489Z",
+  "updatedAt": "2026-12-04T10:30:45.214Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "ロシア核研究施設で火災 5人死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6605055?source=rss",
+      "pubDate": "2026-12-04T10:22:50.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -32,14 +40,6 @@
       "title": "[ITmedia News] 109シネマズ、不正アクセスで「休館」　7日月曜、一部除く全劇場で",
       "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
       "pubDate": "2026-12-04T09:41:36.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ロシア核開発拠点で事故 5人死亡",
-      "link": "https://news.yahoo.co.jp/pickup/6605051?source=rss",
-      "pubDate": "2026-12-04T09:39:07.000Z"
     },
     {
       "category": "ITmedia",
