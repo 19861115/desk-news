@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T08:45:38.079Z",
+  "updatedAt": "2026-12-04T09:00:52.730Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "国民民主党 浅野哲副代表を処分へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605046?source=rss",
+      "pubDate": "2026-12-04T08:52:23.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -152,14 +160,6 @@
       "title": "米 ロシア政府系テレビ記者を拘束",
       "link": "https://news.yahoo.co.jp/pickup/6604991?source=rss",
       "pubDate": "2026-12-04T00:23:56.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "破綻恐れ 私大へ募集停止勧告可に",
-      "link": "https://news.yahoo.co.jp/pickup/6604989?source=rss",
-      "pubDate": "2026-12-03T23:44:40.000Z"
     },
     {
       "category": "国際",
