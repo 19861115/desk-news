@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:30:46.014Z",
+  "updatedAt": "2026-12-04T11:45:35.115Z",
   "items": [
     {
       "category": "国際",
@@ -8,6 +8,22 @@
       "title": "尹氏に懲役23年 平壌へ無人機投入",
       "link": "https://news.yahoo.co.jp/pickup/6605058?source=rss",
       "pubDate": "2026-12-04T11:20:21.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ZOZO、取引先1506社の振込口座情報も漏えい　開発環境、顧客データはマスキングも他は対象外",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+      "pubDate": "2026-12-04T11:17:16.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] FPSで素早く正確にエイムしたい人に向く軽量ワイヤレスマウス「Razer DeathAdder V4 Pro」がセールで31％オフの1万9980円に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news112.html",
+      "pubDate": "2026-12-04T10:50:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -48,22 +64,6 @@
       "title": "[ITmedia PC USER] ラピッドトリガー対応のテンキーレスゲーミングキーボード「ロジクール G PRO X TKL RAPID」がセールで26％オフの1万8980円に",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news108.html",
       "pubDate": "2026-12-04T09:50:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
-      "pubDate": "2026-12-04T09:48:16.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 109シネマズ、不正アクセスで「休館」　7日月曜、一部除く全劇場で",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
-      "pubDate": "2026-12-04T09:41:36.000Z"
     },
     {
       "category": "国際",
