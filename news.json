@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-04T11:00:54.253Z",
+  "updatedAt": "2026-12-04T11:15:33.509Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ノートPCの画面を外出先でも広げられる15.6型モバイルディスプレイ「Pixio PX160Wave」がセールで34％オフの1万5800円に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news110.html",
+      "pubDate": "2026-12-04T10:41:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 握りやすさを追求した5ボタンマウス「エレコム EX-G M-XGM10DBBK」がセールで27％オフの990円に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news109.html",
+      "pubDate": "2026-12-04T10:33:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -40,22 +56,6 @@
       "title": "[ITmedia News] 109シネマズ、不正アクセスで「休館」　7日月曜、一部除く全劇場で",
       "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
       "pubDate": "2026-12-04T09:41:36.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] オンライン会議で顔や声をクリアに届けたい人に適したWebカメラ「ロジクール C920n」がセールで22％オフの4831円に",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news107.html",
-      "pubDate": "2026-12-04T09:35:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 隣のコンセントをふさがずノートPCも充電できる薄型充電器「UGREEN Air 100W 急速充電器」がセールで29％オフの5387円に",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news106.html",
-      "pubDate": "2026-12-04T09:32:00.000Z"
     },
     {
       "category": "国際",
