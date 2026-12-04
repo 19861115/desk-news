@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:00:57.029Z",
+  "updatedAt": "2026-12-04T10:15:34.489Z",
   "items": [
     {
       "category": "経済",
@@ -10,12 +10,52 @@
       "pubDate": "2026-12-04T09:52:30.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ラピッドトリガー対応のテンキーレスゲーミングキーボード「ロジクール G PRO X TKL RAPID」がセールで26％オフの1万8980円に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news108.html",
+      "pubDate": "2026-12-04T09:50:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
+      "pubDate": "2026-12-04T09:48:16.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 109シネマズ、不正アクセスで「休館」　7日月曜、一部除く全劇場で",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003741/",
+      "pubDate": "2026-12-04T09:41:36.000Z"
+    },
+    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "ロシア核開発拠点で事故 5人死亡",
       "link": "https://news.yahoo.co.jp/pickup/6605051?source=rss",
       "pubDate": "2026-12-04T09:39:07.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] オンライン会議で顔や声をクリアに届けたい人に適したWebカメラ「ロジクール C920n」がセールで22％オフの4831円に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news107.html",
+      "pubDate": "2026-12-04T09:35:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 隣のコンセントをふさがずノートPCも充電できる薄型充電器「UGREEN Air 100W 急速充電器」がセールで29％オフの5387円に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news106.html",
+      "pubDate": "2026-12-04T09:32:00.000Z"
     },
     {
       "category": "国際",
@@ -40,46 +80,6 @@
       "title": "ルネサスがシャープ亀山第2買収へ",
       "link": "https://news.yahoo.co.jp/pickup/6605048?source=rss",
       "pubDate": "2026-12-04T09:22:50.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] チルトホイール付きの8ボタン静音ワイヤレスマウス「エレコム Precisionist M-PN10MBMSABK」がセールで39％オフの4240円に",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news103.html",
-      "pubDate": "2026-12-04T09:21:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
-      "pubDate": "2026-12-04T09:19:48.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] AEON Payがイオングループ以外でも1.5％還元に　月2万円の上限や優先計算の仕組みを解説",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news102.html",
-      "pubDate": "2026-12-04T09:14:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 4台のマルチペアリングに対応したフルサイズキーボード「エレコム Precisionist TK-PN10FMPABK」がセールで45％オフの4920円に",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news101.html",
-      "pubDate": "2026-12-04T09:04:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] GeForce RTX 5060搭載ゲーミングデスクトップPC「Lenovo LOQ Tower 26ADR10」が38％オフの21万5280円に",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news100.html",
-      "pubDate": "2026-12-04T08:55:00.000Z"
     },
     {
       "category": "国内",
