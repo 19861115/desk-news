@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T00:00:56.055Z",
+  "updatedAt": "2026-12-04T00:15:33.754Z",
   "items": [
     {
       "category": "国内",
@@ -8,6 +8,14 @@
       "title": "破綻恐れ 私大へ募集停止勧告可に",
       "link": "https://news.yahoo.co.jp/pickup/6604989?source=rss",
       "pubDate": "2026-12-03T23:44:40.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] cheero、ケースにカラビナ搭載のイヤーカフ型ワイヤレスイヤフォン発売　200台限定で3480円",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/03/news082.html",
+      "pubDate": "2026-12-03T23:30:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -56,14 +64,6 @@
       "title": "おこめ券採用 わずか35市区町村",
       "link": "https://news.yahoo.co.jp/pickup/6604982?source=rss",
       "pubDate": "2026-12-03T22:44:39.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] サンリオ「なんとなく市場調査」から抜け出せたワケ　リサーチャーは「たった2人」、何を変えた？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/04/news007.html",
-      "pubDate": "2026-12-03T22:30:00.000Z"
     },
     {
       "category": "経済",
