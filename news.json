@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T09:45:36.534Z",
+  "updatedAt": "2026-12-04T10:00:57.029Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "楽天証券 情報漏れで被害補償検討",
+      "link": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
+      "pubDate": "2026-12-04T09:52:30.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -96,14 +104,6 @@
       "title": "神戸で全国初「空室税」可決 解説",
       "link": "https://news.yahoo.co.jp/pickup/6605029?source=rss",
       "pubDate": "2026-12-04T06:53:30.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "Suica新キャラ なぜ酷評から逆転",
-      "link": "https://news.yahoo.co.jp/pickup/6605028?source=rss",
-      "pubDate": "2026-12-04T06:25:45.000Z"
     },
     {
       "category": "国内",
