@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T06:15:34.825Z",
+  "updatedAt": "2026-12-04T06:30:43.003Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "Suica新キャラ なぜ酷評から逆転",
+      "link": "https://news.yahoo.co.jp/pickup/6605028?source=rss",
+      "pubDate": "2026-12-04T06:25:45.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -152,14 +160,6 @@
       "title": "フアン氏 中国に半導体密輸あった",
       "link": "https://news.yahoo.co.jp/pickup/6604981?source=rss",
       "pubDate": "2026-12-03T22:52:20.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "おこめ券採用 わずか35市区町村",
-      "link": "https://news.yahoo.co.jp/pickup/6604982?source=rss",
-      "pubDate": "2026-12-03T22:44:39.000Z"
     },
     {
       "category": "経済",
