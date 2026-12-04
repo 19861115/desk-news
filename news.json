@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T11:15:33.509Z",
+  "updatedAt": "2026-12-04T11:30:46.014Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "尹氏に懲役23年 平壌へ無人機投入",
+      "link": "https://news.yahoo.co.jp/pickup/6605058?source=rss",
+      "pubDate": "2026-12-04T11:20:21.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -168,14 +176,6 @@
       "title": "日米財務相 円安に「高い警戒感」",
       "link": "https://news.yahoo.co.jp/pickup/6604999?source=rss",
       "pubDate": "2026-12-04T01:18:24.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米 ロシア政府系テレビ記者を拘束",
-      "link": "https://news.yahoo.co.jp/pickup/6604991?source=rss",
-      "pubDate": "2026-12-04T00:23:56.000Z"
     },
     {
       "category": "科学",
