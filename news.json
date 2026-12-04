@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T04:15:37.424Z",
+  "updatedAt": "2026-12-04T04:30:45.224Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "丸亀製麺12/24ディナー休業 狙い",
+      "link": "https://news.yahoo.co.jp/pickup/6605022?source=rss",
+      "pubDate": "2026-12-04T04:25:56.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -168,14 +176,6 @@
       "title": "富岳への不正アクセス 理研が謝罪",
       "link": "https://news.yahoo.co.jp/pickup/6604969?source=rss",
       "pubDate": "2026-12-03T13:42:02.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "リニアトンネル掘削完了は25%程度",
-      "link": "https://news.yahoo.co.jp/pickup/6604967?source=rss",
-      "pubDate": "2026-12-03T13:36:10.000Z"
     },
     {
       "category": "IT",
