@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-04T09:15:35.397Z",
+  "updatedAt": "2026-12-04T09:30:43.388Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "タイで娘殺され19年 時効撤廃訴え",
+      "link": "https://news.yahoo.co.jp/pickup/6605050?source=rss",
+      "pubDate": "2026-12-04T09:29:31.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "過熱する「NISAブーム」背景は",
+      "link": "https://news.yahoo.co.jp/pickup/6605052?source=rss",
+      "pubDate": "2026-12-04T09:27:36.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ルネサスがシャープ亀山第2買収へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605048?source=rss",
+      "pubDate": "2026-12-04T09:22:50.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -24,14 +48,6 @@
       "title": "[ITmedia PC USER] 4K有機ELでゲームを高精細に楽しめるゲーミングディスプレイ「MSI MAG 272UP QD-OLED X24」がセールで36％オフの9万9800円に",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news097.html",
       "pubDate": "2026-12-04T08:42:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "月30万円投資も NISAブームの背景",
-      "link": "https://news.yahoo.co.jp/pickup/6605036?source=rss",
-      "pubDate": "2026-12-04T08:33:56.000Z"
     },
     {
       "category": "ITmedia",
@@ -96,14 +112,6 @@
       "title": "ライカが「Q3 43 モノクローム」を正式発表（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/q3-43-2.html",
       "pubDate": "2026-12-04T04:30:54.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "丸亀製麺12/24ディナー休業 狙い",
-      "link": "https://news.yahoo.co.jp/pickup/6605022?source=rss",
-      "pubDate": "2026-12-04T04:25:56.000Z"
     },
     {
       "category": "国際",
@@ -192,14 +200,6 @@
       "title": "AI玩具 子に贈る前に考えたい点",
       "link": "https://news.yahoo.co.jp/pickup/6604960?source=rss",
       "pubDate": "2026-12-03T12:00:50.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "露軍へ偽装勧誘相次ぐ 東南アジア",
-      "link": "https://news.yahoo.co.jp/pickup/6604959?source=rss",
-      "pubDate": "2026-12-03T11:40:32.000Z"
     },
     {
       "category": "IT",
