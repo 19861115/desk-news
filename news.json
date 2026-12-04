@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:01:26.790Z",
+  "updatedAt": "2026-12-04T01:15:36.341Z",
   "items": [
     {
       "category": "国内",
@@ -8,6 +8,14 @@
       "title": "日韓首脳会談1月に福井開催で調整",
       "link": "https://news.yahoo.co.jp/pickup/6604996?source=rss",
       "pubDate": "2026-12-04T00:48:14.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
+      "pubDate": "2026-12-04T00:34:36.000Z"
     },
     {
       "category": "国際",
@@ -55,14 +63,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia ビジネスオンライン] 月4800件の修理「誰かいける人は？」から脱却　UCCグループのコーヒーマシン「出張修理」を変えたアサイン改革",
       "link": "https://www.itmedia.co.jp/business/articles/2612/04/news009.html",
-      "pubDate": "2026-12-03T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「AI社員」が作った資料、人の書類よりチェックが甘くなる？　ボストン大・BCGが管理職800人で実験",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003675/",
       "pubDate": "2026-12-03T23:00:00.000Z"
     },
     {
