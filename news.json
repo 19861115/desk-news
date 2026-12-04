@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T08:00:53.505Z",
+  "updatedAt": "2026-12-04T08:15:34.163Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] USB Type-C端子のある機器から映像を飛ばせるUGREENのワイヤレスHDMI送受信機が34％オフの9899円で販売中",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news089.html",
+      "pubDate": "2026-12-04T07:36:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -56,14 +64,6 @@
       "title": "[ITmedia Mobile] Google Pixelに12月の月例アップデート　カメラや無線充電の不具合を修正",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news087.html",
       "pubDate": "2026-12-04T06:18:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 薄型軽量メカニカルキーボード「Lofree Flow Lite 2」は初代から大きく進化　キータッチ改良にディスプレイも搭載",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news076.html",
-      "pubDate": "2026-12-04T06:00:00.000Z"
     },
     {
       "category": "国内",
