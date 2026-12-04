@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:30:45.224Z",
+  "updatedAt": "2026-12-04T04:45:33.202Z",
   "items": [
     {
       "category": "経済",
@@ -8,6 +8,14 @@
       "title": "丸亀製麺12/24ディナー休業 狙い",
       "link": "https://news.yahoo.co.jp/pickup/6605022?source=rss",
       "pubDate": "2026-12-04T04:25:56.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] AIにも&quot;性格&quot;がある　使って分かった任せ方のヒント",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news066.html",
+      "pubDate": "2026-12-04T04:00:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -80,14 +88,6 @@
       "title": "[ITmedia Mobile] カブアンドは「大株主への集金システム」なのか？　前澤友作氏が“消費者兼株主”の経済合理性を説明",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news075.html",
       "pubDate": "2026-12-04T03:06:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] RTX Sparkで何ができるのか――趣味のMV制作のためにAIエージェントで“マイAI”を作ってみた",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news070.html",
-      "pubDate": "2026-12-04T03:00:00.000Z"
     },
     {
       "category": "経済",
