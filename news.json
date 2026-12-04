@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-03T23:45:39.102Z",
+  "updatedAt": "2026-12-04T00:00:56.055Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "破綻恐れ 私大へ募集停止勧告可に",
+      "link": "https://news.yahoo.co.jp/pickup/6604989?source=rss",
+      "pubDate": "2026-12-03T23:44:40.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -170,14 +178,6 @@
       "pubDate": "2026-12-03T09:14:07.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "失業後の再就職 早期なら手当増へ",
-      "link": "https://news.yahoo.co.jp/pickup/6604947?source=rss",
-      "pubDate": "2026-12-03T09:13:30.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -194,12 +194,28 @@
       "pubDate": "2026-12-03T08:01:04.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが「Z DX 8-16mm f/2.8 VR」の開発を発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z-dx-8-16mm-f28-vr.html",
+      "pubDate": "2026-12-03T07:34:33.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "子の口の異物を放置 歯科医師警鐘",
       "link": "https://news.yahoo.co.jp/pickup/6604930?source=rss",
       "pubDate": "2026-12-03T07:24:24.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが「Z70」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z70-3.html",
+      "pubDate": "2026-12-03T07:14:51.000Z"
     },
     {
       "category": "国際",
@@ -240,6 +256,30 @@
       "title": "免許証 様式改定かたるメール注意",
       "link": "https://news.yahoo.co.jp/pickup/6604888?source=rss",
       "pubDate": "2026-12-03T02:52:45.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが1億8000万画素センサーを採用した新型カメラの開発を発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/18000-1.html",
+      "pubDate": "2026-12-02T10:51:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「XF50-140mmF2.8 R LM OIS WR II」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/xf50-140mmf28-r-lm-ois-wr-ii.html",
+      "pubDate": "2026-12-02T10:33:56.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「X-T6」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6-13.html",
+      "pubDate": "2026-12-02T10:02:31.000Z"
     }
   ]
 }
