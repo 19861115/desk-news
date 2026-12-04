@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:30:49.250Z",
+  "updatedAt": "2026-12-04T07:45:33.264Z",
   "items": [
     {
       "category": "経済",
@@ -10,12 +10,28 @@
       "pubDate": "2026-12-04T07:19:27.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] NTTデータ漏えいで8金融機関がローン申し込みシステム停止　京都銀行はローン申込者情報1万人分漏えい",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
+      "pubDate": "2026-12-04T06:59:52.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "神戸で全国初「空室税」可決 解説",
       "link": "https://news.yahoo.co.jp/pickup/6605029?source=rss",
       "pubDate": "2026-12-04T06:53:30.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ソフトバンクの「AQUOS R11」、MNPや端末返却で2年間8万3760円【スマホお得情報】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news088.html",
+      "pubDate": "2026-12-04T06:43:00.000Z"
     },
     {
       "category": "経済",
@@ -50,28 +66,20 @@
       "pubDate": "2026-12-04T06:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
-      "pubDate": "2026-12-04T06:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 暗号資産大手Coinbaseが「コードレッド」　耐量子暗号移行を最優先に……「自社も暗号資産も安全」とも強調",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003728/",
-      "pubDate": "2026-12-04T05:51:49.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "パーティーに高市氏 文科相認める",
       "link": "https://news.yahoo.co.jp/pickup/6605024?source=rss",
       "pubDate": "2026-12-04T05:00:15.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ライカが「Q3 43 モノクローム」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/q3-43-2.html",
+      "pubDate": "2026-12-04T04:30:54.000Z"
     },
     {
       "category": "経済",
@@ -210,12 +218,28 @@
       "pubDate": "2026-12-03T08:01:04.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが「Z DX 8-16mm f/2.8 VR」の開発を発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z-dx-8-16mm-f28-vr.html",
+      "pubDate": "2026-12-03T07:34:33.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "子の口の異物を放置 歯科医師警鐘",
       "link": "https://news.yahoo.co.jp/pickup/6604930?source=rss",
       "pubDate": "2026-12-03T07:24:24.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが「Z70」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z70-3.html",
+      "pubDate": "2026-12-03T07:14:51.000Z"
     },
     {
       "category": "科学",
@@ -240,6 +264,22 @@
       "title": "つのだじろう氏死去 喉頭がんとは",
       "link": "https://news.yahoo.co.jp/pickup/6604897?source=rss",
       "pubDate": "2026-12-03T03:10:12.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが1億8000万画素センサーを採用した新型カメラの開発を発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/18000-1.html",
+      "pubDate": "2026-12-02T10:51:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「XF50-140mmF2.8 R LM OIS WR II」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/xf50-140mmf28-r-lm-ois-wr-ii.html",
+      "pubDate": "2026-12-02T10:33:56.000Z"
     }
   ]
 }
