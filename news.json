@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:00:57.120Z",
+  "updatedAt": "2026-12-04T02:15:35.074Z",
   "items": [
     {
       "category": "IT",
@@ -8,6 +8,30 @@
       "title": "SNS「年齢制限」見送り検討 なぜ",
       "link": "https://news.yahoo.co.jp/pickup/6605001?source=rss",
       "pubDate": "2026-12-04T01:53:46.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
+      "pubDate": "2026-12-04T01:47:40.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 自社データセンターでClaudeやChatGPTを運用可能に　「AWS AI Factories」がサービス拡充へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+      "pubDate": "2026-12-04T01:41:06.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AWSとOpenAIが協力してFDEを展開へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+      "pubDate": "2026-12-04T01:27:53.000Z"
     },
     {
       "category": "国内",
@@ -34,14 +58,6 @@
       "pubDate": "2026-12-04T01:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 楽天ペイと楽天ポイントのキャンペーンまとめ【12月4日最新版】　1万ポイント以上の還元チャンスが多数",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news065.html",
-      "pubDate": "2026-12-04T01:00:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -50,28 +66,12 @@
       "pubDate": "2026-12-04T00:48:14.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
-      "pubDate": "2026-12-04T00:34:36.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "米 ロシア政府系テレビ記者を拘束",
       "link": "https://news.yahoo.co.jp/pickup/6604991?source=rss",
       "pubDate": "2026-12-04T00:23:56.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 「競合には在庫があります」──なぜ、カウネットはそこまでするのか？　「顧客の不満」に徹底的に向き合うワケ",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/04/news035.html",
-      "pubDate": "2026-12-04T00:20:00.000Z"
     },
     {
       "category": "国内",
