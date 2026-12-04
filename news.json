@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T06:45:33.819Z",
+  "updatedAt": "2026-12-04T07:00:54.292Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "神戸で全国初「空室税」可決 解説",
+      "link": "https://news.yahoo.co.jp/pickup/6605029?source=rss",
+      "pubDate": "2026-12-04T06:53:30.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -160,14 +168,6 @@
       "title": "フアン氏 中国に半導体密輸あった",
       "link": "https://news.yahoo.co.jp/pickup/6604981?source=rss",
       "pubDate": "2026-12-03T22:52:20.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "変わる郵便局「第4の本来業務」",
-      "link": "https://news.yahoo.co.jp/pickup/6604972?source=rss",
-      "pubDate": "2026-12-03T14:39:36.000Z"
     },
     {
       "category": "科学",
