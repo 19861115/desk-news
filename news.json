@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T03:30:43.359Z",
+  "updatedAt": "2026-12-04T03:45:33.846Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "中国がショートドラマ規制へ なぜ",
+      "link": "https://news.yahoo.co.jp/pickup/6605014?source=rss",
+      "pubDate": "2026-12-04T03:43:30.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +16,22 @@
       "title": "20代 3人に1人「職場で孤独」調査",
       "link": "https://news.yahoo.co.jp/pickup/6605011?source=rss",
       "pubDate": "2026-12-04T03:19:20.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] DFRobot、Core Ultra 200Vシリーズを採用したエッジ機器向けシングルボードPC",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news077.html",
+      "pubDate": "2026-12-04T03:18:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ITシステムの「暗号破り」、AIで早まる恐れ　米政府とIT大手が勧告　仮想通貨は暴落",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
+      "pubDate": "2026-12-04T03:15:30.000Z"
     },
     {
       "category": "国内",
@@ -18,6 +42,30 @@
       "pubDate": "2026-12-04T03:14:09.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] カブアンドは「大株主への集金システム」なのか？　前澤友作氏が“消費者兼株主”の経済合理性を説明",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news075.html",
+      "pubDate": "2026-12-04T03:06:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] RTX Sparkで何ができるのか――趣味のMV制作のためにAIエージェントで“マイAI”を作ってみた",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news070.html",
+      "pubDate": "2026-12-04T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止　「VIVANT」公開の週末に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003716/",
+      "pubDate": "2026-12-04T02:59:47.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -26,52 +74,12 @@
       "pubDate": "2026-12-04T02:55:36.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ATOK公式が最新の「郵便番号辞書 for ATOK」を公開　郵便番号と町名からスムーズに住所入力",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news073.html",
-      "pubDate": "2026-12-04T02:43:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる　「AIを活用した最先端の対策」後に再開へ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
-      "pubDate": "2026-12-04T02:38:47.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "SNS「年齢制限」見送り検討 なぜ",
       "link": "https://news.yahoo.co.jp/pickup/6605001?source=rss",
       "pubDate": "2026-12-04T01:53:46.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] OpenAI、AIのアライメントを測る3つの手法を解説　AIがテストを見抜く問題も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
-      "pubDate": "2026-12-04T01:47:40.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 自社データセンターでClaudeやChatGPTを運用可能に　「AWS AI Factories」がサービス拡充へ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
-      "pubDate": "2026-12-04T01:41:06.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AWSとOpenAIが協力してFDEを展開へ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
-      "pubDate": "2026-12-04T01:27:53.000Z"
     },
     {
       "category": "国内",
@@ -192,14 +200,6 @@
       "title": "インドネシアにレアアース新鉱床",
       "link": "https://news.yahoo.co.jp/pickup/6604941?source=rss",
       "pubDate": "2026-12-03T09:14:07.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ネパール災害 不明3915人死亡認定",
-      "link": "https://news.yahoo.co.jp/pickup/6604940?source=rss",
-      "pubDate": "2026-12-03T08:34:34.000Z"
     },
     {
       "category": "科学",
