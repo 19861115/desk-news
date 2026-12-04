@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T00:30:54.651Z",
+  "updatedAt": "2026-12-04T00:45:43.124Z",
   "items": [
     {
       "category": "国際",
@@ -8,6 +8,14 @@
       "title": "米 ロシア政府系テレビ記者を拘束",
       "link": "https://news.yahoo.co.jp/pickup/6604991?source=rss",
       "pubDate": "2026-12-04T00:23:56.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 「競合には在庫があります」──なぜ、カウネットはそこまでするのか？　「顧客の不満」に徹底的に向き合うワケ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/04/news035.html",
+      "pubDate": "2026-12-04T00:20:00.000Z"
     },
     {
       "category": "国内",
@@ -56,14 +64,6 @@
       "title": "フアン氏 中国に半導体密輸あった",
       "link": "https://news.yahoo.co.jp/pickup/6604981?source=rss",
       "pubDate": "2026-12-03T22:52:20.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] NVIDIAのフアンCEO、米上院公聴会で自社AI半導体の中国密輸の存在を認める　トランプ大統領はSNSで擁護",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003710/",
-      "pubDate": "2026-12-03T22:48:30.000Z"
     },
     {
       "category": "経済",
