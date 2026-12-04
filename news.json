@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-04T08:30:46.555Z",
+  "updatedAt": "2026-12-04T08:45:38.079Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "月30万円投資も NISAブームの背景",
+      "link": "https://news.yahoo.co.jp/pickup/6605036?source=rss",
+      "pubDate": "2026-12-04T08:33:56.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 540Hz駆動の27型有機ELゲーミングディスプレイ「ソニー INZONE M10S II」がセールで27％オフの12万7000円に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news093.html",
+      "pubDate": "2026-12-04T08:10:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 大画面で作業しやすいテンキー付き16型ノートPC「HP OmniBook 3 16-bu」がセールで36％オフの14万9800円に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news092.html",
+      "pubDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ゲームも動画編集もこなせるゲーミングノートPC「Lenovo LOQ 15AHP11」がセールで35％オフの21万9800円に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news091.html",
+      "pubDate": "2026-12-04T07:56:00.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -34,36 +66,12 @@
       "pubDate": "2026-12-04T06:53:30.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ソフトバンクの「AQUOS R11」、MNPや端末返却で2年間8万3760円【スマホお得情報】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news088.html",
-      "pubDate": "2026-12-04T06:43:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "Suica新キャラ なぜ酷評から逆転",
       "link": "https://news.yahoo.co.jp/pickup/6605028?source=rss",
       "pubDate": "2026-12-04T06:25:45.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] コンガテック、Core シリーズ3を備えたエッジAI向けシングルボードPC",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news086.html",
-      "pubDate": "2026-12-04T06:22:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Google Pixelに12月の月例アップデート　カメラや無線充電の不具合を修正",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news087.html",
-      "pubDate": "2026-12-04T06:18:00.000Z"
     },
     {
       "category": "国内",
@@ -112,14 +120,6 @@
       "title": "中国がショートドラマ規制へ なぜ",
       "link": "https://news.yahoo.co.jp/pickup/6605014?source=rss",
       "pubDate": "2026-12-04T03:43:30.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "20代 3人に1人「職場で孤独」調査",
-      "link": "https://news.yahoo.co.jp/pickup/6605011?source=rss",
-      "pubDate": "2026-12-04T03:19:20.000Z"
     },
     {
       "category": "国内",
