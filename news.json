@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T00:45:43.124Z",
+  "updatedAt": "2026-12-04T01:01:26.790Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "日韓首脳会談1月に福井開催で調整",
+      "link": "https://news.yahoo.co.jp/pickup/6604996?source=rss",
+      "pubDate": "2026-12-04T00:48:14.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -128,14 +136,6 @@
       "title": "記事で被害者住所を詳細記載 批判",
       "link": "https://news.yahoo.co.jp/pickup/6604968?source=rss",
       "pubDate": "2026-12-03T13:26:12.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "消費減税巡り外食産業支援へ 政府",
-      "link": "https://news.yahoo.co.jp/pickup/6604962?source=rss",
-      "pubDate": "2026-12-03T12:26:20.000Z"
     },
     {
       "category": "IT",
