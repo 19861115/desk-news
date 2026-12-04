@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T04:00:54.523Z",
+  "updatedAt": "2026-12-04T04:15:37.424Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] AI運行、夜行復権…世界の鉄道技術が集合　ドイツ「イノトランス」に見る最新トレンド",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/04/2000003724/",
+      "pubDate": "2026-12-04T03:54:12.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -72,14 +80,6 @@
       "title": "[ITmedia PC USER] RTX Sparkで何ができるのか――趣味のMV制作のためにAIエージェントで“マイAI”を作ってみた",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news070.html",
       "pubDate": "2026-12-04T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 109シネマズ、不正アクセスの影響で「劇場でのチケット販売」も停止　「VIVANT」公開の週末に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003716/",
-      "pubDate": "2026-12-04T02:59:47.000Z"
     },
     {
       "category": "経済",
