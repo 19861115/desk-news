@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-04T05:00:53.605Z",
+  "updatedAt": "2026-12-04T05:15:34.593Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "パーティーに高市氏 文科相認める",
+      "link": "https://news.yahoo.co.jp/pickup/6605024?source=rss",
+      "pubDate": "2026-12-04T05:00:15.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 経験豊富なアーキテクトほど危ない　設計判断をゆがめる4つの認知バイアス",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news006.html",
+      "pubDate": "2026-12-04T04:40:00.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ライカが「Q3 43 モノクローム」を正式発表（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/q3-43-2.html",
+      "pubDate": "2026-12-04T04:30:54.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 始動した「約3兆円」の新データセンター計画　“政府戦略”に基づき展開、建設地は？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
+      "pubDate": "2026-12-04T04:30:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +40,14 @@
       "title": "丸亀製麺12/24ディナー休業 狙い",
       "link": "https://news.yahoo.co.jp/pickup/6605022?source=rss",
       "pubDate": "2026-12-04T04:25:56.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] JAPANNEXT、200Hz駆動をサポートした27型WQHDゲーミング液晶ディスプレイ",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news080.html",
+      "pubDate": "2026-12-04T04:07:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -58,36 +98,12 @@
       "pubDate": "2026-12-04T03:19:20.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] DFRobot、Core Ultra 200Vシリーズを採用したエッジ機器向けシングルボードPC",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news077.html",
-      "pubDate": "2026-12-04T03:18:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ITシステムの「暗号破り」、AIで早まる恐れ　米政府とIT大手が勧告　仮想通貨は暴落",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
-      "pubDate": "2026-12-04T03:15:30.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "夫に期待せず済む 前向きな別居婚",
       "link": "https://news.yahoo.co.jp/pickup/6605017?source=rss",
       "pubDate": "2026-12-04T03:14:09.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] カブアンドは「大株主への集金システム」なのか？　前澤友作氏が“消費者兼株主”の経済合理性を説明",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/04/news075.html",
-      "pubDate": "2026-12-04T03:06:00.000Z"
     },
     {
       "category": "経済",
@@ -160,14 +176,6 @@
       "title": "「最強」培養筋肉 百円玉持ち上げ",
       "link": "https://news.yahoo.co.jp/pickup/6604973?source=rss",
       "pubDate": "2026-12-03T14:28:11.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "ブラック化は承知 教員志す大学生",
-      "link": "https://news.yahoo.co.jp/pickup/6604974?source=rss",
-      "pubDate": "2026-12-03T14:22:36.000Z"
     },
     {
       "category": "IT",
@@ -272,14 +280,6 @@
       "title": "富士フイルムが「XF50-140mmF2.8 R LM OIS WR II」を正式発表（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/xf50-140mmf28-r-lm-ois-wr-ii.html",
       "pubDate": "2026-12-02T10:33:56.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが「X-T6」を正式発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-13.html",
-      "pubDate": "2026-12-02T10:02:31.000Z"
     }
   ]
 }
