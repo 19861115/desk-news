@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T07:15:33.883Z",
+  "updatedAt": "2026-12-04T07:30:49.250Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "109シネマズ 7日は一部除き休館",
+      "link": "https://news.yahoo.co.jp/pickup/6605034?source=rss",
+      "pubDate": "2026-12-04T07:19:27.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -34,14 +42,6 @@
       "pubDate": "2026-12-04T06:18:00.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "トミカ新ロゴ発表 変更は43年ぶり",
-      "link": "https://news.yahoo.co.jp/pickup/6605027?source=rss",
-      "pubDate": "2026-12-04T06:03:41.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -72,14 +72,6 @@
       "title": "パーティーに高市氏 文科相認める",
       "link": "https://news.yahoo.co.jp/pickup/6605024?source=rss",
       "pubDate": "2026-12-04T05:00:15.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ライカが「Q3 43 モノクローム」を正式発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/q3-43-2.html",
-      "pubDate": "2026-12-04T04:30:54.000Z"
     },
     {
       "category": "経済",
@@ -218,28 +210,12 @@
       "pubDate": "2026-12-03T08:01:04.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンが「Z DX 8-16mm f/2.8 VR」の開発を発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z-dx-8-16mm-f28-vr.html",
-      "pubDate": "2026-12-03T07:34:33.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "子の口の異物を放置 歯科医師警鐘",
       "link": "https://news.yahoo.co.jp/pickup/6604930?source=rss",
       "pubDate": "2026-12-03T07:24:24.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンが「Z70」を正式発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70-3.html",
-      "pubDate": "2026-12-03T07:14:51.000Z"
     },
     {
       "category": "科学",
@@ -264,22 +240,6 @@
       "title": "つのだじろう氏死去 喉頭がんとは",
       "link": "https://news.yahoo.co.jp/pickup/6604897?source=rss",
       "pubDate": "2026-12-03T03:10:12.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが1億8000万画素センサーを採用した新型カメラの開発を発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/18000-1.html",
-      "pubDate": "2026-12-02T10:51:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが「XF50-140mmF2.8 R LM OIS WR II」を正式発表（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/xf50-140mmf28-r-lm-ois-wr-ii.html",
-      "pubDate": "2026-12-02T10:33:56.000Z"
     }
   ]
 }
