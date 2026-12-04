@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:30:43.003Z",
+  "updatedAt": "2026-12-04T06:45:33.819Z",
   "items": [
     {
       "category": "経済",
@@ -10,12 +10,36 @@
       "pubDate": "2026-12-04T06:25:45.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] コンガテック、Core シリーズ3を備えたエッジAI向けシングルボードPC",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news086.html",
+      "pubDate": "2026-12-04T06:22:00.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "トミカ新ロゴ発表 変更は43年ぶり",
       "link": "https://news.yahoo.co.jp/pickup/6605027?source=rss",
       "pubDate": "2026-12-04T06:03:41.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 薄型軽量メカニカルキーボード「Lofree Flow Lite 2」は初代から大きく進化　キータッチ改良にディスプレイも搭載",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news076.html",
+      "pubDate": "2026-12-04T06:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+      "pubDate": "2026-12-04T06:00:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -32,30 +56,6 @@
       "title": "[ITmedia PC USER] MSI、RTX Spark搭載ミニデスクトップ「EdgeMesa N AI+」にメモリ64GB/128GB搭載のバリエーション構成モデルを追加",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news084.html",
       "pubDate": "2026-12-04T05:51:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AWSとOpenAIが協力してFDEを展開へ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
-      "pubDate": "2026-12-04T05:08:28.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] スマホのマイナカードで本人確認、メルカリが「DC API」日本初導入　“パスキー乗っ取り”対策に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003727/",
-      "pubDate": "2026-12-04T05:03:01.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] エム・ティ・アイ、ノイズキャンセリングマイクを備えたType-C有線型イヤフォン",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/04/news082.html",
-      "pubDate": "2026-12-04T05:03:00.000Z"
     },
     {
       "category": "国内",
