@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-04T01:15:36.341Z",
+  "updatedAt": "2026-12-04T01:30:43.453Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "日米財務相 円安に「高い警戒感」",
+      "link": "https://news.yahoo.co.jp/pickup/6604999?source=rss",
+      "pubDate": "2026-12-04T01:18:24.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -128,14 +136,6 @@
       "title": "リニアトンネル掘削完了は25%程度",
       "link": "https://news.yahoo.co.jp/pickup/6604967?source=rss",
       "pubDate": "2026-12-03T13:36:10.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "記事で被害者住所を詳細記載 批判",
-      "link": "https://news.yahoo.co.jp/pickup/6604968?source=rss",
-      "pubDate": "2026-12-03T13:26:12.000Z"
     },
     {
       "category": "IT",
