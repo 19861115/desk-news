@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-06T23:30:44.214Z",
+  "updatedAt": "2026-12-06T23:45:41.183Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] AIエージェントの従量課金、大手3社で“裏目”に出た理由は？　Forresterが2027年予測",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news078.html",
+      "pubDate": "2026-12-06T23:00:00.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -66,14 +74,6 @@
       "pubDate": "2026-12-06T22:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」　“脱JTC”目指すユニークなDX戦略とは？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
-      "pubDate": "2026-12-06T22:00:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -88,14 +88,6 @@
       "title": "イスラエル 新政権の樹立合意",
       "link": "https://news.yahoo.co.jp/pickup/6605306?source=rss",
       "pubDate": "2026-12-06T21:14:17.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-9.html",
-      "pubDate": "2026-12-06T15:15:30.000Z"
     },
     {
       "category": "国内",
@@ -218,14 +210,6 @@
       "pubDate": "2026-12-06T06:13:51.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの11月下期のランキングで初登場の「PEN」が2位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/11pen2.html",
-      "pubDate": "2026-12-06T03:06:03.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -248,30 +232,6 @@
       "title": "歌声のAI模倣検出 YouTube新技術",
       "link": "https://news.yahoo.co.jp/pickup/6605144?source=rss",
       "pubDate": "2026-12-05T08:23:51.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」は大きなボディがニーズに合うならあらゆる用途に対応できる万能カメラ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70-4.html",
-      "pubDate": "2026-12-05T08:04:47.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが2027年初頭にスチル用のエントリーレベルフルサイズカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-4.html",
-      "pubDate": "2026-12-05T01:58:18.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」はAF性能が格段に向上した同社で最も完成度の高いカメラ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-14.html",
-      "pubDate": "2026-12-04T15:01:12.000Z"
     },
     {
       "category": "IT",
