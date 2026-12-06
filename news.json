@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:00:52.604Z",
+  "updatedAt": "2026-12-06T23:15:33.224Z",
   "items": [
     {
       "category": "科学",
@@ -8,6 +8,14 @@
       "title": "小4自由研究 珍しい天文現象発見",
       "link": "https://news.yahoo.co.jp/pickup/6605317?source=rss",
       "pubDate": "2026-12-06T22:58:21.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] GoogleとMozilla、WebブラウザのPQC対応を加速　　Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
+      "pubDate": "2026-12-06T22:56:22.000Z"
     },
     {
       "category": "国際",
@@ -63,14 +71,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia ビジネスオンライン] 関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」　“脱JTC”目指すユニークなDX戦略とは？",
       "link": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
-      "pubDate": "2026-12-06T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AIエージェントの成果を分けるのは「モデル性能」ではない　IDCがAWSの発表を分析",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
       "pubDate": "2026-12-06T22:00:00.000Z"
     },
     {
