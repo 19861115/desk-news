@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-07T23:15:35.294Z",
+  "updatedAt": "2026-12-07T23:30:41.511Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "ガザ豪雨 テント浸水など10万張り",
+      "link": "https://news.yahoo.co.jp/pickup/6605433?source=rss",
+      "pubDate": "2026-12-07T23:16:58.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -208,14 +216,6 @@
       "title": "INFOBAR ZERO 予想上回る予約数",
       "link": "https://news.yahoo.co.jp/pickup/6605359?source=rss",
       "pubDate": "2026-12-07T05:46:50.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "韓国LGES工場停止 サイバー攻撃",
-      "link": "https://news.yahoo.co.jp/pickup/6605357?source=rss",
-      "pubDate": "2026-12-07T05:37:03.000Z"
     },
     {
       "category": "IT",
