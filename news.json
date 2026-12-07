@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-07T00:00:57.547Z",
+  "updatedAt": "2026-12-07T00:15:33.999Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ローソン なぜ値段変えず毎回増量",
+      "link": "https://news.yahoo.co.jp/pickup/6605324?source=rss",
+      "pubDate": "2026-12-07T00:06:21.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -208,14 +216,6 @@
       "title": "居酒屋倒産 過去最多ペースの実情",
       "link": "https://news.yahoo.co.jp/pickup/6605257?source=rss",
       "pubDate": "2026-12-06T07:50:54.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "日銀 1.5%程度に今月利上げへ",
-      "link": "https://news.yahoo.co.jp/pickup/6605253?source=rss",
-      "pubDate": "2026-12-06T07:08:57.000Z"
     },
     {
       "category": "科学",
