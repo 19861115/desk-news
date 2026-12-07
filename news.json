@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-07T02:00:55.084Z",
+  "updatedAt": "2026-12-07T02:15:36.692Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "世界の武器収益最高に 日本23%増",
+      "link": "https://news.yahoo.co.jp/pickup/6605335?source=rss",
+      "pubDate": "2026-12-07T02:12:36.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "私鉄駅員への暴力減 対策効果か",
+      "link": "https://news.yahoo.co.jp/pickup/6605336?source=rss",
+      "pubDate": "2026-12-07T02:02:42.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ダークウェブ上に「楽天会員情報」流出か　メアドや氏名…トクリュウや詐欺に悪用の懸念",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003764/",
+      "pubDate": "2026-12-07T01:56:04.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -64,14 +88,6 @@
       "title": "[ITmedia エンタープライズ] 20年、自社のSAPの中身が見えなかった　三井化学が「しきい値監視」を見直した理由",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news016.html",
       "pubDate": "2026-12-07T00:05:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 日本のPC出荷は2年で45％減へ　メモリ不足はいつ和らぐのか【IDC調査】",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news014.html",
-      "pubDate": "2026-12-07T00:00:00.000Z"
     },
     {
       "category": "IT",
@@ -170,14 +186,6 @@
       "pubDate": "2026-12-06T13:20:23.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米 日本の防衛費規模に不満伝達",
-      "link": "https://news.yahoo.co.jp/pickup/6605294?source=rss",
-      "pubDate": "2026-12-06T12:59:25.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -216,14 +224,6 @@
       "title": "1着10万円も 飲食が服を売る理由",
       "link": "https://news.yahoo.co.jp/pickup/6605270?source=rss",
       "pubDate": "2026-12-06T10:01:24.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "シニア向け一人参加ツアー 人気",
-      "link": "https://news.yahoo.co.jp/pickup/6605259?source=rss",
-      "pubDate": "2026-12-06T08:05:33.000Z"
     },
     {
       "category": "デジカメinfo",
