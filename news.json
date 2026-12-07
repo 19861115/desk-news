@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-07T09:15:36.106Z",
+  "updatedAt": "2026-12-07T09:30:45.969Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "どん兵衛出汁缶 なぜ西日本のつゆ",
+      "link": "https://news.yahoo.co.jp/pickup/6605390?source=rss",
+      "pubDate": "2026-12-07T09:26:44.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -160,14 +168,6 @@
       "title": "居心地の良いコーヒー店 なぜ好調",
       "link": "https://news.yahoo.co.jp/pickup/6605343?source=rss",
       "pubDate": "2026-12-07T03:34:50.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "パチンコ店 大手と中小で格差顕著",
-      "link": "https://news.yahoo.co.jp/pickup/6605341?source=rss",
-      "pubDate": "2026-12-07T02:38:54.000Z"
     },
     {
       "category": "国際",
