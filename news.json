@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-07T02:30:45.194Z",
+  "updatedAt": "2026-12-07T02:45:35.980Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "九州北部 再び警報級の大雨に警戒",
+      "link": "https://news.yahoo.co.jp/pickup/6605342?source=rss",
+      "pubDate": "2026-12-07T02:42:43.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "旧統一の後継本部 9千万円の4LDK",
+      "link": "https://news.yahoo.co.jp/pickup/6605339?source=rss",
+      "pubDate": "2026-12-07T02:40:50.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "パチンコ店 大手と中小で格差顕著",
+      "link": "https://news.yahoo.co.jp/pickup/6605341?source=rss",
+      "pubDate": "2026-12-07T02:38:54.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +32,14 @@
       "title": "世界の武器収益最高に 日本23%増",
       "link": "https://news.yahoo.co.jp/pickup/6605335?source=rss",
       "pubDate": "2026-12-07T02:12:36.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 松井証券、楽天証券からの月間国内株移管額が6倍近くに　8割弱が漏えい発表以降に集中",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003763/",
+      "pubDate": "2026-12-07T02:05:05.000Z"
     },
     {
       "category": "経済",
@@ -82,14 +114,6 @@
       "pubDate": "2026-12-07T00:06:21.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 20年、自社のSAPの中身が見えなかった　三井化学が「しきい値監視」を見直した理由",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news016.html",
-      "pubDate": "2026-12-07T00:05:00.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -130,14 +154,6 @@
       "pubDate": "2026-12-06T22:35:21.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "西日本中心に季節外れの大雨予想",
-      "link": "https://news.yahoo.co.jp/pickup/6605310?source=rss",
-      "pubDate": "2026-12-06T22:05:07.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -154,20 +170,20 @@
       "pubDate": "2026-12-06T21:14:17.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2026-9.html",
+      "pubDate": "2026-12-06T15:15:30.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "妻が事故 小泉進次郎氏「おわび」",
       "link": "https://news.yahoo.co.jp/pickup/6605302?source=rss",
       "pubDate": "2026-12-06T14:21:29.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "高市内閣支持率55.5%に下落 JNN",
-      "link": "https://news.yahoo.co.jp/pickup/6605300?source=rss",
-      "pubDate": "2026-12-06T14:09:41.000Z"
     },
     {
       "category": "国際",
@@ -210,12 +226,12 @@
       "pubDate": "2026-12-06T10:19:17.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "1着10万円も 飲食が服を売る理由",
-      "link": "https://news.yahoo.co.jp/pickup/6605270?source=rss",
-      "pubDate": "2026-12-06T10:01:24.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ヨドバシの11月下期のランキングで初登場の「PEN」が2位に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/11pen2.html",
+      "pubDate": "2026-12-06T03:06:03.000Z"
     },
     {
       "category": "IT",
@@ -240,6 +256,30 @@
       "title": "歌声のAI模倣検出 YouTube新技術",
       "link": "https://news.yahoo.co.jp/pickup/6605144?source=rss",
       "pubDate": "2026-12-05T08:23:51.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコン「Z70」は大きなボディがニーズに合うならあらゆる用途に対応できる万能カメラ（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z70-4.html",
+      "pubDate": "2026-12-05T08:04:47.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンが2027年初頭にスチル用のエントリーレベルフルサイズカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-4.html",
+      "pubDate": "2026-12-05T01:58:18.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」はAF性能が格段に向上した同社で最も完成度の高いカメラ（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6-14.html",
+      "pubDate": "2026-12-04T15:01:12.000Z"
     }
   ]
 }
