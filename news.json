@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-07T05:30:45.560Z",
+  "updatedAt": "2026-12-07T05:45:32.958Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "韓国LGES工場停止 サイバー攻撃",
+      "link": "https://news.yahoo.co.jp/pickup/6605357?source=rss",
+      "pubDate": "2026-12-07T05:37:03.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "新型INFOBAR 予想上回る予約数",
       "link": "https://news.yahoo.co.jp/pickup/6605356?source=rss",
       "pubDate": "2026-12-07T05:23:17.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] フィジカルAI、ついに現場へ――ローソンでデータ収集、ドローンは「空飛ぶデジタルツイン更新装置」に",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/07/news035.html",
+      "pubDate": "2026-12-07T05:17:00.000Z"
     },
     {
       "category": "国内",
@@ -32,6 +48,14 @@
       "title": "[ITmedia ビジネスオンライン] NVIDIAが「日本の製造・サービス業」に期待、なぜ？　世界に“モーメント“を起こせるか",
       "link": "https://www.itmedia.co.jp/business/articles/2612/07/news061.html",
       "pubDate": "2026-12-07T04:56:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 新作「INFOBAR ZERO」人気　「ご予約数は当社の予想を上回る状況」とKDDI",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/07/news063.html",
+      "pubDate": "2026-12-07T04:53:00.000Z"
     },
     {
       "category": "経済",
@@ -72,22 +96,6 @@
       "title": "居心地の良いコーヒー店 なぜ好調",
       "link": "https://news.yahoo.co.jp/pickup/6605343?source=rss",
       "pubDate": "2026-12-07T03:34:50.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 「Galaxy Z Flip8」を試して分かった“閉じたまま”の実力　Fold8ユーザーが感じた小ささの魅力と意外な弱点",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news049.html",
-      "pubDate": "2026-12-07T03:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] M5Stack、54mm角の小型筐体を採用したタッチ液晶一体型IoTコントローラー",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news056.html",
-      "pubDate": "2026-12-07T03:07:00.000Z"
     },
     {
       "category": "国内",
@@ -200,14 +208,6 @@
       "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/2026-9.html",
       "pubDate": "2026-12-06T15:15:30.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "露兵70万人死亡推計 露外相認めず",
-      "link": "https://news.yahoo.co.jp/pickup/6605296?source=rss",
-      "pubDate": "2026-12-06T13:20:23.000Z"
     },
     {
       "category": "科学",
