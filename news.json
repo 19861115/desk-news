@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:30:45.969Z",
+  "updatedAt": "2026-12-07T09:45:38.870Z",
   "items": [
     {
       "category": "経済",
@@ -8,6 +8,22 @@
       "title": "どん兵衛出汁缶 なぜ西日本のつゆ",
       "link": "https://news.yahoo.co.jp/pickup/6605390?source=rss",
       "pubDate": "2026-12-07T09:26:44.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 未成年の犯罪被害「入口」SNS、X上回りインスタグラムが最多に　性犯罪、低年齢化深刻",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003794/",
+      "pubDate": "2026-12-07T09:21:20.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Suicaのペンギン付きの「Suicaカード」は在庫限りの販売に　モバイルSuicaでは2027年4月以降に「B案（紫色のうさぎ）」が登場か",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/07/news074.html",
+      "pubDate": "2026-12-07T09:15:00.000Z"
     },
     {
       "category": "国内",
@@ -96,22 +112,6 @@
       "title": "新宿レディースクリニック会 破産",
       "link": "https://news.yahoo.co.jp/pickup/6605363?source=rss",
       "pubDate": "2026-12-07T06:32:17.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AIエージェントの「マルチベンダー連携」、何が足りない？　ERP最大手SAPの答えは",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
-      "pubDate": "2026-12-07T06:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ナカバヤシ、側面ホイールを備えたワイヤレスマウス2モデルを発売",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news066.html",
-      "pubDate": "2026-12-07T06:08:00.000Z"
     },
     {
       "category": "IT",
@@ -218,14 +218,6 @@
       "pubDate": "2026-12-06T22:53:37.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-9.html",
-      "pubDate": "2026-12-06T15:15:30.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -248,38 +240,6 @@
       "title": "「人間証明」実用化 AI悪用に対抗",
       "link": "https://news.yahoo.co.jp/pickup/6605274?source=rss",
       "pubDate": "2026-12-06T10:35:08.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの11月下期のランキングで初登場の「PEN」が2位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/11pen2.html",
-      "pubDate": "2026-12-06T03:06:03.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」は大きなボディがニーズに合うならあらゆる用途に対応できる万能カメラ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70-4.html",
-      "pubDate": "2026-12-05T08:04:47.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが2027年初頭にスチル用のエントリーレベルフルサイズカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-4.html",
-      "pubDate": "2026-12-05T01:58:18.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」はAF性能が格段に向上した同社で最も完成度の高いカメラ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-14.html",
-      "pubDate": "2026-12-04T15:01:12.000Z"
     }
   ]
 }
