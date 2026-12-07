@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-07T05:45:32.958Z",
+  "updatedAt": "2026-12-07T06:00:51.322Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "INFOBAR ZERO 予想上回る予約数",
+      "link": "https://news.yahoo.co.jp/pickup/6605359?source=rss",
+      "pubDate": "2026-12-07T05:46:50.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,14 +16,6 @@
       "title": "韓国LGES工場停止 サイバー攻撃",
       "link": "https://news.yahoo.co.jp/pickup/6605357?source=rss",
       "pubDate": "2026-12-07T05:37:03.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "新型INFOBAR 予想上回る予約数",
-      "link": "https://news.yahoo.co.jp/pickup/6605356?source=rss",
-      "pubDate": "2026-12-07T05:23:17.000Z"
     },
     {
       "category": "ITmedia",
