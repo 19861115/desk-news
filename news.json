@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-07T10:30:42.807Z",
+  "updatedAt": "2026-12-07T10:45:32.991Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "在留資格の高度専門職 なぜ厳格化",
+      "link": "https://news.yahoo.co.jp/pickup/6605392?source=rss",
+      "pubDate": "2026-12-07T10:35:50.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] SaaS管理「applog」に不正アクセス　連携サービスのID・パスやAPIキーなど漏えい",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
+      "pubDate": "2026-12-07T10:06:06.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -74,14 +90,6 @@
       "pubDate": "2026-12-07T08:06:46.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "急速にAI普及「情報教育」拡充へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605368?source=rss",
-      "pubDate": "2026-12-07T07:24:31.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -96,14 +104,6 @@
       "title": "[ITmedia Mobile] 楽天モバイルの「arrows Alpha2（256GB）」、値下げ＋ポイント還元で実質6万円台【スマホお得情報】",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/07/news069.html",
       "pubDate": "2026-12-07T07:09:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 予算の過半はグラボに――品薄と高騰で進む「PC一式買い」　変わる自作PCのトレンドと100万円切りGB10スパコン登場",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news068.html",
-      "pubDate": "2026-12-07T07:00:00.000Z"
     },
     {
       "category": "国内",
