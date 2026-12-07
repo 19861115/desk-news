@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:30:42.461Z",
+  "updatedAt": "2026-12-07T00:45:36.674Z",
   "items": [
     {
       "category": "経済",
@@ -8,6 +8,22 @@
       "title": "ローソン なぜ値段変えず毎回増量",
       "link": "https://news.yahoo.co.jp/pickup/6605324?source=rss",
       "pubDate": "2026-12-07T00:06:21.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 20年、自社のSAPの中身が見えなかった　三井化学が「しきい値監視」を見直した理由",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news016.html",
+      "pubDate": "2026-12-07T00:05:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 日本のPC出荷は2年で45％減へ　メモリ不足はいつ和らぐのか【IDC調査】",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news014.html",
+      "pubDate": "2026-12-07T00:00:00.000Z"
     },
     {
       "category": "IT",
@@ -79,22 +95,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] Akamai、AIエージェント向けセキュリティ新製品を発表　基盤の統制機能で足りないものとは",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news010.html",
-      "pubDate": "2026-12-06T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 9割が企業の防御を通過　個人メールの“ある設定”が招くフィッシングとは",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news021.html",
-      "pubDate": "2026-12-06T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AIエージェントの全社展開とガバナンスをどう両立させる？　伊藤忠が明かす安全な実装法",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news032.html",
       "pubDate": "2026-12-06T22:00:00.000Z"
     },
     {
