@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-07T23:00:52.829Z",
+  "updatedAt": "2026-12-07T23:15:35.294Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米大統領 真珠湾攻撃「忘れない」",
+      "link": "https://news.yahoo.co.jp/pickup/6605436?source=rss",
+      "pubDate": "2026-12-07T23:08:01.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "免許情報 静岡県警が組対にも流用",
+      "link": "https://news.yahoo.co.jp/pickup/6605435?source=rss",
+      "pubDate": "2026-12-07T23:03:11.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ネットにつながらない携帯「INFOBAR」想定上回る予約　発売日に届けられない可能性も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003805/",
+      "pubDate": "2026-12-07T22:56:13.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] SpaceXとTesla、合併協議を打ち切り　評価額などで合意できず",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003804/",
+      "pubDate": "2026-12-07T22:46:31.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Cygames「ウマ娘」「グラブル」などメンテで緊急停止　サーバ管理会社への不正アクセスで",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003803/",
+      "pubDate": "2026-12-07T22:38:55.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -23,30 +63,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] あなたのサイト、3カ月後にChromeで「全画面警告」？　回避のために今やるべきこと",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news013.html",
-      "pubDate": "2026-12-07T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AI機能でMicrosoft 365を上回る製品は？　中堅・中小1300社調査",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news071.html",
-      "pubDate": "2026-12-07T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 漏えい報告の“あの定型句”は、ほぼ何も伝えていない　被害者が安心してはいけない理由",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news009.html",
-      "pubDate": "2026-12-07T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 1人1万6000円「バスで回転ずし」予約殺到、なぜ？　体験を支えるシステムの数々がすごかった",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news006.html",
       "pubDate": "2026-12-07T22:00:00.000Z"
     },
     {
@@ -104,14 +120,6 @@
       "title": "テスラとSpaceX合併協議打ち切り",
       "link": "https://news.yahoo.co.jp/pickup/6605409?source=rss",
       "pubDate": "2026-12-07T12:27:50.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "共同通信 中国に1000万円を誤納税",
-      "link": "https://news.yahoo.co.jp/pickup/6605403?source=rss",
-      "pubDate": "2026-12-07T11:40:43.000Z"
     },
     {
       "category": "経済",
@@ -216,14 +224,6 @@
       "title": "またAIか 読書感想文に教師ため息",
       "link": "https://news.yahoo.co.jp/pickup/6605353?source=rss",
       "pubDate": "2026-12-07T05:03:19.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "世界の武器収益最高に 日本23%増",
-      "link": "https://news.yahoo.co.jp/pickup/6605335?source=rss",
-      "pubDate": "2026-12-07T02:12:36.000Z"
     },
     {
       "category": "科学",
