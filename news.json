@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-07T05:15:33.697Z",
+  "updatedAt": "2026-12-07T05:30:45.560Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "新型INFOBAR 予想上回る予約数",
+      "link": "https://news.yahoo.co.jp/pickup/6605356?source=rss",
+      "pubDate": "2026-12-07T05:23:17.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -248,14 +256,6 @@
       "title": "AI大手2社 ネットの脆弱性に声明",
       "link": "https://news.yahoo.co.jp/pickup/6605210?source=rss",
       "pubDate": "2026-12-06T01:03:24.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "建設や医療にAI重点導入 政府案",
-      "link": "https://news.yahoo.co.jp/pickup/6605205?source=rss",
-      "pubDate": "2026-12-06T00:17:04.000Z"
     },
     {
       "category": "デジカメinfo",
