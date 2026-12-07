@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:00:54.372Z",
+  "updatedAt": "2026-12-07T10:15:34.696Z",
   "items": [
     {
       "category": "国際",
@@ -8,6 +8,14 @@
       "title": "就職難の韓国 日本企業への就職増",
       "link": "https://news.yahoo.co.jp/pickup/6605393?source=rss",
       "pubDate": "2026-12-07T09:51:23.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 生成AIで効率化の実感は7割超、ただ売上・利益増は1割未満……“稼ぐ1割”に近づくには？",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003797/",
+      "pubDate": "2026-12-07T09:46:33.000Z"
     },
     {
       "category": "経済",
@@ -104,14 +112,6 @@
       "title": "首相 文科相を罷免する予定はない",
       "link": "https://news.yahoo.co.jp/pickup/6605366?source=rss",
       "pubDate": "2026-12-07T06:54:39.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] サンワ、通電する曜日や時間の個別設定ができるタイマー機能付き6個口電源タップ",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news067.html",
-      "pubDate": "2026-12-07T06:35:00.000Z"
     },
     {
       "category": "経済",
