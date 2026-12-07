@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:30:41.511Z",
+  "updatedAt": "2026-12-07T23:45:35.540Z",
   "items": [
     {
       "category": "国際",
@@ -24,6 +24,22 @@
       "title": "免許情報 静岡県警が組対にも流用",
       "link": "https://news.yahoo.co.jp/pickup/6605435?source=rss",
       "pubDate": "2026-12-07T23:03:11.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 売る前に顧客を知り、導入後も成果を追う - Dynatrace 黒岩氏・山田氏",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/08/2000003699/",
+      "pubDate": "2026-12-07T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] AIの費用を成果に連動、予算枠で支出も制御　Zendeskが新料金",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news058.html",
+      "pubDate": "2026-12-07T23:00:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -56,22 +72,6 @@
       "title": "分娩基本単価55万円の方針 厚労省",
       "link": "https://news.yahoo.co.jp/pickup/6605431?source=rss",
       "pubDate": "2026-12-07T22:32:33.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 数百ページの調査資料を「数分でパワポ化」　矢野経済が「レポート1400冊をAI化」したワケ",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news036.html",
-      "pubDate": "2026-12-07T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] あなたのサイト、3カ月後にChromeで「全画面警告」？　回避のために今やるべきこと",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news013.html",
-      "pubDate": "2026-12-07T22:00:00.000Z"
     },
     {
       "category": "科学",
