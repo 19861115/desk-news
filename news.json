@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-07T11:30:43.273Z",
+  "updatedAt": "2026-12-07T11:45:33.668Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "共同通信 中国に1000万円を誤納税",
+      "link": "https://news.yahoo.co.jp/pickup/6605403?source=rss",
+      "pubDate": "2026-12-07T11:40:43.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -136,14 +144,6 @@
       "title": "[ITmedia Mobile] 楽天モバイルの「arrows Alpha2（256GB）」、値下げ＋ポイント還元で実質6万円台【スマホお得情報】",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/07/news069.html",
       "pubDate": "2026-12-07T07:09:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "首相 文科相を罷免する予定はない",
-      "link": "https://news.yahoo.co.jp/pickup/6605366?source=rss",
-      "pubDate": "2026-12-07T06:54:39.000Z"
     },
     {
       "category": "経済",
