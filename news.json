@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-07T01:15:32.194Z",
+  "updatedAt": "2026-12-07T01:30:43.293Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "制服に「パーカー」各地で導入",
+      "link": "https://news.yahoo.co.jp/pickup/6605333?source=rss",
+      "pubDate": "2026-12-07T01:27:07.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -8,14 +16,6 @@
       "title": "海遊館でラッコ展示 規制の壁越え",
       "link": "https://news.yahoo.co.jp/pickup/6605330?source=rss",
       "pubDate": "2026-12-07T01:04:04.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "中高の制服に「パーカー」進む",
-      "link": "https://news.yahoo.co.jp/pickup/6605329?source=rss",
-      "pubDate": "2026-12-07T01:03:17.000Z"
     },
     {
       "category": "ITmedia",
