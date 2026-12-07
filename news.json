@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:30:45.152Z",
+  "updatedAt": "2026-12-07T07:45:32.195Z",
   "items": [
     {
       "category": "国内",
@@ -16,6 +16,14 @@
       "title": "子のSNS 一律の年齢制限は見送り",
       "link": "https://news.yahoo.co.jp/pickup/6605365?source=rss",
       "pubDate": "2026-12-07T07:16:53.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 予算の過半はグラボに――品薄と高騰で進む「PC一式買い」　変わる自作PCのトレンドと100万円切りGB10スパコン登場",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news068.html",
+      "pubDate": "2026-12-07T07:00:00.000Z"
     },
     {
       "category": "国内",
@@ -80,14 +88,6 @@
       "title": "韓国LGES工場停止 サイバー攻撃",
       "link": "https://news.yahoo.co.jp/pickup/6605357?source=rss",
       "pubDate": "2026-12-07T05:37:03.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] フィジカルAI、ついに現場へ――ローソンでデータ収集、ドローンは「空飛ぶデジタルツイン更新装置」に",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/07/news035.html",
-      "pubDate": "2026-12-07T05:17:00.000Z"
     },
     {
       "category": "国内",
