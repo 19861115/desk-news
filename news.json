@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-07T06:30:44.625Z",
+  "updatedAt": "2026-12-07T06:45:33.361Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "新宿レディースクリニック会 破産",
+      "link": "https://news.yahoo.co.jp/pickup/6605363?source=rss",
+      "pubDate": "2026-12-07T06:32:17.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ナカバヤシ、側面ホイールを備えたワイヤレスマウス2モデルを発売",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news066.html",
+      "pubDate": "2026-12-07T06:08:00.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -74,14 +90,6 @@
       "pubDate": "2026-12-07T04:46:33.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] マウス、Core 5プロセッサを採用した14型モバイルノート",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news060.html",
-      "pubDate": "2026-12-07T04:31:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -136,14 +144,6 @@
       "title": "私鉄駅員への暴力減 対策効果か",
       "link": "https://news.yahoo.co.jp/pickup/6605336?source=rss",
       "pubDate": "2026-12-07T02:02:42.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "カルビー 就活生限定ファンミ開催",
-      "link": "https://news.yahoo.co.jp/pickup/6605334?source=rss",
-      "pubDate": "2026-12-07T01:46:23.000Z"
     },
     {
       "category": "国内",
