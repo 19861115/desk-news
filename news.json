@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-07T08:00:54.261Z",
+  "updatedAt": "2026-12-07T08:15:41.739Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "玩具市場が好調 キダルト需要とは",
+      "link": "https://news.yahoo.co.jp/pickup/6605374?source=rss",
+      "pubDate": "2026-12-07T08:06:46.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -16,6 +24,14 @@
       "title": "子のSNS 一律の年齢制限は見送り",
       "link": "https://news.yahoo.co.jp/pickup/6605365?source=rss",
       "pubDate": "2026-12-07T07:16:53.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 楽天モバイルの「arrows Alpha2（256GB）」、値下げ＋ポイント還元で実質6万円台【スマホお得情報】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/07/news069.html",
+      "pubDate": "2026-12-07T07:09:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -64,14 +80,6 @@
       "title": "[ITmedia PC USER] ナカバヤシ、側面ホイールを備えたワイヤレスマウス2モデルを発売",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news066.html",
       "pubDate": "2026-12-07T06:08:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ケンコー・トキナーがルーペ型コンパクト筐体を採用したデジタル拡大鏡を発売",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news064.html",
-      "pubDate": "2026-12-07T05:52:00.000Z"
     },
     {
       "category": "IT",
@@ -154,14 +162,6 @@
       "pubDate": "2026-12-07T02:12:36.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "私鉄駅員への暴力減 対策効果か",
-      "link": "https://news.yahoo.co.jp/pickup/6605336?source=rss",
-      "pubDate": "2026-12-07T02:02:42.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -210,14 +210,6 @@
       "pubDate": "2026-12-06T21:14:17.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-9.html",
-      "pubDate": "2026-12-06T15:15:30.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -248,38 +240,6 @@
       "title": "指3本の右手 泣いた娘が母に手紙",
       "link": "https://news.yahoo.co.jp/pickup/6605272?source=rss",
       "pubDate": "2026-12-06T10:19:17.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの11月下期のランキングで初登場の「PEN」が2位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/11pen2.html",
-      "pubDate": "2026-12-06T03:06:03.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」は大きなボディがニーズに合うならあらゆる用途に対応できる万能カメラ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70-4.html",
-      "pubDate": "2026-12-05T08:04:47.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが2027年初頭にスチル用のエントリーレベルフルサイズカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-4.html",
-      "pubDate": "2026-12-05T01:58:18.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」はAF性能が格段に向上した同社で最も完成度の高いカメラ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-14.html",
-      "pubDate": "2026-12-04T15:01:12.000Z"
     }
   ]
 }
