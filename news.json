@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-07T06:45:33.361Z",
+  "updatedAt": "2026-12-07T07:00:52.705Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "首相 文科相を罷免する予定はない",
+      "link": "https://news.yahoo.co.jp/pickup/6605366?source=rss",
+      "pubDate": "2026-12-07T06:54:39.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -144,14 +152,6 @@
       "title": "私鉄駅員への暴力減 対策効果か",
       "link": "https://news.yahoo.co.jp/pickup/6605336?source=rss",
       "pubDate": "2026-12-07T02:02:42.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "制服に「パーカー」各地で導入",
-      "link": "https://news.yahoo.co.jp/pickup/6605333?source=rss",
-      "pubDate": "2026-12-07T01:27:07.000Z"
     },
     {
       "category": "科学",
