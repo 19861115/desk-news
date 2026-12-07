@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:00:52.705Z",
+  "updatedAt": "2026-12-07T07:15:37.019Z",
   "items": [
     {
       "category": "国内",
@@ -10,12 +10,28 @@
       "pubDate": "2026-12-07T06:54:39.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] サンワ、通電する曜日や時間の個別設定ができるタイマー機能付き6個口電源タップ",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/07/news067.html",
+      "pubDate": "2026-12-07T06:35:00.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "新宿レディースクリニック会 破産",
       "link": "https://news.yahoo.co.jp/pickup/6605363?source=rss",
       "pubDate": "2026-12-07T06:32:17.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] AIエージェントの「マルチベンダー連携」、何が足りない？　ERP最大手SAPの答えは",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news062.html",
+      "pubDate": "2026-12-07T06:30:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -72,22 +88,6 @@
       "title": "またAIか 読書感想文に教師ため息",
       "link": "https://news.yahoo.co.jp/pickup/6605353?source=rss",
       "pubDate": "2026-12-07T05:03:19.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] NVIDIAが「日本の製造・サービス業」に期待、なぜ？　世界に“モーメント“を起こせるか",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/07/news061.html",
-      "pubDate": "2026-12-07T04:56:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 新作「INFOBAR ZERO」人気　「ご予約数は当社の予想を上回る状況」とKDDI",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/07/news063.html",
-      "pubDate": "2026-12-07T04:53:00.000Z"
     },
     {
       "category": "経済",
@@ -202,14 +202,6 @@
       "pubDate": "2026-12-06T21:14:17.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-9.html",
-      "pubDate": "2026-12-06T15:15:30.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -242,44 +234,12 @@
       "pubDate": "2026-12-06T10:19:17.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの11月下期のランキングで初登場の「PEN」が2位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/11pen2.html",
-      "pubDate": "2026-12-06T03:06:03.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "AI大手2社 ネットの脆弱性に声明",
       "link": "https://news.yahoo.co.jp/pickup/6605210?source=rss",
       "pubDate": "2026-12-06T01:03:24.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」は大きなボディがニーズに合うならあらゆる用途に対応できる万能カメラ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70-4.html",
-      "pubDate": "2026-12-05T08:04:47.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが2027年初頭にスチル用のエントリーレベルフルサイズカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-4.html",
-      "pubDate": "2026-12-05T01:58:18.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」はAF性能が格段に向上した同社で最も完成度の高いカメラ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-14.html",
-      "pubDate": "2026-12-04T15:01:12.000Z"
     }
   ]
 }
