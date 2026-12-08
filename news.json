@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-08T04:45:36.214Z",
+  "updatedAt": "2026-12-08T05:00:55.838Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "物価高倒産 初の年間1000件突破",
+      "link": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
+      "pubDate": "2026-12-08T04:51:49.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +16,22 @@
       "title": "人権週間 語られない守る側の得",
       "link": "https://news.yahoo.co.jp/pickup/6605461?source=rss",
       "pubDate": "2026-12-08T04:38:21.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 楽天グループ、「ダークウェブで会員情報販売」報道に見解　情報の真偽、見極め重要に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news071.html",
+      "pubDate": "2026-12-08T04:37:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] どこでも“卓上パーテーション”として使える13型ノートPC対応バッグ",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news069.html",
+      "pubDate": "2026-12-08T04:25:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -50,14 +74,6 @@
       "pubDate": "2026-12-08T03:21:10.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
-      "pubDate": "2026-12-08T03:19:32.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -72,14 +88,6 @@
       "title": "オルツ粉飾事件 前社長に実刑判決",
       "link": "https://news.yahoo.co.jp/pickup/6605464?source=rss",
       "pubDate": "2026-12-08T03:10:20.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] データセンターどこに建つ？　9地域の「地図あり計画概要」、経産省が公開　事業者に求めるものは",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news037.html",
-      "pubDate": "2026-12-08T03:00:00.000Z"
     },
     {
       "category": "IT",
@@ -200,14 +208,6 @@
       "title": "温暖化でも豪雪リスク高まる 研究",
       "link": "https://news.yahoo.co.jp/pickup/6605419?source=rss",
       "pubDate": "2026-12-07T14:07:32.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "テスラとSpaceX合併協議打ち切り",
-      "link": "https://news.yahoo.co.jp/pickup/6605409?source=rss",
-      "pubDate": "2026-12-07T12:27:50.000Z"
     },
     {
       "category": "IT",
