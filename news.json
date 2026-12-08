@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-08T02:00:54.130Z",
+  "updatedAt": "2026-12-08T02:15:34.323Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現　「ChatGPTforce」発表",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
+      "pubDate": "2026-12-08T01:42:11.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 神戸市で「書かない窓口」今月から順次区役所で導入 待ち時間短縮に期待",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/08/2000003810/",
+      "pubDate": "2026-12-08T01:41:21.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "脱絶滅 遺伝子操作の動物計5頭に",
       "link": "https://news.yahoo.co.jp/pickup/6605448?source=rss",
       "pubDate": "2026-12-08T01:40:29.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AI悪用の攻撃でDoorDashから約2億7400万件のメールアドレス流出か　Have I Been Pwnedが報告",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003809/",
+      "pubDate": "2026-12-08T01:39:40.000Z"
     },
     {
       "category": "国際",
@@ -58,36 +82,12 @@
       "pubDate": "2026-12-08T00:57:19.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力　スキルや指示を持ち運べるように",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
-      "pubDate": "2026-12-08T00:30:40.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "10月の実質賃金 10カ月連続プラス",
       "link": "https://news.yahoo.co.jp/pickup/6605443?source=rss",
       "pubDate": "2026-12-08T00:28:31.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AIコストを「推論費用」だけで見積もると最大6割ずれる　IDCが挙げる6つの見落とし",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news014.html",
-      "pubDate": "2026-12-08T00:10:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] エレコムの健康アプリ、最大40万人の体重など漏えいのおそれ　アクセス制御に不備　約3年半にわたり",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003807/",
-      "pubDate": "2026-12-08T00:09:16.000Z"
     },
     {
       "category": "国際",
