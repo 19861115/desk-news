@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-08T04:15:36.597Z",
+  "updatedAt": "2026-12-08T04:30:45.483Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/",
+      "pubDate": "2026-12-08T04:20:46.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -63,14 +71,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia ビジネスオンライン] データセンターどこに建つ？　9地域の「地図あり計画概要」、経産省が公開　事業者に求めるものは",
       "link": "https://www.itmedia.co.jp/business/articles/2612/08/news037.html",
-      "pubDate": "2026-12-08T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ポケットに入る約430gの超小型PCにIntel Arc G3 Extreme搭載の8型ゲーミングPCも！　天空が発表した新製品3モデルを見てきた",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news048.html",
       "pubDate": "2026-12-08T03:00:00.000Z"
     },
     {
@@ -218,14 +218,6 @@
       "pubDate": "2026-12-07T11:02:51.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/om-system2027om.html",
-      "pubDate": "2026-12-07T10:17:15.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -248,38 +240,6 @@
       "title": "INFOBAR ZERO 予想上回る予約数",
       "link": "https://news.yahoo.co.jp/pickup/6605359?source=rss",
       "pubDate": "2026-12-07T05:46:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-9.html",
-      "pubDate": "2026-12-06T15:15:30.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの11月下期のランキングで初登場の「PEN」が2位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/11pen2.html",
-      "pubDate": "2026-12-06T03:06:03.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」は大きなボディがニーズに合うならあらゆる用途に対応できる万能カメラ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70-4.html",
-      "pubDate": "2026-12-05T08:04:47.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが2027年初頭にスチル用のエントリーレベルフルサイズカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-4.html",
-      "pubDate": "2026-12-05T01:58:18.000Z"
     }
   ]
 }
