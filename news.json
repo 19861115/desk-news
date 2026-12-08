@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-08T10:30:42.711Z",
+  "updatedAt": "2026-12-08T10:45:34.378Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "9日一気に冬の寒さ 服装選び注意",
+      "link": "https://news.yahoo.co.jp/pickup/6605503?source=rss",
+      "pubDate": "2026-12-08T10:37:22.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "ご当地Suicaを3県で導入へ JR東",
+      "link": "https://news.yahoo.co.jp/pickup/6605504?source=rss",
+      "pubDate": "2026-12-08T10:36:46.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -146,14 +162,6 @@
       "pubDate": "2026-12-08T04:00:45.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "小泉防衛相 妻の事故を会見で陳謝",
-      "link": "https://news.yahoo.co.jp/pickup/6605467?source=rss",
-      "pubDate": "2026-12-08T03:21:10.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -232,14 +240,6 @@
       "title": "温暖化でも豪雪リスク高まる 研究",
       "link": "https://news.yahoo.co.jp/pickup/6605419?source=rss",
       "pubDate": "2026-12-07T14:07:32.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "硤合さんの硤 記事でなぜひらがな",
-      "link": "https://news.yahoo.co.jp/pickup/6605398?source=rss",
-      "pubDate": "2026-12-07T11:02:51.000Z"
     },
     {
       "category": "デジカメinfo",
