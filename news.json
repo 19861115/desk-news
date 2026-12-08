@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-08T03:15:34.873Z",
+  "updatedAt": "2026-12-08T03:30:43.355Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "小泉防衛相 妻の事故を会見で陳謝",
+      "link": "https://news.yahoo.co.jp/pickup/6605467?source=rss",
+      "pubDate": "2026-12-08T03:21:10.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
+      "pubDate": "2026-12-08T03:19:32.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 楽天グループ、24時間体制でダークウェブ監視中　「会員情報ダークウェブで販売か」報道にコメント",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003818/",
+      "pubDate": "2026-12-08T03:18:49.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -18,6 +42,30 @@
       "pubDate": "2026-12-08T03:10:20.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] データセンターどこに建つ？　9地域の「地図あり計画概要」、経産省が公開　事業者に求めるものは",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news037.html",
+      "pubDate": "2026-12-08T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ポケットに入る約430gの超小型PCにIntel Arc G3 Extreme搭載の8型ゲーミングPCも！　天空が発表した新製品3モデルを見てきた",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news048.html",
+      "pubDate": "2026-12-08T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減　若手は約4割減　MITとMicrosoftが5414社を分析",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
+      "pubDate": "2026-12-08T03:00:00.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -26,28 +74,12 @@
       "pubDate": "2026-12-08T02:56:27.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] カゴヤの電源障害、原因は安全装置の設定不備　落雷がきっかけ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003815/",
-      "pubDate": "2026-12-08T02:48:23.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "NY中国系移民殺害の罪で少年起訴",
       "link": "https://news.yahoo.co.jp/pickup/6605459?source=rss",
       "pubDate": "2026-12-08T02:47:28.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] エプソンダイレクト、ファンレスモデルも選択可能なビジネス向けミニデスクトップ　Windows 11 IoT搭載モデルも用意",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news064.html",
-      "pubDate": "2026-12-08T02:43:00.000Z"
     },
     {
       "category": "国際",
@@ -64,30 +96,6 @@
       "title": "「私的訓練」隊員死亡 防衛相言及",
       "link": "https://news.yahoo.co.jp/pickup/6605455?source=rss",
       "pubDate": "2026-12-08T02:26:16.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 神戸市で「書かない窓口」今月から順次区役所で導入　待ち時間短縮に期待",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003812/",
-      "pubDate": "2026-12-08T02:19:42.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] AI半導体の大型化に備えるIntel　新パッケージング技術とマレーシア新工場の進捗を披露",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news045.html",
-      "pubDate": "2026-12-08T02:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AIに「使われた分だけ払う」はなぜ難しい？　「許諾済み漫画データセット」は権利者還元の答えになるか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/",
-      "pubDate": "2026-12-08T02:00:00.000Z"
     },
     {
       "category": "科学",
@@ -152,14 +160,6 @@
       "title": "米誌「パワフルな女性」高市氏1位",
       "link": "https://news.yahoo.co.jp/pickup/6605438?source=rss",
       "pubDate": "2026-12-07T23:52:52.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "免許情報 静岡県警が組対にも流用",
-      "link": "https://news.yahoo.co.jp/pickup/6605435?source=rss",
-      "pubDate": "2026-12-07T23:03:11.000Z"
     },
     {
       "category": "国内",
