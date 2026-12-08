@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:30:43.125Z",
+  "updatedAt": "2026-12-08T02:45:33.321Z",
   "items": [
     {
       "category": "国際",
@@ -16,6 +16,30 @@
       "title": "「私的訓練」隊員死亡 防衛相言及",
       "link": "https://news.yahoo.co.jp/pickup/6605455?source=rss",
       "pubDate": "2026-12-08T02:26:16.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 神戸市で「書かない窓口」今月から順次区役所で導入　待ち時間短縮に期待",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003812/",
+      "pubDate": "2026-12-08T02:19:42.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] AI半導体の大型化に備えるIntel　新パッケージング技術とマレーシア新工場の進捗を披露",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news045.html",
+      "pubDate": "2026-12-08T02:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AIに「使われた分だけ払う」はなぜ難しい？　「許諾済み漫画データセット」は権利者還元の答えになるか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/",
+      "pubDate": "2026-12-08T02:00:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -42,14 +66,6 @@
       "pubDate": "2026-12-08T01:40:29.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AI悪用の攻撃でDoorDashから約2億7400万件のメールアドレス流出か　Have I Been Pwnedが報告",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003809/",
-      "pubDate": "2026-12-08T01:39:40.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -72,22 +88,6 @@
       "title": "長射程弾搭載の潜水艦 建造着手へ",
       "link": "https://news.yahoo.co.jp/pickup/6605446?source=rss",
       "pubDate": "2026-12-08T01:08:40.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Suica、teppay、JRE POINTのキャンペーンまとめ【12月8日最新版】　teppayで20％還元は13日まで、Suicaで最大3.9万ポイント還元も",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news056.html",
-      "pubDate": "2026-12-08T01:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 【ダイソー】770円の「アルミニウムワイヤレスイヤホン」　約7時間の連続再生やハンズフリー通話に対応",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news044.html",
-      "pubDate": "2026-12-08T01:00:00.000Z"
     },
     {
       "category": "国内",
