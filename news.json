@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-08T02:45:33.321Z",
+  "updatedAt": "2026-12-08T03:00:57.625Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "家系ラーメンアプリ 毎月赤字の訳",
+      "link": "https://news.yahoo.co.jp/pickup/6605458?source=rss",
+      "pubDate": "2026-12-08T02:56:27.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "NY中国系移民殺害の罪で少年起訴",
+      "link": "https://news.yahoo.co.jp/pickup/6605459?source=rss",
+      "pubDate": "2026-12-08T02:47:28.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -122,14 +138,6 @@
       "pubDate": "2026-12-07T23:52:52.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ガザ豪雨 テント浸水など10万張り",
-      "link": "https://news.yahoo.co.jp/pickup/6605433?source=rss",
-      "pubDate": "2026-12-07T23:16:58.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -240,14 +248,6 @@
       "title": "海遊館でラッコ展示 規制の壁越え",
       "link": "https://news.yahoo.co.jp/pickup/6605330?source=rss",
       "pubDate": "2026-12-07T01:04:04.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "闇サイト「楽天会員情報」流出か",
-      "link": "https://news.yahoo.co.jp/pickup/6605322?source=rss",
-      "pubDate": "2026-12-06T23:46:10.000Z"
     },
     {
       "category": "デジカメinfo",
