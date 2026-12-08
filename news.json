@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-08T03:00:57.625Z",
+  "updatedAt": "2026-12-08T03:15:34.873Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "ミルク作り20秒 ベビーテック進化",
+      "link": "https://news.yahoo.co.jp/pickup/6605466?source=rss",
+      "pubDate": "2026-12-08T03:10:57.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "オルツ粉飾事件 前社長に実刑判決",
+      "link": "https://news.yahoo.co.jp/pickup/6605464?source=rss",
+      "pubDate": "2026-12-08T03:10:20.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -10,12 +26,28 @@
       "pubDate": "2026-12-08T02:56:27.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] カゴヤの電源障害、原因は安全装置の設定不備　落雷がきっかけ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003815/",
+      "pubDate": "2026-12-08T02:48:23.000Z"
+    },
+    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "NY中国系移民殺害の罪で少年起訴",
       "link": "https://news.yahoo.co.jp/pickup/6605459?source=rss",
       "pubDate": "2026-12-08T02:47:28.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] エプソンダイレクト、ファンレスモデルも選択可能なビジネス向けミニデスクトップ　Windows 11 IoT搭載モデルも用意",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news064.html",
+      "pubDate": "2026-12-08T02:43:00.000Z"
     },
     {
       "category": "国際",
@@ -56,22 +88,6 @@
       "title": "[ITmedia News] AIに「使われた分だけ払う」はなぜ難しい？　「許諾済み漫画データセット」は権利者還元の答えになるか",
       "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003743/",
       "pubDate": "2026-12-08T02:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現　「ChatGPTforce」発表",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
-      "pubDate": "2026-12-08T01:42:11.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] 神戸市で「書かない窓口」今月から順次区役所で導入 待ち時間短縮に期待",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/08/2000003810/",
-      "pubDate": "2026-12-08T01:41:21.000Z"
     },
     {
       "category": "科学",
@@ -186,14 +202,6 @@
       "pubDate": "2026-12-07T12:27:50.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "焼き肉など 円安で「国産シフト」",
-      "link": "https://news.yahoo.co.jp/pickup/6605401?source=rss",
-      "pubDate": "2026-12-07T11:12:22.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -232,14 +240,6 @@
       "title": "INFOBAR ZERO 予想上回る予約数",
       "link": "https://news.yahoo.co.jp/pickup/6605359?source=rss",
       "pubDate": "2026-12-07T05:46:50.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "またAIか 読書感想文に教師ため息",
-      "link": "https://news.yahoo.co.jp/pickup/6605353?source=rss",
-      "pubDate": "2026-12-07T05:03:19.000Z"
     },
     {
       "category": "科学",
