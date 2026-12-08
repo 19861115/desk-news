@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-08T07:45:33.892Z",
+  "updatedAt": "2026-12-08T08:00:57.936Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AIにクレカ番号、渡せますか？　“日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
+      "pubDate": "2026-12-08T07:40:08.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
+      "pubDate": "2026-12-08T07:35:05.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -29,14 +45,6 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AIにクレカ番号、渡せますか？　“日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
-      "pubDate": "2026-12-08T07:06:30.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
       "title": "[ITmedia News] 国内で漏えいした情報の件数、1年で13倍超に　約6.7億件、約96％が下半期に集中",
       "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003822/",
       "pubDate": "2026-12-08T07:00:00.000Z"
@@ -56,14 +64,6 @@
       "title": "[ITmedia PC USER] Makeblock、スキャン＋印刷もできる3in1設計のカッティングマシン「xTool C1」　Makuakeで先行販売",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news076.html",
       "pubDate": "2026-12-08T06:41:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] サンワ、HDMI×3画面出力に対応したType-C外付け拡張ドック",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news075.html",
-      "pubDate": "2026-12-08T06:34:00.000Z"
     },
     {
       "category": "国内",
@@ -226,14 +226,6 @@
       "pubDate": "2026-12-07T11:02:51.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/om-system2027om.html",
-      "pubDate": "2026-12-07T10:17:15.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -248,38 +240,6 @@
       "title": "子のSNS 一律の年齢制限は見送り",
       "link": "https://news.yahoo.co.jp/pickup/6605365?source=rss",
       "pubDate": "2026-12-07T07:16:53.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-9.html",
-      "pubDate": "2026-12-06T15:15:30.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの11月下期のランキングで初登場の「PEN」が2位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/11pen2.html",
-      "pubDate": "2026-12-06T03:06:03.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」は大きなボディがニーズに合うならあらゆる用途に対応できる万能カメラ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70-4.html",
-      "pubDate": "2026-12-05T08:04:47.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが2027年初頭にスチル用のエントリーレベルフルサイズカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-4.html",
-      "pubDate": "2026-12-05T01:58:18.000Z"
     }
   ]
 }
