@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-08T23:00:54.867Z",
+  "updatedAt": "2026-12-08T23:15:35.267Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "都税収5千億円程度を地方に配分案",
+      "link": "https://news.yahoo.co.jp/pickup/6605541?source=rss",
+      "pubDate": "2026-12-08T23:04:50.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -136,14 +144,6 @@
       "title": "新潟県の婚活システム 情報漏えい",
       "link": "https://news.yahoo.co.jp/pickup/6605517?source=rss",
       "pubDate": "2026-12-08T12:52:03.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "扶養家族数応じ医療保険料増 検討",
-      "link": "https://news.yahoo.co.jp/pickup/6605514?source=rss",
-      "pubDate": "2026-12-08T12:39:00.000Z"
     },
     {
       "category": "国際",
