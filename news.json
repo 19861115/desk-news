@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-08T07:15:33.514Z",
+  "updatedAt": "2026-12-08T07:30:42.583Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "「私的訓練」で死亡 陸幕長が言及",
+      "link": "https://news.yahoo.co.jp/pickup/6605487?source=rss",
+      "pubDate": "2026-12-08T07:26:18.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "防衛費巡る攻防 首相は「板挟み」",
+      "link": "https://news.yahoo.co.jp/pickup/6605486?source=rss",
+      "pubDate": "2026-12-08T07:24:33.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] iPhone Duoをレコードプレーヤーに変える「Ripple Player」アプリがXで話題　折りたたみスマホの価値を発揮か",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news078.html",
+      "pubDate": "2026-12-08T07:14:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AIにクレカ番号、渡せますか？　“日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
+      "pubDate": "2026-12-08T07:06:30.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 国内で漏えいした情報の件数、1年で13倍超に　約6.7億件、約96％が下半期に集中",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003822/",
+      "pubDate": "2026-12-08T07:00:00.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -26,36 +66,12 @@
       "pubDate": "2026-12-08T06:34:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 海外の事業者が日本の「PayPay」などに対応可能に　SBペイメントサービスとNomupayが決済システム連携",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news074.html",
-      "pubDate": "2026-12-08T06:28:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "都に税収偏在 隣接3県知事の訴え",
       "link": "https://news.yahoo.co.jp/pickup/6605479?source=rss",
       "pubDate": "2026-12-08T06:10:57.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 見た目は同じ「iPhone 18 Pro」、中身はどこまで進化した？　17 Proと同条件で比べて分かった実力",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news068.html",
-      "pubDate": "2026-12-08T06:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] NCD、ルート記録も行える自転車向けドライブレコーダー「ジテレコ」を発売",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news073.html",
-      "pubDate": "2026-12-08T05:55:00.000Z"
     },
     {
       "category": "経済",
@@ -138,14 +154,6 @@
       "pubDate": "2026-12-08T02:28:05.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "「私的訓練」隊員死亡 防衛相言及",
-      "link": "https://news.yahoo.co.jp/pickup/6605455?source=rss",
-      "pubDate": "2026-12-08T02:26:16.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -168,14 +176,6 @@
       "title": "個人向け社債発行額 初3兆円超え",
       "link": "https://news.yahoo.co.jp/pickup/6605447?source=rss",
       "pubDate": "2026-12-08T01:11:28.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "長射程弾搭載の潜水艦 建造着手へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605446?source=rss",
-      "pubDate": "2026-12-08T01:08:40.000Z"
     },
     {
       "category": "経済",
