@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-08T23:15:35.267Z",
+  "updatedAt": "2026-12-08T23:30:45.365Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "消費減税 与党「逆転可決」の構え",
+      "link": "https://news.yahoo.co.jp/pickup/6605543?source=rss",
+      "pubDate": "2026-12-08T23:26:41.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "事業売却益 税8割繰り延べ容認へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605542?source=rss",
+      "pubDate": "2026-12-08T23:22:01.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +24,22 @@
       "title": "都税収5千億円程度を地方に配分案",
       "link": "https://news.yahoo.co.jp/pickup/6605541?source=rss",
       "pubDate": "2026-12-08T23:04:50.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 汎用AIに足りない「3つの要素」　割増料金でも業界特化型が選ばれる理由は？",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news021.html",
+      "pubDate": "2026-12-08T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] バックアップは無事でも業務再開できず　7割超の企業が抱える「ランサムウェア対策の盲点」",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news020.html",
+      "pubDate": "2026-12-08T23:00:00.000Z"
     },
     {
       "category": "国内",
@@ -47,22 +79,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] AIがコードの半分以上を書く組織、脆弱性対応は遅いのか速いのか　500人調査",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news080.html",
-      "pubDate": "2026-12-08T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] AIの機能がすぐ変わり、マニュアル更新が追い付きません……どうしたらいい？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news049.html",
-      "pubDate": "2026-12-08T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] ツルハ・ウエルシア“大連合”、利益率でマツキヨココカラに勝てない3つの理由",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news050.html",
       "pubDate": "2026-12-08T22:00:00.000Z"
     },
     {
@@ -130,14 +146,6 @@
       "pubDate": "2026-12-08T13:52:54.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "関文科相側 寄付金巡り記載不一致",
-      "link": "https://news.yahoo.co.jp/pickup/6605521?source=rss",
-      "pubDate": "2026-12-08T13:30:02.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -192,14 +200,6 @@
       "title": "情報漏えいが前年の13倍 民間調査",
       "link": "https://news.yahoo.co.jp/pickup/6605498?source=rss",
       "pubDate": "2026-12-08T09:03:47.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "馬喰町駅ドア設置「前倒し」JR東",
-      "link": "https://news.yahoo.co.jp/pickup/6605496?source=rss",
-      "pubDate": "2026-12-08T08:59:33.000Z"
     },
     {
       "category": "デジカメinfo",
