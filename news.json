@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-07T23:45:35.540Z",
+  "updatedAt": "2026-12-08T00:00:56.262Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "ICC 制裁解除の交渉へ協議団設置",
+      "link": "https://news.yahoo.co.jp/pickup/6605439?source=rss",
+      "pubDate": "2026-12-07T23:52:52.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米誌「パワフルな女性」高市氏1位",
+      "link": "https://news.yahoo.co.jp/pickup/6605438?source=rss",
+      "pubDate": "2026-12-07T23:52:52.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -162,28 +178,12 @@
       "pubDate": "2026-12-07T10:17:15.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "就職難の韓国 日本企業への就職増",
-      "link": "https://news.yahoo.co.jp/pickup/6605393?source=rss",
-      "pubDate": "2026-12-07T09:51:23.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "どん兵衛出汁缶 なぜ西日本のつゆ",
       "link": "https://news.yahoo.co.jp/pickup/6605390?source=rss",
       "pubDate": "2026-12-07T09:26:44.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "馬喰町駅事件 中国が「遺憾の意」",
-      "link": "https://news.yahoo.co.jp/pickup/6605385?source=rss",
-      "pubDate": "2026-12-07T08:41:28.000Z"
     },
     {
       "category": "科学",
