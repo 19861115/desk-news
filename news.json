@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-08T08:45:36.801Z",
+  "updatedAt": "2026-12-08T09:00:55.314Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] JR東日本、「ご当地Suica」を2027年3月に開始　群馬・宮城・長野で順次　改札通過で旅先仕様に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news085.html",
+      "pubDate": "2026-12-08T08:42:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "特攻隊員の妹 米兵遺族に謝りたい",
       "link": "https://news.yahoo.co.jp/pickup/6605491?source=rss",
       "pubDate": "2026-12-08T08:15:33.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「AQUOS sense10」、auでMNP＋端末返却なら2年間47円【スマホお得情報】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news082.html",
+      "pubDate": "2026-12-08T08:05:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -50,28 +66,12 @@
       "pubDate": "2026-12-08T07:14:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 国内で漏えいした情報の件数、1年で13倍超に　約6.7億件、約96％が下半期に集中",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003822/",
-      "pubDate": "2026-12-08T07:00:00.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "KARTE 情報流出2億件超す可能性",
       "link": "https://news.yahoo.co.jp/pickup/6605485?source=rss",
       "pubDate": "2026-12-08T06:59:03.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] Makeblock、スキャン＋印刷もできる3in1設計のカッティングマシン「xTool C1」　Makuakeで先行販売",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news076.html",
-      "pubDate": "2026-12-08T06:41:00.000Z"
     },
     {
       "category": "国内",
