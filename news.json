@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-08T03:45:32.020Z",
+  "updatedAt": "2026-12-08T04:00:55.144Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 楽天グループ、24時間体制でダークウェブ監視中　「会員情報ダークウェブで販売か」報道にコメント",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003818/",
+      "pubDate": "2026-12-08T03:26:23.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 楽天モバイル利用者は必見　「楽天ゴールドカード」年会費相当額を毎年還元する特典の条件は",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news067.html",
+      "pubDate": "2026-12-08T03:25:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -16,14 +32,6 @@
       "title": "[ITmedia News] AnthropicのアモデイCEO、中国を含むAI開発の世界的な一時停止に条件付きで賛成",
       "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003819/",
       "pubDate": "2026-12-08T03:19:32.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 楽天グループ、24時間体制でダークウェブ監視中　「会員情報ダークウェブで販売か」報道にコメント",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003818/",
-      "pubDate": "2026-12-08T03:18:49.000Z"
     },
     {
       "category": "IT",
@@ -55,14 +63,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia PC USER] ポケットに入る約430gの超小型PCにIntel Arc G3 Extreme搭載の8型ゲーミングPCも！　天空が発表した新製品3モデルを見てきた",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news048.html",
-      "pubDate": "2026-12-08T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「GitHub Copilot」導入企業、ITエンジニア新規採用が29％減　若手は約4割減　MITとMicrosoftが5414社を分析",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003685/",
       "pubDate": "2026-12-08T03:00:00.000Z"
     },
     {
