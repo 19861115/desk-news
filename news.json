@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-08T10:45:34.378Z",
+  "updatedAt": "2026-12-08T11:00:55.573Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] あなたの組織はどの体質か――同じ停滞でも押す場所が変わる4つの型",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2611/20/2000003345/",
+      "pubDate": "2026-12-08T10:50:32.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -16,6 +24,14 @@
       "title": "ご当地Suicaを3県で導入へ JR東",
       "link": "https://news.yahoo.co.jp/pickup/6605504?source=rss",
       "pubDate": "2026-12-08T10:36:46.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Y!mobile Free Styleで「REDMI Note 15 Pro 5G」「OPPO Find X9 Ultra」販売　回線セットだと約2.2万円の割引＋ポイント付与も",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news087.html",
+      "pubDate": "2026-12-08T09:58:00.000Z"
     },
     {
       "category": "経済",
@@ -80,22 +96,6 @@
       "title": "特攻隊員の妹 米兵遺族に謝りたい",
       "link": "https://news.yahoo.co.jp/pickup/6605491?source=rss",
       "pubDate": "2026-12-08T08:15:33.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「AQUOS sense10」、auでMNP＋端末返却なら2年間47円【スマホお得情報】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news082.html",
-      "pubDate": "2026-12-08T08:05:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AIにクレカ番号、渡せますか？　“日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
-      "pubDate": "2026-12-08T07:40:08.000Z"
     },
     {
       "category": "国内",
