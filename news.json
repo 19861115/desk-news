@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-08T09:45:35.100Z",
+  "updatedAt": "2026-12-08T10:00:53.804Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "はなまるうどん関東1号店 閉店へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605500?source=rss",
+      "pubDate": "2026-12-08T09:51:17.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -152,14 +160,6 @@
       "title": "ミルク作り20秒 ベビーテック進化",
       "link": "https://news.yahoo.co.jp/pickup/6605466?source=rss",
       "pubDate": "2026-12-08T03:10:57.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "オルツ粉飾事件 前社長に実刑判決",
-      "link": "https://news.yahoo.co.jp/pickup/6605464?source=rss",
-      "pubDate": "2026-12-08T03:10:20.000Z"
     },
     {
       "category": "IT",
