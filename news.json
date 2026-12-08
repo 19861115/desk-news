@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-08T06:45:34.322Z",
+  "updatedAt": "2026-12-08T07:00:53.637Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "KARTE 情報流出2億件超す可能性",
+      "link": "https://news.yahoo.co.jp/pickup/6605485?source=rss",
+      "pubDate": "2026-12-08T06:59:03.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] Makeblock、スキャン＋印刷もできる3in1設計のカッティングマシン「xTool C1」　Makuakeで先行販売",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news076.html",
+      "pubDate": "2026-12-08T06:41:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] サンワ、HDMI×3画面出力に対応したType-C外付け拡張ドック",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news075.html",
+      "pubDate": "2026-12-08T06:34:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 海外の事業者が日本の「PayPay」などに対応可能に　SBペイメントサービスとNomupayが決済システム連携",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news074.html",
+      "pubDate": "2026-12-08T06:28:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -48,30 +80,6 @@
       "title": "人権週間 語られない守る側の得",
       "link": "https://news.yahoo.co.jp/pickup/6605461?source=rss",
       "pubDate": "2026-12-08T04:38:21.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 楽天グループ、「ダークウェブで会員情報販売」報道に見解　情報の真偽、見極め重要に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news071.html",
-      "pubDate": "2026-12-08T04:37:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] どこでも“卓上パーテーション”として使える13型ノートPC対応バッグ",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news069.html",
-      "pubDate": "2026-12-08T04:25:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「3COINS」などの公式通販「PAL CLOSET」に不正アクセス、退会者含む会員情報約960万件漏えい",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003823/",
-      "pubDate": "2026-12-08T04:20:46.000Z"
     },
     {
       "category": "科学",
@@ -240,14 +248,6 @@
       "title": "子のSNS 一律の年齢制限は見送り",
       "link": "https://news.yahoo.co.jp/pickup/6605365?source=rss",
       "pubDate": "2026-12-07T07:16:53.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "INFOBAR ZERO 予想上回る予約数",
-      "link": "https://news.yahoo.co.jp/pickup/6605359?source=rss",
-      "pubDate": "2026-12-07T05:46:50.000Z"
     },
     {
       "category": "デジカメinfo",
