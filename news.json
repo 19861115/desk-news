@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:30:42.679Z",
+  "updatedAt": "2026-12-08T00:45:33.693Z",
   "items": [
     {
       "category": "経済",
@@ -8,6 +8,30 @@
       "title": "10月の実質賃金 10カ月連続プラス",
       "link": "https://news.yahoo.co.jp/pickup/6605443?source=rss",
       "pubDate": "2026-12-08T00:28:31.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] AIコストを「推論費用」だけで見積もると最大6割ずれる　IDCが挙げる6つの見落とし",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news014.html",
+      "pubDate": "2026-12-08T00:10:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] エレコムの健康アプリ、最大40万人の体重など漏えいのおそれ　アクセス制御に不備　約3年半にわたり",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003807/",
+      "pubDate": "2026-12-08T00:09:16.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] OpenAIがソフトバンク傘下と組む狙い　独自半導体300メガワット導入で「脱NVIDIA」へ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news042.html",
+      "pubDate": "2026-12-08T00:05:00.000Z"
     },
     {
       "category": "国際",
@@ -64,30 +88,6 @@
       "title": "[ITmedia エグゼクティブ] 売る前に顧客を知り、導入後も成果を追う - Dynatrace 黒岩氏・山田氏",
       "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/08/2000003699/",
       "pubDate": "2026-12-07T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AIの費用を成果に連動、予算枠で支出も制御　Zendeskが新料金",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news058.html",
-      "pubDate": "2026-12-07T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ネットにつながらない携帯「INFOBAR」想定上回る予約　発売日に届けられない可能性も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003805/",
-      "pubDate": "2026-12-07T22:56:13.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] SpaceXとTesla、合併協議を打ち切り　評価額などで合意できず",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003804/",
-      "pubDate": "2026-12-07T22:46:31.000Z"
     },
     {
       "category": "国内",
