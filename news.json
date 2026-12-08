@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-08T08:15:35.274Z",
+  "updatedAt": "2026-12-08T08:30:48.494Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "特攻隊員の妹 米兵遺族に謝りたい",
+      "link": "https://news.yahoo.co.jp/pickup/6605491?source=rss",
+      "pubDate": "2026-12-08T08:15:33.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -88,14 +96,6 @@
       "title": "物価高倒産 初の年間1000件突破",
       "link": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
       "pubDate": "2026-12-08T04:51:49.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "人権週間 語られない守る側の得",
-      "link": "https://news.yahoo.co.jp/pickup/6605461?source=rss",
-      "pubDate": "2026-12-08T04:38:21.000Z"
     },
     {
       "category": "科学",
@@ -226,14 +226,6 @@
       "pubDate": "2026-12-07T11:02:51.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/om-system2027om.html",
-      "pubDate": "2026-12-07T10:17:15.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -248,38 +240,6 @@
       "title": "子のSNS 一律の年齢制限は見送り",
       "link": "https://news.yahoo.co.jp/pickup/6605365?source=rss",
       "pubDate": "2026-12-07T07:16:53.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-9.html",
-      "pubDate": "2026-12-06T15:15:30.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの11月下期のランキングで初登場の「PEN」が2位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/11pen2.html",
-      "pubDate": "2026-12-06T03:06:03.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」は大きなボディがニーズに合うならあらゆる用途に対応できる万能カメラ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70-4.html",
-      "pubDate": "2026-12-05T08:04:47.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが2027年初頭にスチル用のエントリーレベルフルサイズカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-4.html",
-      "pubDate": "2026-12-05T01:58:18.000Z"
     }
   ]
 }
