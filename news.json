@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:15:35.974Z",
+  "updatedAt": "2026-12-08T10:30:42.711Z",
   "items": [
     {
       "category": "経済",
@@ -32,6 +32,14 @@
       "title": "情報漏えいが前年の13倍 民間調査",
       "link": "https://news.yahoo.co.jp/pickup/6605498?source=rss",
       "pubDate": "2026-12-08T09:03:47.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] スマホ×金融サービスのクロスユース率は「楽天モバイル」が断トツ　MM総研調べ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news072.html",
+      "pubDate": "2026-12-08T09:00:00.000Z"
     },
     {
       "category": "経済",
@@ -72,14 +80,6 @@
       "title": "[ITmedia News] AIにクレカ番号、渡せますか？　“日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
       "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003827/",
       "pubDate": "2026-12-08T07:40:08.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
-      "pubDate": "2026-12-08T07:35:05.000Z"
     },
     {
       "category": "国内",
