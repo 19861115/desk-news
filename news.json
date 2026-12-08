@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-08T01:00:52.273Z",
+  "updatedAt": "2026-12-08T01:15:32.611Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "個人向け社債発行額 初3兆円超え",
+      "link": "https://news.yahoo.co.jp/pickup/6605447?source=rss",
+      "pubDate": "2026-12-08T01:11:28.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "長射程弾搭載の潜水艦 建造着手へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605446?source=rss",
+      "pubDate": "2026-12-08T01:08:40.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "消費減税関連法案 野党と隔たり",
       "link": "https://news.yahoo.co.jp/pickup/6605445?source=rss",
       "pubDate": "2026-12-08T00:57:19.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力　スキルや指示を持ち運べるように",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+      "pubDate": "2026-12-08T00:30:40.000Z"
     },
     {
       "category": "経済",
@@ -90,14 +114,6 @@
       "pubDate": "2026-12-07T23:03:11.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] 売る前に顧客を知り、導入後も成果を追う - Dynatrace 黒岩氏・山田氏",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/08/2000003699/",
-      "pubDate": "2026-12-07T23:00:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -138,14 +154,6 @@
       "pubDate": "2026-12-07T14:05:33.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "中国に過剰納税 共同通信が認める",
-      "link": "https://news.yahoo.co.jp/pickup/6605413?source=rss",
-      "pubDate": "2026-12-07T13:05:14.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -184,14 +192,6 @@
       "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/om-system2027om.html",
       "pubDate": "2026-12-07T10:17:15.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "どん兵衛出汁缶 なぜ西日本のつゆ",
-      "link": "https://news.yahoo.co.jp/pickup/6605390?source=rss",
-      "pubDate": "2026-12-07T09:26:44.000Z"
     },
     {
       "category": "科学",
