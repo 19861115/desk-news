@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:15:37.149Z",
+  "updatedAt": "2026-12-08T06:30:42.460Z",
   "items": [
     {
       "category": "国内",
@@ -8,6 +8,22 @@
       "title": "都に税収偏在 隣接3県知事の訴え",
       "link": "https://news.yahoo.co.jp/pickup/6605479?source=rss",
       "pubDate": "2026-12-08T06:10:57.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 見た目は同じ「iPhone 18 Pro」、中身はどこまで進化した？　17 Proと同条件で比べて分かった実力",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news068.html",
+      "pubDate": "2026-12-08T06:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] NCD、ルート記録も行える自転車向けドライブレコーダー「ジテレコ」を発売",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/08/news073.html",
+      "pubDate": "2026-12-08T05:55:00.000Z"
     },
     {
       "category": "経済",
@@ -64,22 +80,6 @@
       "title": "最新宇宙望遠鏡の画像 NASA公開",
       "link": "https://news.yahoo.co.jp/pickup/6605471?source=rss",
       "pubDate": "2026-12-08T04:00:45.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 楽天グループ、24時間体制でダークウェブ監視中　「会員情報ダークウェブで販売か」報道にコメント",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003818/",
-      "pubDate": "2026-12-08T03:26:23.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 楽天モバイル利用者は必見　「楽天ゴールドカード」年会費相当額を毎年還元する特典の条件は",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news067.html",
-      "pubDate": "2026-12-08T03:25:00.000Z"
     },
     {
       "category": "国内",
@@ -218,6 +218,14 @@
       "pubDate": "2026-12-07T11:02:51.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/om-system2027om.html",
+      "pubDate": "2026-12-07T10:17:15.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +248,38 @@
       "title": "INFOBAR ZERO 予想上回る予約数",
       "link": "https://news.yahoo.co.jp/pickup/6605359?source=rss",
       "pubDate": "2026-12-07T05:46:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2026-9.html",
+      "pubDate": "2026-12-06T15:15:30.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ヨドバシの11月下期のランキングで初登場の「PEN」が2位に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/11pen2.html",
+      "pubDate": "2026-12-06T03:06:03.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコン「Z70」は大きなボディがニーズに合うならあらゆる用途に対応できる万能カメラ（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z70-4.html",
+      "pubDate": "2026-12-05T08:04:47.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンが2027年初頭にスチル用のエントリーレベルフルサイズカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-4.html",
+      "pubDate": "2026-12-05T01:58:18.000Z"
     }
   ]
 }
