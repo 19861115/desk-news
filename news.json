@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-09T06:45:34.026Z",
+  "updatedAt": "2026-12-09T07:00:54.451Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか　新システムへの移行直後に被害",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/",
+      "pubDate": "2026-12-09T06:56:01.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] サンワ、ビデオテープのデジタル化をPCレスで行えるビデオキャプチャーユニット",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news069.html",
+      "pubDate": "2026-12-09T06:43:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +24,22 @@
       "title": "「スリラー」衣装 約21億円で落札",
       "link": "https://news.yahoo.co.jp/pickup/6605592?source=rss",
       "pubDate": "2026-12-09T06:31:14.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+      "pubDate": "2026-12-09T06:27:09.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「premini」から「iPhone mini」まで　小型端末好きが振り返るモバイルの25年と“次世代の相棒”",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/09/news068.html",
+      "pubDate": "2026-12-09T06:27:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -34,14 +66,6 @@
       "pubDate": "2026-12-09T05:36:25.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
-      "pubDate": "2026-12-09T05:33:05.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -56,30 +80,6 @@
       "title": "キヤノンが2027年に「RF50mm F1.2L VCM」と「RF85mm F1.2L VCM」を発表？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/2027rf50mm-f12l-vcmrf85mm-f12l.html",
       "pubDate": "2026-12-09T04:57:16.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「Instagram」のテレビ専用アプリが日本上陸　リール動画を楽しめる　Apple TVやFire TVに対応",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/09/news062.html",
-      "pubDate": "2026-12-09T04:54:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か",
-      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
-      "pubDate": "2026-12-09T04:53:42.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] アイオー、法人向けNAS「LANDISK」に10GbEポート搭載のスタンダードモデルを追加",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news063.html",
-      "pubDate": "2026-12-09T04:52:00.000Z"
     },
     {
       "category": "科学",
