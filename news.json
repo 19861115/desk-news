@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-09T00:45:32.552Z",
+  "updatedAt": "2026-12-09T01:00:58.032Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ファミマの靴下 なぜ47都道府県別",
+      "link": "https://news.yahoo.co.jp/pickup/6605549?source=rss",
+      "pubDate": "2026-12-09T00:49:45.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -184,14 +192,6 @@
       "title": "ご当地Suicaを3県で導入へ JR東",
       "link": "https://news.yahoo.co.jp/pickup/6605504?source=rss",
       "pubDate": "2026-12-08T10:36:46.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "はなまるうどん関東1号店 閉店へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605500?source=rss",
-      "pubDate": "2026-12-08T09:51:17.000Z"
     },
     {
       "category": "IT",
