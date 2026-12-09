@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-09T05:30:47.177Z",
+  "updatedAt": "2026-12-09T05:45:37.943Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米中接近 強まる台湾の「疑米論」",
+      "link": "https://news.yahoo.co.jp/pickup/6605568?source=rss",
+      "pubDate": "2026-12-09T05:42:40.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "羽田など複数空港でシステム障害",
+      "link": "https://news.yahoo.co.jp/pickup/6605591?source=rss",
+      "pubDate": "2026-12-09T05:36:25.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -106,14 +122,6 @@
       "pubDate": "2026-12-09T03:14:00.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "浜岡原発データ不正「最も深刻」",
-      "link": "https://news.yahoo.co.jp/pickup/6605570?source=rss",
-      "pubDate": "2026-12-09T03:06:28.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -184,14 +192,6 @@
       "title": "露拘束の記者の不服申し立て 棄却",
       "link": "https://news.yahoo.co.jp/pickup/6605533?source=rss",
       "pubDate": "2026-12-08T21:38:21.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ニパウイルス疑い2人死亡 インド",
-      "link": "https://news.yahoo.co.jp/pickup/6605527?source=rss",
-      "pubDate": "2026-12-08T14:40:38.000Z"
     },
     {
       "category": "IT",
