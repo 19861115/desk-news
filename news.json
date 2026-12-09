@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-09T03:30:42.304Z",
+  "updatedAt": "2026-12-09T03:45:37.593Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "「闇ジビエ」横行 業界団体も懸念",
+      "link": "https://news.yahoo.co.jp/pickup/6605577?source=rss",
+      "pubDate": "2026-12-09T03:29:31.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -40,14 +48,6 @@
       "title": "[ITmedia PC USER] バッファロー、手のひらサイズの3ポート搭載スイッチングLANハブ",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news058.html",
       "pubDate": "2026-12-09T03:14:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "「闇ジビエ」横行 感染症リスクも",
-      "link": "https://news.yahoo.co.jp/pickup/6605569?source=rss",
-      "pubDate": "2026-12-09T03:12:19.000Z"
     },
     {
       "category": "ITmedia",
