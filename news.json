@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-09T03:01:00.384Z",
+  "updatedAt": "2026-12-09T03:15:33.307Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "テレビ専用インスタ 日本でも提供",
+      "link": "https://news.yahoo.co.jp/pickup/6605571?source=rss",
+      "pubDate": "2026-12-09T03:14:29.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "「闇ジビエ」横行 感染症リスクも",
+      "link": "https://news.yahoo.co.jp/pickup/6605569?source=rss",
+      "pubDate": "2026-12-09T03:12:19.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "浜岡原発データ不正「最も深刻」",
+      "link": "https://news.yahoo.co.jp/pickup/6605570?source=rss",
+      "pubDate": "2026-12-09T03:06:28.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ナンジャタウン 休園延長で謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6605573?source=rss",
+      "pubDate": "2026-12-09T03:02:11.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -16,14 +48,6 @@
       "title": "[ITmedia News] Appleのサービスで障害　「アプリ落とせない」「課金できない」などの声多数",
       "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/",
       "pubDate": "2026-12-09T02:32:38.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ナンジャタウン休園延長 石綿理由",
-      "link": "https://news.yahoo.co.jp/pickup/6605561?source=rss",
-      "pubDate": "2026-12-09T02:31:34.000Z"
     },
     {
       "category": "ITmedia",
@@ -98,28 +122,12 @@
       "pubDate": "2026-12-09T00:49:45.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "子のXmasプレゼント交換 悩む親",
-      "link": "https://news.yahoo.co.jp/pickup/6605545?source=rss",
-      "pubDate": "2026-12-08T23:57:10.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "消費減税 与党「逆転可決」の構え",
       "link": "https://news.yahoo.co.jp/pickup/6605543?source=rss",
       "pubDate": "2026-12-08T23:26:41.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "事業売却益 税8割繰り延べ容認へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605542?source=rss",
-      "pubDate": "2026-12-08T23:22:01.000Z"
     },
     {
       "category": "国内",
@@ -162,6 +170,14 @@
       "pubDate": "2026-12-08T21:25:58.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコン「Z70」はD500後継機ではないと報じられているが「Z90」は登場するのだろうか？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z70d500z90.html",
+      "pubDate": "2026-12-08T14:45:27.000Z"
+    },
+    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -202,12 +218,12 @@
       "pubDate": "2026-12-08T12:38:10.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "ご当地Suicaを3県で導入へ JR東",
-      "link": "https://news.yahoo.co.jp/pickup/6605504?source=rss",
-      "pubDate": "2026-12-08T10:36:46.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "マップカメラの11月のランキングで初登場の「PEN」が圧倒的な販売数で首位に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/11pen.html",
+      "pubDate": "2026-12-08T07:06:03.000Z"
     },
     {
       "category": "科学",
@@ -240,6 +256,30 @@
       "title": "温暖化でも豪雪リスク高まる 研究",
       "link": "https://news.yahoo.co.jp/pickup/6605419?source=rss",
       "pubDate": "2026-12-07T14:07:32.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/om-system2027om.html",
+      "pubDate": "2026-12-07T10:17:15.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2026-9.html",
+      "pubDate": "2026-12-06T15:15:30.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ヨドバシの11月下期のランキングで初登場の「PEN」が2位に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/11pen2.html",
+      "pubDate": "2026-12-06T03:06:03.000Z"
     }
   ]
 }
