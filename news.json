@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-09T03:45:37.593Z",
+  "updatedAt": "2026-12-09T04:00:57.490Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "脊髄損傷の再生医療新薬 有効性は",
+      "link": "https://news.yahoo.co.jp/pickup/6605580?source=rss",
+      "pubDate": "2026-12-09T03:53:51.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "皇室典範 元宮内庁研究職の見解",
+      "link": "https://news.yahoo.co.jp/pickup/6605579?source=rss",
+      "pubDate": "2026-12-09T03:44:45.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -170,14 +186,6 @@
       "pubDate": "2026-12-08T21:38:21.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "皇后雅子さま63歳 被災地への思い",
-      "link": "https://news.yahoo.co.jp/pickup/6605532?source=rss",
-      "pubDate": "2026-12-08T21:25:58.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
@@ -248,14 +256,6 @@
       "title": "都心の年間降水量 最多記録を更新",
       "link": "https://news.yahoo.co.jp/pickup/6605427?source=rss",
       "pubDate": "2026-12-07T21:26:16.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "温暖化でも豪雪リスク高まる 研究",
-      "link": "https://news.yahoo.co.jp/pickup/6605419?source=rss",
-      "pubDate": "2026-12-07T14:07:32.000Z"
     },
     {
       "category": "デジカメinfo",
