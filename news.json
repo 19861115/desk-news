@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-09T02:45:35.939Z",
+  "updatedAt": "2026-12-09T03:01:00.384Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "Google 画像生成AIの新モデル発表",
+      "link": "https://news.yahoo.co.jp/pickup/6605564?source=rss",
+      "pubDate": "2026-12-09T02:52:18.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Appleのサービスで障害　「アプリ落とせない」「課金できない」などの声多数",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/",
+      "pubDate": "2026-12-09T02:32:38.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "ナンジャタウン休園延長 石綿理由",
       "link": "https://news.yahoo.co.jp/pickup/6605561?source=rss",
       "pubDate": "2026-12-09T02:31:34.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 深刻な脆弱性が9カ月で4倍　Datadogに聞く急増の理由と日本企業の課題",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news029.html",
+      "pubDate": "2026-12-09T02:30:00.000Z"
     },
     {
       "category": "国内",
@@ -64,22 +88,6 @@
       "title": "[ITmedia News] 「ハンコヤドットコム」約18年分の顧客情報最大291万件漏えいか　退会者やゲスト購入者も",
       "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003853/",
       "pubDate": "2026-12-09T01:12:46.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 三井住友カードのキャンペーンまとめ【12月9日最新版】　タッチ決済で10～30％還元、Olive新規入会で最大1万5000円分も",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/09/news046.html",
-      "pubDate": "2026-12-09T01:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 2億画素カメラや6300mAhバッテリー搭載の「REDMI Note 15 Pro 5G（256GB）」9％オフの5万2709円",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/09/news041.html",
-      "pubDate": "2026-12-09T01:00:00.000Z"
     },
     {
       "category": "経済",
@@ -154,14 +162,6 @@
       "pubDate": "2026-12-08T21:25:58.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」はD500後継機ではないと報じられているが「Z90」は登場するのだろうか？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70d500z90.html",
-      "pubDate": "2026-12-08T14:45:27.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -210,22 +210,6 @@
       "pubDate": "2026-12-08T10:36:46.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "情報漏えいが前年の13倍 民間調査",
-      "link": "https://news.yahoo.co.jp/pickup/6605498?source=rss",
-      "pubDate": "2026-12-08T09:03:47.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "マップカメラの11月のランキングで初登場の「PEN」が圧倒的な販売数で首位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/11pen.html",
-      "pubDate": "2026-12-08T07:06:03.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -256,30 +240,6 @@
       "title": "温暖化でも豪雪リスク高まる 研究",
       "link": "https://news.yahoo.co.jp/pickup/6605419?source=rss",
       "pubDate": "2026-12-07T14:07:32.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/om-system2027om.html",
-      "pubDate": "2026-12-07T10:17:15.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-9.html",
-      "pubDate": "2026-12-06T15:15:30.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの11月下期のランキングで初登場の「PEN」が2位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/11pen2.html",
-      "pubDate": "2026-12-06T03:06:03.000Z"
     }
   ]
 }
