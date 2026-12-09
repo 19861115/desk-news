@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-09T23:30:42.356Z",
+  "updatedAt": "2026-12-09T23:45:35.389Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "困窮子育て家庭 年末年始が恐怖",
+      "link": "https://news.yahoo.co.jp/pickup/6605663?source=rss",
+      "pubDate": "2026-12-09T23:38:51.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -152,14 +160,6 @@
       "title": "いなば猫用フード かび毒を検出",
       "link": "https://news.yahoo.co.jp/pickup/6605626?source=rss",
       "pubDate": "2026-12-09T09:39:04.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "伊達政宗の白装束 逸話は本当?",
-      "link": "https://news.yahoo.co.jp/pickup/6605623?source=rss",
-      "pubDate": "2026-12-09T09:35:54.000Z"
     },
     {
       "category": "IT",
