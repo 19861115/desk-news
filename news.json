@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-09T10:30:49.681Z",
+  "updatedAt": "2026-12-09T10:45:39.750Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "北ミサイル 2発目は変則軌道か",
+      "link": "https://news.yahoo.co.jp/pickup/6605631?source=rss",
+      "pubDate": "2026-12-09T10:43:37.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -88,14 +96,6 @@
       "title": "16歳未満と性交で終身刑も 英政府",
       "link": "https://news.yahoo.co.jp/pickup/6605611?source=rss",
       "pubDate": "2026-12-09T08:25:34.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "北ミサイル2回発射もすでに落下か",
-      "link": "https://news.yahoo.co.jp/pickup/6605607?source=rss",
-      "pubDate": "2026-12-09T08:12:38.000Z"
     },
     {
       "category": "ITmedia",
