@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-09T01:30:42.311Z",
+  "updatedAt": "2026-12-09T01:45:35.660Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "江東区に巨大DC計画 住民ら不安",
+      "link": "https://news.yahoo.co.jp/pickup/6605555?source=rss",
+      "pubDate": "2026-12-09T01:40:19.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -184,14 +192,6 @@
       "title": "ドイツに「極右の州首相」誕生",
       "link": "https://news.yahoo.co.jp/pickup/6605515?source=rss",
       "pubDate": "2026-12-08T12:38:10.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "共同通信記者が記事盗用やねつ造",
-      "link": "https://news.yahoo.co.jp/pickup/6605511?source=rss",
-      "pubDate": "2026-12-08T12:16:34.000Z"
     },
     {
       "category": "IT",
