@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-09T03:15:33.307Z",
+  "updatedAt": "2026-12-09T03:30:42.304Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "北海道のミサイル配備巡り露抗議",
+      "link": "https://news.yahoo.co.jp/pickup/6605576?source=rss",
+      "pubDate": "2026-12-09T03:25:46.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "丸源ラーメン フードコート狙う訳",
+      "link": "https://news.yahoo.co.jp/pickup/6605566?source=rss",
+      "pubDate": "2026-12-09T03:17:00.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "NHK 訪問の中止も含め効率性検証",
+      "link": "https://news.yahoo.co.jp/pickup/6605574?source=rss",
+      "pubDate": "2026-12-09T03:15:11.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -10,12 +34,28 @@
       "pubDate": "2026-12-09T03:14:29.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] バッファロー、手のひらサイズの3ポート搭載スイッチングLANハブ",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news058.html",
+      "pubDate": "2026-12-09T03:14:00.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "「闇ジビエ」横行 感染症リスクも",
       "link": "https://news.yahoo.co.jp/pickup/6605569?source=rss",
       "pubDate": "2026-12-09T03:12:19.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] LINEヤフー、新マップアプリ「Maproom」公開　ネット記事やSNS投稿から地図を自動生成",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/09/news056.html",
+      "pubDate": "2026-12-09T03:11:00.000Z"
     },
     {
       "category": "経済",
@@ -34,28 +74,36 @@
       "pubDate": "2026-12-09T03:02:11.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 企業「もっとAI使え」→2倍使っても成果は1割増にとどまる　トークン消費量と生産性の関係、ITエンジニア404人を分析",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
+      "pubDate": "2026-12-09T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 「『SaaS is Dead』にはドキッとした（笑）」──Box Japan佐藤社長が語る、AIエージェントが人の数百倍使う時代にBoxが“フルベット”する理由",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news027.html",
+      "pubDate": "2026-12-09T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "pubDate": "2026-12-09T03:00:00.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "Google 画像生成AIの新モデル発表",
       "link": "https://news.yahoo.co.jp/pickup/6605564?source=rss",
       "pubDate": "2026-12-09T02:52:18.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Appleのサービスで障害　「アプリ落とせない」「課金できない」などの声多数",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/",
-      "pubDate": "2026-12-09T02:32:38.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 深刻な脆弱性が9カ月で4倍　Datadogに聞く急増の理由と日本企業の課題",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news029.html",
-      "pubDate": "2026-12-09T02:30:00.000Z"
     },
     {
       "category": "国内",
@@ -66,14 +114,6 @@
       "pubDate": "2026-12-09T02:28:12.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 「1日で作ったアプリ」が止まった　内製化時代、IT部門はどう備えるべきか",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news038.html",
-      "pubDate": "2026-12-09T02:10:00.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -82,44 +122,12 @@
       "pubDate": "2026-12-09T02:07:41.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] 大阪ガス、寿命2倍リチウムイオン電池開発へ　ドローン向け　藤原社長「知的財産で稼ぐ」",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/09/2000003855/",
-      "pubDate": "2026-12-09T02:01:44.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "江東区に巨大DC計画 住民ら不安",
-      "link": "https://news.yahoo.co.jp/pickup/6605555?source=rss",
-      "pubDate": "2026-12-09T01:40:19.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "イランGDP 1年で25%減ると米試算",
       "link": "https://news.yahoo.co.jp/pickup/6605554?source=rss",
       "pubDate": "2026-12-09T01:24:13.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「ハンコヤドットコム」約18年分の顧客情報最大291万件漏えいか　退会者やゲスト購入者も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003853/",
-      "pubDate": "2026-12-09T01:12:46.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ファミマの靴下 なぜ47都道府県別",
-      "link": "https://news.yahoo.co.jp/pickup/6605549?source=rss",
-      "pubDate": "2026-12-09T00:49:45.000Z"
     },
     {
       "category": "国内",
@@ -208,14 +216,6 @@
       "title": "新潟県の婚活システム 情報漏えい",
       "link": "https://news.yahoo.co.jp/pickup/6605517?source=rss",
       "pubDate": "2026-12-08T12:52:03.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ドイツに「極右の州首相」誕生",
-      "link": "https://news.yahoo.co.jp/pickup/6605515?source=rss",
-      "pubDate": "2026-12-08T12:38:10.000Z"
     },
     {
       "category": "デジカメinfo",
