@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-09T08:30:49.696Z",
+  "updatedAt": "2026-12-09T08:45:35.432Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "出産無償化 妊婦に約2万円給付案",
+      "link": "https://news.yahoo.co.jp/pickup/6605610?source=rss",
+      "pubDate": "2026-12-09T08:38:12.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "特攻隊員妹の謝罪 米兵遺族に届く",
+      "link": "https://news.yahoo.co.jp/pickup/6605608?source=rss",
+      "pubDate": "2026-12-09T08:34:45.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -122,6 +138,14 @@
       "pubDate": "2026-12-09T04:57:50.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンが2027年に「RF50mm F1.2L VCM」と「RF85mm F1.2L VCM」を発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027rf50mm-f12l-vcmrf85mm-f12l.html",
+      "pubDate": "2026-12-09T04:57:16.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -144,14 +168,6 @@
       "title": "「闇ジビエ」横行 業界団体も懸念",
       "link": "https://news.yahoo.co.jp/pickup/6605577?source=rss",
       "pubDate": "2026-12-09T03:29:31.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "北海道のミサイル配備巡り露抗議",
-      "link": "https://news.yahoo.co.jp/pickup/6605576?source=rss",
-      "pubDate": "2026-12-09T03:25:46.000Z"
     },
     {
       "category": "経済",
@@ -178,20 +194,20 @@
       "pubDate": "2026-12-09T02:52:18.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "法相指示でも動かず 検察改革の壁",
-      "link": "https://news.yahoo.co.jp/pickup/6605560?source=rss",
-      "pubDate": "2026-12-09T02:28:12.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "5秒で声盗まれ悪用 音声詐欺脅威",
       "link": "https://news.yahoo.co.jp/pickup/6605537?source=rss",
       "pubDate": "2026-12-08T22:45:47.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコン「Z70」はD500後継機ではないと報じられているが「Z90」は登場するのだろうか？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z70d500z90.html",
+      "pubDate": "2026-12-08T14:45:27.000Z"
     },
     {
       "category": "IT",
@@ -218,6 +234,14 @@
       "pubDate": "2026-12-08T12:52:03.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "マップカメラの11月のランキングで初登場の「PEN」が圧倒的な販売数で首位に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/11pen.html",
+      "pubDate": "2026-12-08T07:06:03.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +264,22 @@
       "title": "都心の年間降水量 最多記録を更新",
       "link": "https://news.yahoo.co.jp/pickup/6605427?source=rss",
       "pubDate": "2026-12-07T21:26:16.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/om-system2027om.html",
+      "pubDate": "2026-12-07T10:17:15.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2026-9.html",
+      "pubDate": "2026-12-06T15:15:30.000Z"
     }
   ]
 }
