@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-09T00:15:33.623Z",
+  "updatedAt": "2026-12-09T00:30:44.386Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] モンベルの顧客情報のべ439万件漏えい　「iCloudストレージ容量不足を装う不審なメールが届いた」申告も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003852/",
+      "pubDate": "2026-12-09T00:15:26.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] WDがHDDの記録方式「CMR」と「UltraSMR」を何度でも切り替えられる業界初の新技術「TrackFlex」発表",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news047.html",
+      "pubDate": "2026-12-09T00:00:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -72,22 +88,6 @@
       "title": "5秒で声盗まれ悪用 音声詐欺脅威",
       "link": "https://news.yahoo.co.jp/pickup/6605537?source=rss",
       "pubDate": "2026-12-08T22:45:47.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] メンテ3日目の「ウマ娘」「グラブル」再開見通せず……サーバ管理会社に新たな不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003850/",
-      "pubDate": "2026-12-08T22:43:43.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Anthropic、「Claude」での暗号解読を禁止",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
-      "pubDate": "2026-12-08T22:32:55.000Z"
     },
     {
       "category": "国際",
