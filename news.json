@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-09T02:15:39.638Z",
+  "updatedAt": "2026-12-09T02:30:43.010Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "法相指示でも動かず 検察改革の壁",
+      "link": "https://news.yahoo.co.jp/pickup/6605560?source=rss",
+      "pubDate": "2026-12-09T02:28:12.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 「1日で作ったアプリ」が止まった　内製化時代、IT部門はどう備えるべきか",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news038.html",
+      "pubDate": "2026-12-09T02:10:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "フーシ派 サウジ高層ビルに攻撃か",
       "link": "https://news.yahoo.co.jp/pickup/6605556?source=rss",
       "pubDate": "2026-12-09T02:07:41.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 大阪ガス、寿命2倍リチウムイオン電池開発へ　ドローン向け　藤原社長「知的財産で稼ぐ」",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/09/2000003855/",
+      "pubDate": "2026-12-09T02:01:44.000Z"
     },
     {
       "category": "経済",
@@ -56,22 +80,6 @@
       "title": "ファミマの靴下 なぜ47都道府県別",
       "link": "https://news.yahoo.co.jp/pickup/6605549?source=rss",
       "pubDate": "2026-12-09T00:49:45.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] モンベルの顧客情報のべ439万件漏えい　「iCloudストレージ容量不足を装う不審なメールが届いた」申告も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003852/",
-      "pubDate": "2026-12-09T00:15:26.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] WDがHDDの記録方式「CMR」と「UltraSMR」を何度でも切り替えられる業界初の新技術「TrackFlex」発表",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news047.html",
-      "pubDate": "2026-12-09T00:00:00.000Z"
     },
     {
       "category": "経済",
@@ -160,14 +168,6 @@
       "title": "PASMO Androidへの移行機能停止",
       "link": "https://news.yahoo.co.jp/pickup/6605526?source=rss",
       "pubDate": "2026-12-08T14:31:03.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "立憲 民主改革に再結集呼びかけ",
-      "link": "https://news.yahoo.co.jp/pickup/6605525?source=rss",
-      "pubDate": "2026-12-08T14:12:32.000Z"
     },
     {
       "category": "経済",
