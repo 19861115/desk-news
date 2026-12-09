@@ -1,13 +1,21 @@
 {
-  "updatedAt": "2026-12-09T08:00:52.217Z",
+  "updatedAt": "2026-12-09T08:15:40.134Z",
   "items": [
     {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
-      "title": "北朝鮮が弾道ミサイル発射か",
-      "link": "https://news.yahoo.co.jp/pickup/6605604?source=rss",
-      "pubDate": "2026-12-09T07:44:20.000Z"
+      "title": "北ミサイル2回発射もすでに落下か",
+      "link": "https://news.yahoo.co.jp/pickup/6605607?source=rss",
+      "pubDate": "2026-12-09T08:12:38.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "13日を超える連続勤務 規制方針",
+      "link": "https://news.yahoo.co.jp/pickup/6605603?source=rss",
+      "pubDate": "2026-12-09T08:04:40.000Z"
     },
     {
       "category": "ITmedia",
@@ -184,14 +192,6 @@
       "title": "都税収5千億円程度を地方に配分案",
       "link": "https://news.yahoo.co.jp/pickup/6605541?source=rss",
       "pubDate": "2026-12-08T23:04:50.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "「65歳から高齢者」見直し提起へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605539?source=rss",
-      "pubDate": "2026-12-08T22:52:26.000Z"
     },
     {
       "category": "IT",
