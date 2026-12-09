@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-09T06:30:42.920Z",
+  "updatedAt": "2026-12-09T06:45:34.026Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "「スリラー」衣装 約21億円で落札",
+      "link": "https://news.yahoo.co.jp/pickup/6605592?source=rss",
+      "pubDate": "2026-12-09T06:31:14.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -192,14 +200,6 @@
       "title": "5秒で声盗まれ悪用 音声詐欺脅威",
       "link": "https://news.yahoo.co.jp/pickup/6605537?source=rss",
       "pubDate": "2026-12-08T22:45:47.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "露拘束の記者の不服申し立て 棄却",
-      "link": "https://news.yahoo.co.jp/pickup/6605533?source=rss",
-      "pubDate": "2026-12-08T21:38:21.000Z"
     },
     {
       "category": "デジカメinfo",
