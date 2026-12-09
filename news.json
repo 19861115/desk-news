@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-09T08:45:35.432Z",
+  "updatedAt": "2026-12-09T09:00:50.813Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "JAL不具合復旧 10日は通常運航へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605619?source=rss",
+      "pubDate": "2026-12-09T08:53:51.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "日本兵特攻の恐怖語る 米兵の手紙",
+      "link": "https://news.yahoo.co.jp/pickup/6605620?source=rss",
+      "pubDate": "2026-12-09T08:50:51.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "Claudeで暗号解読手法開発 禁止",
+      "link": "https://news.yahoo.co.jp/pickup/6605617?source=rss",
+      "pubDate": "2026-12-09T08:44:47.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 全国の空港で手荷物・搭乗ゲートに障害　ANAのシステムに不具合　収束傾向も復旧時期は未定",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003876/",
+      "pubDate": "2026-12-09T08:39:52.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,14 +40,6 @@
       "title": "出産無償化 妊婦に約2万円給付案",
       "link": "https://news.yahoo.co.jp/pickup/6605610?source=rss",
       "pubDate": "2026-12-09T08:38:12.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "特攻隊員妹の謝罪 米兵遺族に届く",
-      "link": "https://news.yahoo.co.jp/pickup/6605608?source=rss",
-      "pubDate": "2026-12-09T08:34:45.000Z"
     },
     {
       "category": "国内",
@@ -74,14 +98,6 @@
       "pubDate": "2026-12-09T07:30:43.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "羽田などシステム障害 80便超欠航",
-      "link": "https://news.yahoo.co.jp/pickup/6605601?source=rss",
-      "pubDate": "2026-12-09T07:24:33.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -104,14 +120,6 @@
       "title": "[ITmedia PC USER] INNOCN、非光沢パネルを採用した27型4K液晶ディスプレイ",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news071.html",
       "pubDate": "2026-12-09T07:05:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか　新システムへの移行直後に被害",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/",
-      "pubDate": "2026-12-09T06:56:01.000Z"
     },
     {
       "category": "国際",
@@ -224,14 +232,6 @@
       "title": "冬の夜注意 歩行者の「蒸発現象」",
       "link": "https://news.yahoo.co.jp/pickup/6605523?source=rss",
       "pubDate": "2026-12-08T13:52:54.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "新潟県の婚活システム 情報漏えい",
-      "link": "https://news.yahoo.co.jp/pickup/6605517?source=rss",
-      "pubDate": "2026-12-08T12:52:03.000Z"
     },
     {
       "category": "デジカメinfo",
