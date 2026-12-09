@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-09T06:15:38.164Z",
+  "updatedAt": "2026-12-09T06:30:42.920Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] PS5なしでPS5ゲームが遊べる「PlayStation Portal プレーヤー」を試す　光回線とテザリングで分かったクラウドゲーミングの実力",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news014.html",
+      "pubDate": "2026-12-09T06:00:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -34,6 +42,14 @@
       "pubDate": "2026-12-09T04:57:50.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンが2027年に「RF50mm F1.2L VCM」と「RF85mm F1.2L VCM」を発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027rf50mm-f12l-vcmrf85mm-f12l.html",
+      "pubDate": "2026-12-09T04:57:16.000Z"
+    },
+    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -56,14 +72,6 @@
       "title": "[ITmedia PC USER] アイオー、法人向けNAS「LANDISK」に10GbEポート搭載のスタンダードモデルを追加",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news063.html",
       "pubDate": "2026-12-09T04:52:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] GIGABYTE、RTX Sparkを搭載したAI向けミニPC「AI TOP AERO」",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news061.html",
-      "pubDate": "2026-12-09T04:27:00.000Z"
     },
     {
       "category": "科学",
@@ -194,6 +202,14 @@
       "pubDate": "2026-12-08T21:38:21.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコン「Z70」はD500後継機ではないと報じられているが「Z90」は登場するのだろうか？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z70d500z90.html",
+      "pubDate": "2026-12-08T14:45:27.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -218,6 +234,14 @@
       "pubDate": "2026-12-08T12:52:03.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "マップカメラの11月のランキングで初登場の「PEN」が圧倒的な販売数で首位に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/11pen.html",
+      "pubDate": "2026-12-08T07:06:03.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +264,22 @@
       "title": "都心の年間降水量 最多記録を更新",
       "link": "https://news.yahoo.co.jp/pickup/6605427?source=rss",
       "pubDate": "2026-12-07T21:26:16.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/om-system2027om.html",
+      "pubDate": "2026-12-07T10:17:15.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2026-9.html",
+      "pubDate": "2026-12-06T15:15:30.000Z"
     }
   ]
 }
