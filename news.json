@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-09T07:45:31.925Z",
+  "updatedAt": "2026-12-09T08:00:52.217Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "北朝鮮が弾道ミサイル発射か",
+      "link": "https://news.yahoo.co.jp/pickup/6605604?source=rss",
+      "pubDate": "2026-12-09T07:44:20.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Appleのサービスで障害　「アプリ落とせない」「課金できない」などの声多数【復旧】",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/",
+      "pubDate": "2026-12-09T07:30:43.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -56,14 +72,6 @@
       "title": "「スリラー」衣装 約21億円で落札",
       "link": "https://news.yahoo.co.jp/pickup/6605592?source=rss",
       "pubDate": "2026-12-09T06:31:14.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
-      "pubDate": "2026-12-09T06:27:09.000Z"
     },
     {
       "category": "国際",
@@ -160,14 +168,6 @@
       "title": "フーシ派 サウジ高層ビルに攻撃か",
       "link": "https://news.yahoo.co.jp/pickup/6605556?source=rss",
       "pubDate": "2026-12-09T02:07:41.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "イランGDP 1年で25%減ると米試算",
-      "link": "https://news.yahoo.co.jp/pickup/6605554?source=rss",
-      "pubDate": "2026-12-09T01:24:13.000Z"
     },
     {
       "category": "国内",
