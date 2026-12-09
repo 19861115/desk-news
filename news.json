@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-08T23:45:34.062Z",
+  "updatedAt": "2026-12-09T00:00:55.520Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "子のXmasプレゼント交換 悩む親",
+      "link": "https://news.yahoo.co.jp/pickup/6605545?source=rss",
+      "pubDate": "2026-12-08T23:57:10.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+      "pubDate": "2026-12-08T23:45:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -72,14 +88,6 @@
       "title": "[ITmedia News] Anthropic、「Claude」での暗号解読を禁止",
       "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
       "pubDate": "2026-12-08T22:32:55.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AIがコードの半分以上を書く組織、脆弱性対応は遅いのか速いのか　500人調査",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news080.html",
-      "pubDate": "2026-12-08T22:00:00.000Z"
     },
     {
       "category": "国際",
@@ -184,14 +192,6 @@
       "title": "はなまるうどん関東1号店 閉店へ",
       "link": "https://news.yahoo.co.jp/pickup/6605500?source=rss",
       "pubDate": "2026-12-08T09:51:17.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ドンキがコラボ募集 飲食店の利点",
-      "link": "https://news.yahoo.co.jp/pickup/6605495?source=rss",
-      "pubDate": "2026-12-08T09:05:51.000Z"
     },
     {
       "category": "IT",
