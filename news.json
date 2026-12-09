@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026-12-09T11:45:32.680Z",
+  "updatedAt": "2026-12-09T23:00:57.498Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "露拘束記者 パパは元気だと伝えて",
+      "link": "https://news.yahoo.co.jp/pickup/6605659?source=rss",
+      "pubDate": "2026-12-09T22:47:18.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+      "pubDate": "2026-12-09T22:38:59.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 国税庁のサイトが停止中　「e-Taxホームページ」も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003887/",
+      "pubDate": "2026-12-09T22:32:46.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "安保関連費「GDP比3%」の方針",
+      "link": "https://news.yahoo.co.jp/pickup/6605657?source=rss",
+      "pubDate": "2026-12-09T22:29:09.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 年会費「5万円超」でも20代会員「2年で3倍」に　アメックス・ダイナースの牙城を崩した「金属製クレカ」",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news023.html",
+      "pubDate": "2026-12-09T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] AI導入、35％が「パイロット止まり」　Gartnerが指摘する“見落とされた原因”",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news029.html",
+      "pubDate": "2026-12-09T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 再雇用のシニア部下「モチベもなく、ポツンと座っている」を防ぐには？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news007.html",
+      "pubDate": "2026-12-09T22:00:00.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "米FRBが0.25%利上げ 今年2回目",
+      "link": "https://news.yahoo.co.jp/pickup/6605653?source=rss",
+      "pubDate": "2026-12-09T21:11:34.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "道新記者 3/13まで勾留延長決定",
+      "link": "https://news.yahoo.co.jp/pickup/6605651?source=rss",
+      "pubDate": "2026-12-09T15:41:51.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが2027年に3300万画素積層型センサーを含む3種類のセンサーを投入？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/202733003.html",
+      "pubDate": "2026-12-09T15:11:02.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "アレフが資産隠しか 元幹部が証言",
+      "link": "https://news.yahoo.co.jp/pickup/6605649?source=rss",
+      "pubDate": "2026-12-09T14:51:50.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "会期末迫る国会 関氏への追及続く",
+      "link": "https://news.yahoo.co.jp/pickup/6605642?source=rss",
+      "pubDate": "2026-12-09T13:24:14.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "三原則 緊急時の核持ち込み容認へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605644?source=rss",
+      "pubDate": "2026-12-09T13:16:12.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -34,14 +138,6 @@
       "pubDate": "2026-12-09T10:24:21.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 全国の空港で手荷物・搭乗ゲートに障害　ANAのシステムに不具合【復旧】",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003876/",
-      "pubDate": "2026-12-09T10:22:16.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -58,60 +154,12 @@
       "pubDate": "2026-12-09T09:35:54.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 8型タフネスタブレット「AGM PAD P5 Active」発売　専用保護ケースで耐久性を強化、クーポンで6000円オフ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/09/news077.html",
-      "pubDate": "2026-12-09T09:25:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 英国、16歳未満のSNS利用禁止へ　2027年5月から　違反企業には罰金最大37億円",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003879/",
-      "pubDate": "2026-12-09T09:06:39.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] アプリ互換性の壁は越えた？　クアルコムが「Snapdragon X／X2」で法人向け訴求を強める理由",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news070.html",
-      "pubDate": "2026-12-09T09:00:00.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "日本兵特攻の恐怖語る 米兵の手紙",
-      "link": "https://news.yahoo.co.jp/pickup/6605620?source=rss",
-      "pubDate": "2026-12-09T08:50:51.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "Claudeで暗号解読手法開発 禁止",
       "link": "https://news.yahoo.co.jp/pickup/6605617?source=rss",
       "pubDate": "2026-12-09T08:44:47.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "出産無償化 妊婦に約2万円給付案",
-      "link": "https://news.yahoo.co.jp/pickup/6605610?source=rss",
-      "pubDate": "2026-12-09T08:38:12.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "同性婚訴訟 最高裁で3月に弁論",
-      "link": "https://news.yahoo.co.jp/pickup/6605613?source=rss",
-      "pubDate": "2026-12-09T08:28:15.000Z"
     },
     {
       "category": "国際",
@@ -122,44 +170,12 @@
       "pubDate": "2026-12-09T08:25:34.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢“のワケ",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news064.html",
-      "pubDate": "2026-12-09T08:10:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "13日を超える連続勤務 規制方針",
-      "link": "https://news.yahoo.co.jp/pickup/6605603?source=rss",
-      "pubDate": "2026-12-09T08:04:40.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "「スリラー」衣装 約21億円で落札",
       "link": "https://news.yahoo.co.jp/pickup/6605592?source=rss",
       "pubDate": "2026-12-09T06:31:14.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米中接近 強まる台湾の「疑米論」",
-      "link": "https://news.yahoo.co.jp/pickup/6605568?source=rss",
-      "pubDate": "2026-12-09T05:42:40.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "三井住友信託銀 5年ルール廃止へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605584?source=rss",
-      "pubDate": "2026-12-09T04:57:50.000Z"
     },
     {
       "category": "デジカメinfo",
@@ -176,14 +192,6 @@
       "title": "脊髄損傷の再生医療新薬 有効性は",
       "link": "https://news.yahoo.co.jp/pickup/6605580?source=rss",
       "pubDate": "2026-12-09T03:53:51.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "皇室典範 元宮内庁研究職の見解",
-      "link": "https://news.yahoo.co.jp/pickup/6605579?source=rss",
-      "pubDate": "2026-12-09T03:44:45.000Z"
     },
     {
       "category": "IT",
@@ -272,14 +280,6 @@
       "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/om-system2027om.html",
       "pubDate": "2026-12-07T10:17:15.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-9.html",
-      "pubDate": "2026-12-06T15:15:30.000Z"
     }
   ]
 }
