@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-09T04:45:35.540Z",
+  "updatedAt": "2026-12-09T05:00:53.750Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "三井住友信託銀 5年ルール廃止へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605584?source=rss",
+      "pubDate": "2026-12-09T04:57:50.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] SBI証券、他社からの乗り換え急増　国内株の月間移管額が6.5倍に　楽天証券の漏えい影響か",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
+      "pubDate": "2026-12-09T04:53:42.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] GIGABYTE、RTX Sparkを搭載したAI向けミニPC「AI TOP AERO」",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news061.html",
+      "pubDate": "2026-12-09T04:27:00.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -82,35 +106,11 @@
       "pubDate": "2026-12-09T03:06:28.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ナンジャタウン 休園延長で謝罪",
-      "link": "https://news.yahoo.co.jp/pickup/6605573?source=rss",
-      "pubDate": "2026-12-09T03:02:11.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia News] 企業「もっとAI使え」→2倍使っても成果は1割増にとどまる　トークン消費量と生産性の関係、ITエンジニア404人を分析",
       "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003820/",
-      "pubDate": "2026-12-09T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 「『SaaS is Dead』にはドキッとした（笑）」──Box Japan佐藤社長が語る、AIエージェントが人の数百倍使う時代にBoxが“フルベット”する理由",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news027.html",
-      "pubDate": "2026-12-09T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
       "pubDate": "2026-12-09T03:00:00.000Z"
     },
     {
