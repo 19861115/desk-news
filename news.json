@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-09T09:15:34.501Z",
+  "updatedAt": "2026-12-09T09:30:46.117Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 英国、16歳未満のSNS利用禁止へ　2027年5月から　違反企業には罰金最大37億円",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003879/",
+      "pubDate": "2026-12-09T09:06:39.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] アプリ互換性の壁は越えた？　クアルコムが「Snapdragon X／X2」で法人向け訴求を強める理由",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news070.html",
+      "pubDate": "2026-12-09T09:00:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -93,17 +109,9 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Appleのサービスで障害　「アプリ落とせない」「課金できない」などの声多数【復旧】",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/",
-      "pubDate": "2026-12-09T07:30:43.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 不正アクセスで休館の「109シネマズ」11日に全館再開　チケットは窓口と券売機で販売、オンラインは再開未定",
-      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003871/",
-      "pubDate": "2026-12-09T07:22:50.000Z"
+      "title": "[ITmedia Mobile] ハイエンドスマホ「arrows Alpha2」、IIJmioにMNPで約5.5万円に　1月4日まで【スマホお得情報】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/09/news074.html",
+      "pubDate": "2026-12-09T08:03:00.000Z"
     },
     {
       "category": "経済",
@@ -112,14 +120,6 @@
       "title": "南東北のTBS系列3社 経営統合へ",
       "link": "https://news.yahoo.co.jp/pickup/6605598?source=rss",
       "pubDate": "2026-12-09T07:06:24.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] INNOCN、非光沢パネルを採用した27型4K液晶ディスプレイ",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news071.html",
-      "pubDate": "2026-12-09T07:05:00.000Z"
     },
     {
       "category": "国際",
