@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-09T23:15:33.104Z",
+  "updatedAt": "2026-12-09T23:30:42.356Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 「自治体システム標準化」は、なぜここまで迷走するのか？　現場で見えた2つの“ボタンの掛け違い”",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news021.html",
+      "pubDate": "2026-12-09T23:15:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +16,30 @@
       "title": "ダイアナ元妃ドレス11億円 米競売",
       "link": "https://news.yahoo.co.jp/pickup/6605660?source=rss",
       "pubDate": "2026-12-09T23:09:28.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 「決めないコスト」は決算書に出ない――経営会議に出せる「止まっている額」",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/10/2000003837/",
+      "pubDate": "2026-12-09T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] なぜOpenAIとAnthropicは反発するのか？　米政府、AI企業の暗号研究に制限を検討",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news032.html",
+      "pubDate": "2026-12-09T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] AIが成功するほど、IT部門の評価が下がる？　IDCが示す新たな評価軸",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html",
+      "pubDate": "2026-12-09T23:00:00.000Z"
     },
     {
       "category": "国際",
@@ -26,44 +58,12 @@
       "pubDate": "2026-12-09T22:38:59.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 国税庁のサイトが停止中　「e-Taxホームページ」も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003887/",
-      "pubDate": "2026-12-09T22:32:46.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "安保関連費「GDP比3%」の方針",
       "link": "https://news.yahoo.co.jp/pickup/6605657?source=rss",
       "pubDate": "2026-12-09T22:29:09.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 年会費「5万円超」でも20代会員「2年で3倍」に　アメックス・ダイナースの牙城を崩した「金属製クレカ」",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news023.html",
-      "pubDate": "2026-12-09T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AI導入、35％が「パイロット止まり」　Gartnerが指摘する“見落とされた原因”",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news029.html",
-      "pubDate": "2026-12-09T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 再雇用のシニア部下「モチベもなく、ポツンと座っている」を防ぐには？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news007.html",
-      "pubDate": "2026-12-09T22:00:00.000Z"
     },
     {
       "category": "経済",
