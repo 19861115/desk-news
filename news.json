@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:45:37.943Z",
+  "updatedAt": "2026-12-09T06:00:55.578Z",
   "items": [
     {
       "category": "国際",
@@ -16,6 +16,14 @@
       "title": "羽田など複数空港でシステム障害",
       "link": "https://news.yahoo.co.jp/pickup/6605591?source=rss",
       "pubDate": "2026-12-09T05:36:25.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+      "pubDate": "2026-12-09T05:33:05.000Z"
     },
     {
       "category": "経済",
@@ -112,14 +120,6 @@
       "title": "テレビ専用インスタ 日本でも提供",
       "link": "https://news.yahoo.co.jp/pickup/6605571?source=rss",
       "pubDate": "2026-12-09T03:14:29.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] バッファロー、手のひらサイズの3ポート搭載スイッチングLANハブ",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news058.html",
-      "pubDate": "2026-12-09T03:14:00.000Z"
     },
     {
       "category": "IT",
