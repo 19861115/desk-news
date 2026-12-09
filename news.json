@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-09T08:15:40.134Z",
+  "updatedAt": "2026-12-09T08:30:49.696Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "同性婚訴訟 最高裁で3月に弁論",
+      "link": "https://news.yahoo.co.jp/pickup/6605613?source=rss",
+      "pubDate": "2026-12-09T08:28:15.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "16歳未満と性交で終身刑も 英政府",
+      "link": "https://news.yahoo.co.jp/pickup/6605611?source=rss",
+      "pubDate": "2026-12-09T08:25:34.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "原発廃棄物の埋設地 廃止を初認可",
+      "link": "https://news.yahoo.co.jp/pickup/6605606?source=rss",
+      "pubDate": "2026-12-09T08:16:41.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +32,14 @@
       "title": "北ミサイル2回発射もすでに落下か",
       "link": "https://news.yahoo.co.jp/pickup/6605607?source=rss",
       "pubDate": "2026-12-09T08:12:38.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢“のワケ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/09/news064.html",
+      "pubDate": "2026-12-09T08:10:00.000Z"
     },
     {
       "category": "国内",
@@ -66,14 +98,6 @@
       "pubDate": "2026-12-09T06:56:01.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] サンワ、ビデオテープのデジタル化をPCレスで行えるビデオキャプチャーユニット",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/09/news069.html",
-      "pubDate": "2026-12-09T06:43:00.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -96,14 +120,6 @@
       "title": "三井住友信託銀 5年ルール廃止へ",
       "link": "https://news.yahoo.co.jp/pickup/6605584?source=rss",
       "pubDate": "2026-12-09T04:57:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが2027年に「RF50mm F1.2L VCM」と「RF85mm F1.2L VCM」を発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027rf50mm-f12l-vcmrf85mm-f12l.html",
-      "pubDate": "2026-12-09T04:57:16.000Z"
     },
     {
       "category": "科学",
@@ -170,44 +186,12 @@
       "pubDate": "2026-12-09T02:28:12.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "フーシ派 サウジ高層ビルに攻撃か",
-      "link": "https://news.yahoo.co.jp/pickup/6605556?source=rss",
-      "pubDate": "2026-12-09T02:07:41.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "消費減税 与党「逆転可決」の構え",
-      "link": "https://news.yahoo.co.jp/pickup/6605543?source=rss",
-      "pubDate": "2026-12-08T23:26:41.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "都税収5千億円程度を地方に配分案",
-      "link": "https://news.yahoo.co.jp/pickup/6605541?source=rss",
-      "pubDate": "2026-12-08T23:04:50.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "5秒で声盗まれ悪用 音声詐欺脅威",
       "link": "https://news.yahoo.co.jp/pickup/6605537?source=rss",
       "pubDate": "2026-12-08T22:45:47.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」はD500後継機ではないと報じられているが「Z90」は登場するのだろうか？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70d500z90.html",
-      "pubDate": "2026-12-08T14:45:27.000Z"
     },
     {
       "category": "IT",
@@ -234,14 +218,6 @@
       "pubDate": "2026-12-08T12:52:03.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "マップカメラの11月のランキングで初登場の「PEN」が圧倒的な販売数で首位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/11pen.html",
-      "pubDate": "2026-12-08T07:06:03.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -264,22 +240,6 @@
       "title": "都心の年間降水量 最多記録を更新",
       "link": "https://news.yahoo.co.jp/pickup/6605427?source=rss",
       "pubDate": "2026-12-07T21:26:16.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/om-system2027om.html",
-      "pubDate": "2026-12-07T10:17:15.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2026年のカメラメーカー各社の評価（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-9.html",
-      "pubDate": "2026-12-06T15:15:30.000Z"
     }
   ]
 }
