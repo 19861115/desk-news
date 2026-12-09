@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-09T02:30:43.010Z",
+  "updatedAt": "2026-12-09T02:45:35.939Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ナンジャタウン休園延長 石綿理由",
+      "link": "https://news.yahoo.co.jp/pickup/6605561?source=rss",
+      "pubDate": "2026-12-09T02:31:34.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -168,14 +176,6 @@
       "title": "PASMO Androidへの移行機能停止",
       "link": "https://news.yahoo.co.jp/pickup/6605526?source=rss",
       "pubDate": "2026-12-08T14:31:03.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "しゃぶ葉 カニ食べ放題を巡り謝罪",
-      "link": "https://news.yahoo.co.jp/pickup/6605524?source=rss",
-      "pubDate": "2026-12-08T14:03:21.000Z"
     },
     {
       "category": "科学",
