@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-10T02:45:37.661Z",
+  "updatedAt": "2026-12-10T03:00:55.906Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] SaaS管理「applog」で261社分漏えい　APIキーなど認証情報495件　8社の連携先で不正アクセスの可能性",
+      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003901/",
+      "pubDate": "2026-12-10T02:55:51.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "世界EV販売台数 11月は今年最高",
+      "link": "https://news.yahoo.co.jp/pickup/6605693?source=rss",
+      "pubDate": "2026-12-10T02:55:31.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "スギ薬局の課長が死亡 労災認定",
+      "link": "https://news.yahoo.co.jp/pickup/6605690?source=rss",
+      "pubDate": "2026-12-10T02:54:48.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "事故の約4割が駐車場内 注意必要",
+      "link": "https://news.yahoo.co.jp/pickup/6605685?source=rss",
+      "pubDate": "2026-12-10T02:44:47.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] マウスの軽量12.2型ノート「mouse X2」に“フロストゴールド”カラー採用の特別デザインモデルが追加",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/10/news072.html",
+      "pubDate": "2026-12-10T02:39:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +48,14 @@
       "title": "巨額汚職で異例の死刑執行 中国",
       "link": "https://news.yahoo.co.jp/pickup/6605684?source=rss",
       "pubDate": "2026-12-10T02:32:05.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] Microsoftの12月更新、悪用済みで「修正なし」の脆弱性が1件　緩和策が必要な製品は",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news027.html",
+      "pubDate": "2026-12-10T02:30:00.000Z"
     },
     {
       "category": "国内",
@@ -42,36 +90,12 @@
       "pubDate": "2026-12-10T01:53:09.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 国税庁のサイトが停止中　「e-Taxホームページ」も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003887/",
-      "pubDate": "2026-12-10T01:49:24.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "拘束記者の母「とてもショック」",
       "link": "https://news.yahoo.co.jp/pickup/6605678?source=rss",
       "pubDate": "2026-12-10T01:44:16.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「な・か・ま」を合言葉に生成AIとの付き合い方を学ぶ――LINEヤフーなど3者が学校向け教材を開発",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/10/news067.html",
-      "pubDate": "2026-12-10T01:42:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「シャドバWB」AIプレイ禁止　「自作AIで1位」が物議　オンライン大会は「継続可否含め検討」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003894/",
-      "pubDate": "2026-12-10T01:29:08.000Z"
     },
     {
       "category": "科学",
@@ -122,14 +146,6 @@
       "pubDate": "2026-12-09T22:47:18.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "安保関連費「GDP比3%」の方針",
-      "link": "https://news.yahoo.co.jp/pickup/6605657?source=rss",
-      "pubDate": "2026-12-09T22:29:09.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -154,28 +170,12 @@
       "pubDate": "2026-12-09T15:11:02.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "空港で障害 宅配便など遅れる恐れ",
-      "link": "https://news.yahoo.co.jp/pickup/6605637?source=rss",
-      "pubDate": "2026-12-09T11:41:12.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "北ミサイル 2発目は変則軌道か",
       "link": "https://news.yahoo.co.jp/pickup/6605631?source=rss",
       "pubDate": "2026-12-09T10:43:37.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "JALとANAのシステム障害が復旧",
-      "link": "https://news.yahoo.co.jp/pickup/6605630?source=rss",
-      "pubDate": "2026-12-09T10:24:21.000Z"
     },
     {
       "category": "IT",
