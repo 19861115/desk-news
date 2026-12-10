@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-10T05:15:40.526Z",
+  "updatedAt": "2026-12-10T05:30:45.595Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] カラーE Inkパネルを採用したスマートキャンバス「BLOOMIN8」の国内取り扱いが開始　Makuakeで先行販売",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/10/news079.html",
+      "pubDate": "2026-12-10T05:11:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] NZXT、開放感のある3面ガラスパネルを採用したピラーレスPCケース「H7」",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/10/news078.html",
+      "pubDate": "2026-12-10T05:06:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "支援「480万円の壁」なぜ不公平感",
       "link": "https://news.yahoo.co.jp/pickup/6605706?source=rss",
       "pubDate": "2026-12-10T05:03:45.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 誕生30周年のHHKB、生みの親と初代開発陣が今だから明かす秘話　33万円記念モデルの裏側と次世代へのバトン継承",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/10/news030.html",
+      "pubDate": "2026-12-10T05:00:00.000Z"
     },
     {
       "category": "経済",
@@ -48,30 +72,6 @@
       "title": "[ITmedia エグゼクティブ] DeNA、スポーツ・スマートシティ事業を5年で倍増へ　eスポーツ大会運営に本格参入",
       "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/10/2000003914/",
       "pubDate": "2026-12-10T04:35:18.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ARグラス「Rokid Max 2」は仕事に使えるか、Macで検証　“惜しい”部分をCodexでひと工夫",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003912/",
-      "pubDate": "2026-12-10T04:27:01.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] iOS版「Rakuten Link」、“意図しない通話料の発生”を防止可に　iPhoneのデフォルト通話アプリへの設定で",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/10/news077.html",
-      "pubDate": "2026-12-10T04:27:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 米中がAI巡り予備的協議　首脳会談に向け「協力できる余地あるかも」　米国務長官が説明",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003909/",
-      "pubDate": "2026-12-10T04:11:33.000Z"
     },
     {
       "category": "国内",
