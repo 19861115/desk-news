@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T05:45:40.568Z",
+  "updatedAt": "2026-12-10T06:00:55.630Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] タワーレコードがオリジナルデザインのポータブルCDプレーヤー2製品を発売",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/10/news081.html",
+      "pubDate": "2026-12-10T05:46:00.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -64,14 +72,6 @@
       "title": "[ITmedia News] NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか　「ウマ娘」などは停止続く",
       "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003913/",
       "pubDate": "2026-12-10T04:35:25.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] DeNA、スポーツ・スマートシティ事業を5年で倍増へ　eスポーツ大会運営に本格参入",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/10/2000003914/",
-      "pubDate": "2026-12-10T04:35:18.000Z"
     },
     {
       "category": "国内",
