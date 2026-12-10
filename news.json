@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T02:30:43.894Z",
+  "updatedAt": "2026-12-10T02:45:37.661Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "巨額汚職で異例の死刑執行 中国",
+      "link": "https://news.yahoo.co.jp/pickup/6605684?source=rss",
+      "pubDate": "2026-12-10T02:32:05.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -176,14 +184,6 @@
       "title": "Claudeで暗号解読手法開発 禁止",
       "link": "https://news.yahoo.co.jp/pickup/6605617?source=rss",
       "pubDate": "2026-12-09T08:44:47.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "16歳未満と性交で終身刑も 英政府",
-      "link": "https://news.yahoo.co.jp/pickup/6605611?source=rss",
-      "pubDate": "2026-12-09T08:25:34.000Z"
     },
     {
       "category": "デジカメinfo",
