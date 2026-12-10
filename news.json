@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T00:00:56.567Z",
+  "updatedAt": "2026-12-10T00:15:40.287Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "NVIDIAフアン氏 基本給年1ドルに",
+      "link": "https://news.yahoo.co.jp/pickup/6605667?source=rss",
+      "pubDate": "2026-12-10T00:13:08.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -90,14 +98,6 @@
       "pubDate": "2026-12-09T15:41:51.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが2027年に3300万画素積層型センサーを含む3種類のセンサーを投入？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/202733003.html",
-      "pubDate": "2026-12-09T15:11:02.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -128,14 +128,6 @@
       "title": "空港で障害 宅配便など遅れる恐れ",
       "link": "https://news.yahoo.co.jp/pickup/6605637?source=rss",
       "pubDate": "2026-12-09T11:41:12.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "クロマグロ漁獲枠拡大 安くなる?",
-      "link": "https://news.yahoo.co.jp/pickup/6605634?source=rss",
-      "pubDate": "2026-12-09T11:05:57.000Z"
     },
     {
       "category": "国際",
@@ -178,14 +170,6 @@
       "pubDate": "2026-12-09T08:25:34.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが2027年に「RF50mm F1.2L VCM」と「RF85mm F1.2L VCM」を発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027rf50mm-f12l-vcmrf85mm-f12l.html",
-      "pubDate": "2026-12-09T04:57:16.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -218,14 +202,6 @@
       "pubDate": "2026-12-08T22:45:47.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」はD500後継機ではないと報じられているが「Z90」は登場するのだろうか？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70d500z90.html",
-      "pubDate": "2026-12-08T14:45:27.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -240,14 +216,6 @@
       "title": "冬の夜注意 歩行者の「蒸発現象」",
       "link": "https://news.yahoo.co.jp/pickup/6605523?source=rss",
       "pubDate": "2026-12-08T13:52:54.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "マップカメラの11月のランキングで初登場の「PEN」が圧倒的な販売数で首位に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/11pen.html",
-      "pubDate": "2026-12-08T07:06:03.000Z"
     },
     {
       "category": "科学",
@@ -272,14 +240,6 @@
       "title": "都心の年間降水量 最多記録を更新",
       "link": "https://news.yahoo.co.jp/pickup/6605427?source=rss",
       "pubDate": "2026-12-07T21:26:16.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/om-system2027om.html",
-      "pubDate": "2026-12-07T10:17:15.000Z"
     }
   ]
 }
