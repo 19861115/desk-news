@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-10T08:30:44.832Z",
+  "updatedAt": "2026-12-10T08:45:37.131Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "飲むどん兵衛の活用法 日清も驚き",
+      "link": "https://news.yahoo.co.jp/pickup/6605733?source=rss",
+      "pubDate": "2026-12-10T08:40:40.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "国民民主HP 攻撃受け閲覧できず",
+      "link": "https://news.yahoo.co.jp/pickup/6605736?source=rss",
+      "pubDate": "2026-12-10T08:34:58.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -138,14 +154,6 @@
       "pubDate": "2026-12-10T03:09:07.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "世界EV販売台数 11月は今年最高",
-      "link": "https://news.yahoo.co.jp/pickup/6605693?source=rss",
-      "pubDate": "2026-12-10T02:55:31.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -248,14 +256,6 @@
       "title": "ニコン「Z70」はD500後継機ではないと報じられているが「Z90」は登場するのだろうか？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/z70d500z90.html",
       "pubDate": "2026-12-08T14:45:27.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "PASMO Androidへの移行機能停止",
-      "link": "https://news.yahoo.co.jp/pickup/6605526?source=rss",
-      "pubDate": "2026-12-08T14:31:03.000Z"
     },
     {
       "category": "科学",
