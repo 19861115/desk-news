@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-10T01:45:38.062Z",
+  "updatedAt": "2026-12-10T02:00:54.342Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "足利事件で無罪 菅家利和さん死去",
+      "link": "https://news.yahoo.co.jp/pickup/6605679?source=rss",
+      "pubDate": "2026-12-10T01:53:09.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 国税庁のサイトが停止中　「e-Taxホームページ」も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003887/",
+      "pubDate": "2026-12-10T01:49:24.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +24,30 @@
       "title": "拘束記者の母「とてもショック」",
       "link": "https://news.yahoo.co.jp/pickup/6605678?source=rss",
       "pubDate": "2026-12-10T01:44:16.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「な・か・ま」を合言葉に生成AIとの付き合い方を学ぶ――LINEヤフーなど3者が学校向け教材を開発",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/10/news067.html",
+      "pubDate": "2026-12-10T01:42:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「シャドバWB」AIプレイ禁止　「自作AIで1位」が物議　オンライン大会は「継続可否含め検討」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003894/",
+      "pubDate": "2026-12-10T01:29:08.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] LINEで指定日時にメッセージを送れる「メッセージ予約」提供開始　LYPプレミアム特典で",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/10/news066.html",
+      "pubDate": "2026-12-10T01:25:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -26,22 +66,6 @@
       "pubDate": "2026-12-10T01:22:21.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 【ダイソー】330円の「耳かけタイプステレオイヤホン」　直径10mmのダイナミックドライバー搭載",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/10/news057.html",
-      "pubDate": "2026-12-10T01:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] OPPOのフラグシップ「Find X10」は17万9800円から、最上位「Find X10 Pro Max」は24万9800円　12月17日発売",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/10/news064.html",
-      "pubDate": "2026-12-10T01:00:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -50,28 +74,12 @@
       "pubDate": "2026-12-10T00:56:25.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] NVIDIAのフアンCEO、基本給を年1ドルに減額　辞任時に約1億8900万ドル相当の株式報酬が失効",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003891/",
-      "pubDate": "2026-12-10T00:37:41.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "NVIDIAフアン氏 基本給年1ドルに",
       "link": "https://news.yahoo.co.jp/pickup/6605667?source=rss",
       "pubDate": "2026-12-10T00:13:08.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
-      "pubDate": "2026-12-10T00:05:07.000Z"
     },
     {
       "category": "国内",
@@ -122,20 +130,20 @@
       "pubDate": "2026-12-09T15:41:51.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが2027年に3300万画素積層型センサーを含む3種類のセンサーを投入？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/202733003.html",
+      "pubDate": "2026-12-09T15:11:02.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "アレフが資産隠しか 元幹部が証言",
       "link": "https://news.yahoo.co.jp/pickup/6605649?source=rss",
       "pubDate": "2026-12-09T14:51:50.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "三原則 緊急時の核持ち込み容認へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605644?source=rss",
-      "pubDate": "2026-12-09T13:16:12.000Z"
     },
     {
       "category": "経済",
@@ -178,6 +186,14 @@
       "pubDate": "2026-12-09T08:25:34.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンが2027年に「RF50mm F1.2L VCM」と「RF85mm F1.2L VCM」を発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027rf50mm-f12l-vcmrf85mm-f12l.html",
+      "pubDate": "2026-12-09T04:57:16.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -210,6 +226,14 @@
       "pubDate": "2026-12-08T22:45:47.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコン「Z70」はD500後継機ではないと報じられているが「Z90」は登場するのだろうか？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z70d500z90.html",
+      "pubDate": "2026-12-08T14:45:27.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -226,6 +250,14 @@
       "pubDate": "2026-12-08T13:52:54.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "マップカメラの11月のランキングで初登場の「PEN」が圧倒的な販売数で首位に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/11pen.html",
+      "pubDate": "2026-12-08T07:06:03.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +272,14 @@
       "title": "脱絶滅 遺伝子操作の動物計5頭に",
       "link": "https://news.yahoo.co.jp/pickup/6605448?source=rss",
       "pubDate": "2026-12-08T01:40:29.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/om-system2027om.html",
+      "pubDate": "2026-12-07T10:17:15.000Z"
     }
   ]
 }
