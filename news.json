@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T10:30:47.718Z",
+  "updatedAt": "2026-12-10T10:45:37.731Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "オタフク 天かす167万個自主回収",
+      "link": "https://news.yahoo.co.jp/pickup/6605751?source=rss",
+      "pubDate": "2026-12-10T10:33:30.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -136,14 +144,6 @@
       "title": "支援「480万円の壁」なぜ不公平感",
       "link": "https://news.yahoo.co.jp/pickup/6605706?source=rss",
       "pubDate": "2026-12-10T05:03:45.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "積水ハウス 9年ぶりに社長交代へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605705?source=rss",
-      "pubDate": "2026-12-10T04:43:43.000Z"
     },
     {
       "category": "国際",
