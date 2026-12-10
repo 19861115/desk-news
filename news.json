@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T03:45:34.340Z",
+  "updatedAt": "2026-12-10T04:00:53.662Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "盗用や暴力 不祥事相次ぐ共同通信",
+      "link": "https://news.yahoo.co.jp/pickup/6605699?source=rss",
+      "pubDate": "2026-12-10T03:56:58.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +16,22 @@
       "title": "国家公務員にボーナス 平均78万円",
       "link": "https://news.yahoo.co.jp/pickup/6605697?source=rss",
       "pubDate": "2026-12-10T03:41:23.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 空港システム障害の影響で「ゆうパック」配達に一部遅れ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003906/",
+      "pubDate": "2026-12-10T03:34:18.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] Google「AIモード」、もっと便利になる設定「4選」　“検索の延長”ではもったいない……？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news041.html",
+      "pubDate": "2026-12-10T03:30:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -48,22 +72,6 @@
       "title": "[ITmedia PC USER] AI PCはうまくやれなかった――HPの法人向けPC責任者が語る「エージェントPC」への買い替え促進とメモリ調達の工夫",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/10/news071.html",
       "pubDate": "2026-12-10T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ　車載AIに「Claude」と「GPT-Live」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003903/",
-      "pubDate": "2026-12-10T02:58:04.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] SaaS管理「applog」で261社分漏えい　APIキーなど認証情報495件　8社の連携先で不正アクセスの可能性",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003901/",
-      "pubDate": "2026-12-10T02:55:51.000Z"
     },
     {
       "category": "経済",
@@ -136,14 +144,6 @@
       "title": "ホンダ社長に40代 約半世紀ぶり",
       "link": "https://news.yahoo.co.jp/pickup/6605673?source=rss",
       "pubDate": "2026-12-10T00:56:25.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "困窮子育て家庭 年末年始が恐怖",
-      "link": "https://news.yahoo.co.jp/pickup/6605663?source=rss",
-      "pubDate": "2026-12-09T23:38:51.000Z"
     },
     {
       "category": "国際",
