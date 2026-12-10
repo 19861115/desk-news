@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-10T04:30:44.951Z",
+  "updatedAt": "2026-12-10T04:45:34.242Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "積水ハウス 9年ぶりに社長交代へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605705?source=rss",
+      "pubDate": "2026-12-10T04:43:43.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "イスラエル新政権発足秒読み 焦点",
+      "link": "https://news.yahoo.co.jp/pickup/6605701?source=rss",
+      "pubDate": "2026-12-10T04:41:49.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -138,14 +154,6 @@
       "pubDate": "2026-12-10T01:22:21.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ホンダ社長に40代 約半世紀ぶり",
-      "link": "https://news.yahoo.co.jp/pickup/6605673?source=rss",
-      "pubDate": "2026-12-10T00:56:25.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -160,14 +168,6 @@
       "title": "露拘束記者 パパは元気だと伝えて",
       "link": "https://news.yahoo.co.jp/pickup/6605659?source=rss",
       "pubDate": "2026-12-09T22:47:18.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "道新記者 3/13まで勾留延長決定",
-      "link": "https://news.yahoo.co.jp/pickup/6605651?source=rss",
-      "pubDate": "2026-12-09T15:41:51.000Z"
     },
     {
       "category": "デジカメinfo",
