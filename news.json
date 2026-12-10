@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T23:15:35.295Z",
+  "updatedAt": "2026-12-10T23:30:46.002Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 全銀協、12万人分の個人情報漏えいの恐れ　一部借り入れ情報も　「タイムズカー」漏えいの申告者にも影響か",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003937/",
+      "pubDate": "2026-12-10T23:14:43.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -18,20 +26,44 @@
       "pubDate": "2026-12-10T23:05:45.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] アタックサーフェス管理市場が56.7％増　ITRが指摘する「可視化の次」の役割",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html",
+      "pubDate": "2026-12-10T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] オードリー・タン氏のAIとの向き合い方、原点は「心臓の病」だった――ゆっくりと修正しながら進めよう",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/11/2000003881/",
+      "pubDate": "2026-12-10T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ショート動画を「やめられない」大人は半数超　“ドパおじ”“ドパおば”から抜け出すヒントは若者にあった",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news014.html",
+      "pubDate": "2026-12-10T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 事業部門が「やりたいこと」、なぜ手戻りにつながるのか？　内製化でIT部門が決めるべきこと",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news075.html",
+      "pubDate": "2026-12-10T23:00:00.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "芥川賞候補5作発表 19歳大学生ら",
       "link": "https://news.yahoo.co.jp/pickup/6605787?source=rss",
       "pubDate": "2026-12-10T22:50:35.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 国税庁サイト停止続く　「不審な通信」で9日夜からメンテ、復旧のめど示さず",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003938/",
-      "pubDate": "2026-12-10T22:45:59.000Z"
     },
     {
       "category": "科学",
@@ -42,44 +74,12 @@
       "pubDate": "2026-12-10T22:39:20.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 「データを持たない選択」は広がるのか？　企業は「マーケティングで本当に必要な情報」をどう見極めるべきか",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/11/news012.html",
-      "pubDate": "2026-12-10T22:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 【専門家に聞く】個人情報の危機　「データ欲しい」マーケ、「チェックリストで対応」IT部門──ここに潜む大問題",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/11/news011.html",
-      "pubDate": "2026-12-10T22:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 全銀協、12万人分の個人情報漏えいの恐れ　一部借り入れ情報も　「タイムズカー」漏えいの申告者も影響か",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003937/",
-      "pubDate": "2026-12-10T22:26:27.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "就活前倒しへ 選考3月、内定7月に",
       "link": "https://news.yahoo.co.jp/pickup/6605784?source=rss",
       "pubDate": "2026-12-10T22:18:47.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
-      "pubDate": "2026-12-10T22:11:07.000Z"
     },
     {
       "category": "国際",
