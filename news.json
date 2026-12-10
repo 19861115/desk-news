@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:15:35.607Z",
+  "updatedAt": "2026-12-10T10:30:47.718Z",
   "items": [
     {
       "category": "国際",
@@ -8,6 +8,14 @@
       "title": "北 10日も2発以上ミサイル発射か",
       "link": "https://news.yahoo.co.jp/pickup/6605749?source=rss",
       "pubDate": "2026-12-10T10:06:47.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 2台目に「INFOBAR ZERO」を持つなら月いくら？ auのセカンドナンバー、ケータイプラン、povo2.0で最低維持費を比べてみた",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/10/news089.html",
+      "pubDate": "2026-12-10T10:00:00.000Z"
     },
     {
       "category": "経済",
@@ -88,14 +96,6 @@
       "title": "[ITmedia Mobile] 12月10日発売のエントリースマホ「nubia S3」、Y!mobileで2年24円から【スマホお得情報】",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/10/news083.html",
       "pubDate": "2026-12-10T08:25:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
-      "pubDate": "2026-12-10T08:15:00.000Z"
     },
     {
       "category": "国際",
