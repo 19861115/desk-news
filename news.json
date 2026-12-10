@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-10T08:45:37.131Z",
+  "updatedAt": "2026-12-10T09:00:55.496Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Luup、「私は飲酒運転してません」ラッピングのキックボード展開　年末にかけ注意喚起　夜は光る",
+      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
+      "pubDate": "2026-12-10T08:49:30.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "北村総一朗さん死去 膵臓がん解説",
+      "link": "https://news.yahoo.co.jp/pickup/6605734?source=rss",
+      "pubDate": "2026-12-10T08:48:37.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -88,14 +104,6 @@
       "title": "[ITmedia News] 緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ　約2週間で再開目指す",
       "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003921/",
       "pubDate": "2026-12-10T07:14:22.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] MSI、120Hz表示に対応したビジネス向け24.5型フルHD液晶ディスプレイ",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/10/news085.html",
-      "pubDate": "2026-12-10T06:35:00.000Z"
     },
     {
       "category": "国内",
@@ -272,14 +280,6 @@
       "title": "マップカメラの11月のランキングで初登場の「PEN」が圧倒的な販売数で首位に（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/11pen.html",
       "pubDate": "2026-12-08T07:06:03.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "最新宇宙望遠鏡の画像 NASA公開",
-      "link": "https://news.yahoo.co.jp/pickup/6605471?source=rss",
-      "pubDate": "2026-12-08T04:00:45.000Z"
     }
   ]
 }
