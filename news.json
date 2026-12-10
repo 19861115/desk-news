@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T11:15:35.452Z",
+  "updatedAt": "2026-12-10T11:30:47.972Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "北村総一朗さん死去 膵臓がんとは",
+      "link": "https://news.yahoo.co.jp/pickup/6605756?source=rss",
+      "pubDate": "2026-12-10T11:26:07.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -72,14 +80,6 @@
       "title": "[ITmedia News] Luup、「私は飲酒運転してません」ラッピングのキックボード展開　年末にかけ注意喚起　夜は光る",
       "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
       "pubDate": "2026-12-10T08:49:30.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "北村総一朗さん死去 膵臓がん解説",
-      "link": "https://news.yahoo.co.jp/pickup/6605734?source=rss",
-      "pubDate": "2026-12-10T08:48:37.000Z"
     },
     {
       "category": "経済",
