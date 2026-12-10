@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T08:15:36.488Z",
+  "updatedAt": "2026-12-10T08:30:44.832Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+      "pubDate": "2026-12-10T08:15:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -10,20 +18,36 @@
       "pubDate": "2026-12-10T08:02:13.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 学研の共通IDに不正アクセス　未成年含む最大262万件の個人情報漏えい",
+      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003926/",
+      "pubDate": "2026-12-10T08:00:03.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] NEC「委託先のセキュリティ管理が課題」　契約と運用実態が乖離する例も……なぜうまくいかない？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news045.html",
+      "pubDate": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコン「Z70」が予約開始直後に供給不足に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z70-5.html",
+      "pubDate": "2026-12-10T07:57:59.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "エルニーニョ 過去最大さらに更新",
       "link": "https://news.yahoo.co.jp/pickup/6605727?source=rss",
       "pubDate": "2026-12-10T07:55:16.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 学研の共通IDに不正アクセス　未成年含む最大262万件の個人情報漏えい",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003926/",
-      "pubDate": "2026-12-10T07:53:14.000Z"
     },
     {
       "category": "国際",
@@ -56,22 +80,6 @@
       "title": "[ITmedia PC USER] MSI、120Hz表示に対応したビジネス向け24.5型フルHD液晶ディスプレイ",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/10/news085.html",
       "pubDate": "2026-12-10T06:35:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 積水ハウスが9年ぶりにトップ交代へ　新社長には大村泰志氏が昇格",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news084.html",
-      "pubDate": "2026-12-10T06:14:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 「面白いホンダが帰ってきた」と言わせる――ホンダ新社長に49歳“開発のエース”四竈氏",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news082.html",
-      "pubDate": "2026-12-10T06:08:00.000Z"
     },
     {
       "category": "国内",
@@ -272,14 +280,6 @@
       "title": "最新宇宙望遠鏡の画像 NASA公開",
       "link": "https://news.yahoo.co.jp/pickup/6605471?source=rss",
       "pubDate": "2026-12-08T04:00:45.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "OM SYSTEMが2027年に新型センサー採用のOMシリーズのカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/om-system2027om.html",
-      "pubDate": "2026-12-07T10:17:15.000Z"
     }
   ]
 }
