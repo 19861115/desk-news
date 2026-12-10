@@ -1,6 +1,134 @@
 {
-  "updatedAt": "2026-12-10T11:45:36.174Z",
+  "updatedAt": "2026-12-10T23:00:56.982Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "芥川賞候補5作発表 19歳大学生ら",
+      "link": "https://news.yahoo.co.jp/pickup/6605787?source=rss",
+      "pubDate": "2026-12-10T22:50:35.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 国税庁サイト停止続く　「不審な通信」で9日夜からメンテ、復旧のめど示さず",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003938/",
+      "pubDate": "2026-12-10T22:45:59.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "硤合さん メダル授与に「感激」",
+      "link": "https://news.yahoo.co.jp/pickup/6605786?source=rss",
+      "pubDate": "2026-12-10T22:39:20.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 「データを持たない選択」は広がるのか？　企業は「マーケティングで本当に必要な情報」をどう見極めるべきか",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/11/news012.html",
+      "pubDate": "2026-12-10T22:30:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 【専門家に聞く】個人情報の危機　「データ欲しい」マーケ、「チェックリストで対応」IT部門──ここに潜む大問題",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/11/news011.html",
+      "pubDate": "2026-12-10T22:30:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 全銀協、12万人分の個人情報漏えいの恐れ　一部借り入れ情報も　「タイムズカー」漏えいの申告者も影響か",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003937/",
+      "pubDate": "2026-12-10T22:26:27.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "就活前倒しへ 選考3月、内定7月に",
+      "link": "https://news.yahoo.co.jp/pickup/6605784?source=rss",
+      "pubDate": "2026-12-10T22:18:47.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
+      "pubDate": "2026-12-10T22:11:07.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "イスラエル ネタニヤフ氏が退陣",
+      "link": "https://news.yahoo.co.jp/pickup/6605781?source=rss",
+      "pubDate": "2026-12-10T21:14:29.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米中貿易休戦 トランプ氏「延長」",
+      "link": "https://news.yahoo.co.jp/pickup/6605780?source=rss",
+      "pubDate": "2026-12-10T14:57:55.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "安保関連費5年総額80兆円超 調整",
+      "link": "https://news.yahoo.co.jp/pickup/6605778?source=rss",
+      "pubDate": "2026-12-10T14:37:17.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "高齢者の定義 働く現場に見る論点",
+      "link": "https://news.yahoo.co.jp/pickup/6605774?source=rss",
+      "pubDate": "2026-12-10T13:56:51.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "SNS発達 芸能界「禊」働きにくく",
+      "link": "https://news.yahoo.co.jp/pickup/6605773?source=rss",
+      "pubDate": "2026-12-10T13:52:57.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "全銀協 借り入れ情報など流出か",
+      "link": "https://news.yahoo.co.jp/pickup/6605772?source=rss",
+      "pubDate": "2026-12-10T13:46:37.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "前防衛相 私的訓練聞いたことない",
+      "link": "https://news.yahoo.co.jp/pickup/6605763?source=rss",
+      "pubDate": "2026-12-10T12:35:11.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "国会会期延長へ 1週間を軸に調整",
+      "link": "https://news.yahoo.co.jp/pickup/6605758?source=rss",
+      "pubDate": "2026-12-10T12:07:59.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -18,28 +146,12 @@
       "pubDate": "2026-12-10T10:33:30.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] スマホ値引き「4万4000円上限」見直しへ　3キャリアが緩和要求も、楽天モバイルは「通信と端末の一体化」に反対",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/10/news093.html",
-      "pubDate": "2026-12-10T10:26:00.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "北 10日も2発以上ミサイル発射か",
       "link": "https://news.yahoo.co.jp/pickup/6605749?source=rss",
       "pubDate": "2026-12-10T10:06:47.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 2台目に「INFOBAR ZERO」を持つなら月いくら？ auのセカンドナンバー、ケータイプラン、povo2.0で最低維持費を比べてみた",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/10/news089.html",
-      "pubDate": "2026-12-10T10:00:00.000Z"
     },
     {
       "category": "経済",
@@ -58,14 +170,6 @@
       "pubDate": "2026-12-10T09:23:53.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 電池もモーターもなしで動く電通大の謎ロボット、その動力は……カイワレダイコン！？　開発の狙いは",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003908/",
-      "pubDate": "2026-12-10T09:00:00.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
@@ -74,36 +178,12 @@
       "pubDate": "2026-12-10T08:52:06.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Luup、「私は飲酒運転してません」ラッピングのキックボード展開　年末にかけ注意喚起　夜は光る",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
-      "pubDate": "2026-12-10T08:49:30.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "飲むどん兵衛の活用法 日清も驚き",
       "link": "https://news.yahoo.co.jp/pickup/6605733?source=rss",
       "pubDate": "2026-12-10T08:40:40.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] エレコム、発火リスクを抑えつつコンパクトな「ネクストリチウムイオン」モバイルバッテリーを法人向けに発売",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/10/news087.html",
-      "pubDate": "2026-12-10T08:36:00.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "国民民主HP 攻撃受け閲覧できず",
-      "link": "https://news.yahoo.co.jp/pickup/6605736?source=rss",
-      "pubDate": "2026-12-10T08:34:58.000Z"
     },
     {
       "category": "国際",
@@ -130,76 +210,12 @@
       "pubDate": "2026-12-10T07:55:16.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "犯罪被害給付金 性差解消し増額へ",
-      "link": "https://news.yahoo.co.jp/pickup/6605720?source=rss",
-      "pubDate": "2026-12-10T07:19:55.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "支援「480万円の壁」なぜ不公平感",
-      "link": "https://news.yahoo.co.jp/pickup/6605706?source=rss",
-      "pubDate": "2026-12-10T05:03:45.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "イスラエル新政権発足秒読み 焦点",
-      "link": "https://news.yahoo.co.jp/pickup/6605701?source=rss",
-      "pubDate": "2026-12-10T04:41:49.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "国家公務員にボーナス 平均78万円",
-      "link": "https://news.yahoo.co.jp/pickup/6605697?source=rss",
-      "pubDate": "2026-12-10T03:41:23.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "ウ大統領は恩知らずな発言 米長官",
       "link": "https://news.yahoo.co.jp/pickup/6605695?source=rss",
       "pubDate": "2026-12-10T03:17:21.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "事故の約4割が駐車場内 注意必要",
-      "link": "https://news.yahoo.co.jp/pickup/6605685?source=rss",
-      "pubDate": "2026-12-10T02:44:47.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "巨額汚職で異例の死刑執行 中国",
-      "link": "https://news.yahoo.co.jp/pickup/6605684?source=rss",
-      "pubDate": "2026-12-10T02:32:05.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "連合会長 立憲系の再結集に期待",
-      "link": "https://news.yahoo.co.jp/pickup/6605681?source=rss",
-      "pubDate": "2026-12-10T02:16:48.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "足利事件で無罪 菅家利和さん死去",
-      "link": "https://news.yahoo.co.jp/pickup/6605679?source=rss",
-      "pubDate": "2026-12-10T01:53:09.000Z"
     },
     {
       "category": "科学",
@@ -258,28 +274,12 @@
       "pubDate": "2026-12-09T02:52:18.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "5秒で声盗まれ悪用 音声詐欺脅威",
-      "link": "https://news.yahoo.co.jp/pickup/6605537?source=rss",
-      "pubDate": "2026-12-08T22:45:47.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
       "title": "ニコン「Z70」はD500後継機ではないと報じられているが「Z90」は登場するのだろうか？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/z70d500z90.html",
       "pubDate": "2026-12-08T14:45:27.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "冬の夜注意 歩行者の「蒸発現象」",
-      "link": "https://news.yahoo.co.jp/pickup/6605523?source=rss",
-      "pubDate": "2026-12-08T13:52:54.000Z"
     }
   ]
 }
