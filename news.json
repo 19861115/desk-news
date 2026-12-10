@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T01:00:53.627Z",
+  "updatedAt": "2026-12-10T01:15:33.990Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "拘束記者の母 息子に早く会いたい",
+      "link": "https://news.yahoo.co.jp/pickup/6605675?source=rss",
+      "pubDate": "2026-12-10T01:10:44.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -128,14 +136,6 @@
       "title": "アレフが資産隠しか 元幹部が証言",
       "link": "https://news.yahoo.co.jp/pickup/6605649?source=rss",
       "pubDate": "2026-12-09T14:51:50.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "会期末迫る国会 関氏への追及続く",
-      "link": "https://news.yahoo.co.jp/pickup/6605642?source=rss",
-      "pubDate": "2026-12-09T13:24:14.000Z"
     },
     {
       "category": "国内",
