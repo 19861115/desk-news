@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-10T06:15:33.062Z",
+  "updatedAt": "2026-12-10T06:30:44.299Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 「面白いホンダが帰ってきた」と言わせる――ホンダ新社長に49歳“開発のエース”四竈氏",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/10/news082.html",
+      "pubDate": "2026-12-10T06:08:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] DeNA、スポーツ・スマートシティ事業を5年で倍増へ　eスポーツ大会運営に本格参入",
+      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003917/",
+      "pubDate": "2026-12-10T05:58:43.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -34,14 +50,6 @@
       "pubDate": "2026-12-10T05:03:45.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 誕生30周年のHHKB、生みの親と初代開発陣が今だから明かす秘話　33万円記念モデルの裏側と次世代へのバトン継承",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/10/news030.html",
-      "pubDate": "2026-12-10T05:00:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -64,14 +72,6 @@
       "title": "イスラエル新政権発足秒読み 焦点",
       "link": "https://news.yahoo.co.jp/pickup/6605701?source=rss",
       "pubDate": "2026-12-10T04:41:49.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか　「ウマ娘」などは停止続く",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003913/",
-      "pubDate": "2026-12-10T04:35:25.000Z"
     },
     {
       "category": "国内",
