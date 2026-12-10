@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-10T23:00:56.982Z",
+  "updatedAt": "2026-12-10T23:15:35.295Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "イスラエル新政権 今後の焦点は",
+      "link": "https://news.yahoo.co.jp/pickup/6605791?source=rss",
+      "pubDate": "2026-12-10T23:09:13.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米誌・今年の人 AnthropicのCEO",
+      "link": "https://news.yahoo.co.jp/pickup/6605790?source=rss",
+      "pubDate": "2026-12-10T23:05:45.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -186,14 +202,6 @@
       "pubDate": "2026-12-10T08:40:40.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "デジタルユーロ導入へEU政治合意",
-      "link": "https://news.yahoo.co.jp/pickup/6605728?source=rss",
-      "pubDate": "2026-12-10T08:02:13.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
@@ -208,14 +216,6 @@
       "title": "エルニーニョ 過去最大さらに更新",
       "link": "https://news.yahoo.co.jp/pickup/6605727?source=rss",
       "pubDate": "2026-12-10T07:55:16.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ウ大統領は恩知らずな発言 米長官",
-      "link": "https://news.yahoo.co.jp/pickup/6605695?source=rss",
-      "pubDate": "2026-12-10T03:17:21.000Z"
     },
     {
       "category": "科学",
