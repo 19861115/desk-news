@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-09T23:45:35.389Z",
+  "updatedAt": "2026-12-10T00:00:56.567Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ヤマダ、リフォーム顧客情報最大約100万件漏えいか　氏名や住所、図面、見積もりなど",
+      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003889/",
+      "pubDate": "2026-12-09T23:48:03.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -56,14 +64,6 @@
       "title": "露拘束記者 パパは元気だと伝えて",
       "link": "https://news.yahoo.co.jp/pickup/6605659?source=rss",
       "pubDate": "2026-12-09T22:47:18.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
-      "pubDate": "2026-12-09T22:38:59.000Z"
     },
     {
       "category": "国内",
