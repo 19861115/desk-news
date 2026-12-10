@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T03:30:44.085Z",
+  "updatedAt": "2026-12-10T03:45:34.340Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "国家公務員にボーナス 平均78万円",
+      "link": "https://news.yahoo.co.jp/pickup/6605697?source=rss",
+      "pubDate": "2026-12-10T03:41:23.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -128,14 +136,6 @@
       "title": "ホンダ社長に40代 約半世紀ぶり",
       "link": "https://news.yahoo.co.jp/pickup/6605673?source=rss",
       "pubDate": "2026-12-10T00:56:25.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "NVIDIAフアン氏 基本給年1ドルに",
-      "link": "https://news.yahoo.co.jp/pickup/6605667?source=rss",
-      "pubDate": "2026-12-10T00:13:08.000Z"
     },
     {
       "category": "国内",
