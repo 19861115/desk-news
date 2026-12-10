@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T08:00:52.797Z",
+  "updatedAt": "2026-12-10T08:15:36.488Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "デジタルユーロ導入へEU政治合意",
+      "link": "https://news.yahoo.co.jp/pickup/6605728?source=rss",
+      "pubDate": "2026-12-10T08:02:13.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -168,14 +176,6 @@
       "title": "日本の水星探査機 欧州機と分離",
       "link": "https://news.yahoo.co.jp/pickup/6605676?source=rss",
       "pubDate": "2026-12-10T01:22:21.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ダイアナ元妃ドレス11億円 米競売",
-      "link": "https://news.yahoo.co.jp/pickup/6605660?source=rss",
-      "pubDate": "2026-12-09T23:09:28.000Z"
     },
     {
       "category": "デジカメinfo",
