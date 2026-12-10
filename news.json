@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T03:00:55.906Z",
+  "updatedAt": "2026-12-10T03:15:34.255Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "「スクイーズ」巡る事故 注意喚起",
+      "link": "https://news.yahoo.co.jp/pickup/6605687?source=rss",
+      "pubDate": "2026-12-10T03:09:07.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -144,14 +152,6 @@
       "title": "露拘束記者 パパは元気だと伝えて",
       "link": "https://news.yahoo.co.jp/pickup/6605659?source=rss",
       "pubDate": "2026-12-09T22:47:18.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "米FRBが0.25%利上げ 今年2回目",
-      "link": "https://news.yahoo.co.jp/pickup/6605653?source=rss",
-      "pubDate": "2026-12-09T21:11:34.000Z"
     },
     {
       "category": "国際",
