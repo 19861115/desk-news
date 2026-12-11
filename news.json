@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:45:35.864Z",
+  "updatedAt": "2026-12-11T07:00:59.125Z",
   "items": [
     {
       "category": "国内",
@@ -8,6 +8,22 @@
       "title": "私的訓練 小泉防衛相「強い怒り」",
       "link": "https://news.yahoo.co.jp/pickup/6605845?source=rss",
       "pubDate": "2026-12-11T06:31:58.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] AirPods 4から買い替えるべき？　「AirPods 5」を試して分かったANC強化の実力",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news077.html",
+      "pubDate": "2026-12-11T06:30:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] プロの色調整を“マウス向け”に作り直す　一見「スカスカ」なPremiereカラーモードの狙い　キーパーソンに聞く",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
+      "pubDate": "2026-12-11T06:29:01.000Z"
     },
     {
       "category": "国際",
@@ -56,22 +72,6 @@
       "title": "[ITmedia Mobile] au料金プランのサブスク各種パック、12月23日で新規受付を終了　各種Netflixパック（P）は継続",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news072.html",
       "pubDate": "2026-12-11T04:40:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「iPadは学びを深める文房具」──横浜市や神戸市の教育現場が評価する操作性とアクセシビリティー",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news071.html",
-      "pubDate": "2026-12-11T04:15:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい　休止1週間、再開めどたたず",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
-      "pubDate": "2026-12-11T04:06:11.000Z"
     },
     {
       "category": "国際",
