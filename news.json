@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T00:15:37.658Z",
+  "updatedAt": "2026-12-11T00:30:44.255Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "日経平均株価 一時2000円超下落",
+      "link": "https://news.yahoo.co.jp/pickup/6605802?source=rss",
+      "pubDate": "2026-12-11T00:21:36.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -176,14 +184,6 @@
       "title": "北 10日も2発以上ミサイル発射か",
       "link": "https://news.yahoo.co.jp/pickup/6605749?source=rss",
       "pubDate": "2026-12-10T10:06:47.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "くら寿司純利益 前年度から49%減",
-      "link": "https://news.yahoo.co.jp/pickup/6605746?source=rss",
-      "pubDate": "2026-12-10T09:40:50.000Z"
     },
     {
       "category": "デジカメinfo",
