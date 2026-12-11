@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T08:00:55.413Z",
+  "updatedAt": "2026-12-11T08:15:35.262Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "路上プロポーズ映り 世界から祝福",
+      "link": "https://news.yahoo.co.jp/pickup/6605861?source=rss",
+      "pubDate": "2026-12-11T08:00:58.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -248,14 +256,6 @@
       "title": "ソニーが2027年に3300万画素積層型センサーを含む3種類のセンサーを投入？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/202733003.html",
       "pubDate": "2026-12-09T15:11:02.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "Claudeで暗号解読手法開発 禁止",
-      "link": "https://news.yahoo.co.jp/pickup/6605617?source=rss",
-      "pubDate": "2026-12-09T08:44:47.000Z"
     },
     {
       "category": "デジカメinfo",
