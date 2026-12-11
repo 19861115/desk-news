@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T09:00:57.634Z",
+  "updatedAt": "2026-12-11T09:15:37.264Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "13-14日 九州など警報級大雨恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6605871?source=rss",
+      "pubDate": "2026-12-11T09:11:11.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -48,6 +56,14 @@
       "title": "楽天証券 漏洩で見舞金2000円相当",
       "link": "https://news.yahoo.co.jp/pickup/6605864?source=rss",
       "pubDate": "2026-12-11T07:53:20.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンが今後数ケ月以内に3機種の新型PowerShotを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/3powershot-1.html",
+      "pubDate": "2026-12-11T07:40:57.000Z"
     },
     {
       "category": "ITmedia",
@@ -186,14 +202,6 @@
       "pubDate": "2026-12-11T00:03:50.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "芥川賞候補5作発表 19歳大学生ら",
-      "link": "https://news.yahoo.co.jp/pickup/6605787?source=rss",
-      "pubDate": "2026-12-10T22:50:35.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -272,14 +280,6 @@
       "title": "キヤノンが2027年に「RF50mm F1.2L VCM」と「RF85mm F1.2L VCM」を発表？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/2027rf50mm-f12l-vcmrf85mm-f12l.html",
       "pubDate": "2026-12-09T04:57:16.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」はD500後継機ではないと報じられているが「Z90」は登場するのだろうか？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70d500z90.html",
-      "pubDate": "2026-12-08T14:45:27.000Z"
     }
   ]
 }
