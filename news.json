@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-10T23:45:35.071Z",
+  "updatedAt": "2026-12-11T00:01:02.338Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
+      "pubDate": "2026-12-10T23:27:01.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -47,14 +55,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia Mobile] ショート動画を「やめられない」大人は半数超　“ドパおじ”“ドパおば”から抜け出すヒントは若者にあった",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news014.html",
-      "pubDate": "2026-12-10T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 事業部門が「やりたいこと」、なぜ手戻りにつながるのか？　内製化でIT部門が決めるべきこと",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/07/news075.html",
       "pubDate": "2026-12-10T23:00:00.000Z"
     },
     {
