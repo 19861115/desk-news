@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T11:00:55.598Z",
+  "updatedAt": "2026-12-11T11:15:36.868Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "楽天証券の情報流出 集団訴訟へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605883?source=rss",
+      "pubDate": "2026-12-11T10:59:50.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -144,14 +152,6 @@
       "title": "キヤノンが今後数ケ月以内に3機種の新型PowerShotを発表？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/3powershot-1.html",
       "pubDate": "2026-12-11T07:40:57.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "東京株が下落 終値5万8000円割れ",
-      "link": "https://news.yahoo.co.jp/pickup/6605856?source=rss",
-      "pubDate": "2026-12-11T07:23:40.000Z"
     },
     {
       "category": "経済",
