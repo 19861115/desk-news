@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-11T02:15:36.465Z",
+  "updatedAt": "2026-12-11T02:30:47.159Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Luup、「私は飲酒運転してません」ラッピングのキックボード展開　年末にかけ注意喚起　夜は光る",
+      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
+      "pubDate": "2026-12-11T02:20:24.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] グーグルマップの悪質口コミに140万円の賠償命令　投稿者特定の調査費用を全額認定",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003947/",
+      "pubDate": "2026-12-11T02:20:16.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
+      "pubDate": "2026-12-11T02:14:25.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] GMO系「あんしんWPサーバー」不正アクセス、顧客のデータベースなど漏えい　管理者権限奪われる",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
+      "pubDate": "2026-12-11T02:09:31.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -34,44 +66,12 @@
       "pubDate": "2026-12-11T01:13:10.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] YouTube、書籍専用ページを開設　オーディオブック市場でAudible対抗か",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003943/",
-      "pubDate": "2026-12-11T01:02:43.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「食べログ」開発環境に不正アクセス　氏名など8.5万件流出の恐れ　開発パートナー向けゲートウェイから侵入",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003942/",
-      "pubDate": "2026-12-11T01:01:09.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 縦折りスマホ「motorola razr 40」がAmazonで52％オフの5万9800円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news047.html",
-      "pubDate": "2026-12-11T01:00:00.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "MS製品脆弱性 政府更新呼びかけ",
       "link": "https://news.yahoo.co.jp/pickup/6605808?source=rss",
       "pubDate": "2026-12-11T00:54:22.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] プリンタのQRコードを読み取ったらアダルトサイトに飛ばされた　英国各地のXerox製品で　原因は……",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003864/",
-      "pubDate": "2026-12-11T00:47:00.000Z"
     },
     {
       "category": "経済",
