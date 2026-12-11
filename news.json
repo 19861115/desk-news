@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T02:30:47.159Z",
+  "updatedAt": "2026-12-11T02:45:37.421Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "「おばさん」忘年会で受けた暴言",
+      "link": "https://news.yahoo.co.jp/pickup/6605815?source=rss",
+      "pubDate": "2026-12-11T02:34:06.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -192,14 +200,6 @@
       "title": "全銀協 借り入れ情報など流出か",
       "link": "https://news.yahoo.co.jp/pickup/6605772?source=rss",
       "pubDate": "2026-12-10T13:46:37.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "前防衛相 私的訓練聞いたことない",
-      "link": "https://news.yahoo.co.jp/pickup/6605763?source=rss",
-      "pubDate": "2026-12-10T12:35:11.000Z"
     },
     {
       "category": "科学",
