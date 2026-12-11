@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-11T05:15:35.101Z",
+  "updatedAt": "2026-12-11T05:30:45.937Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "くら寿司苦戦 回転寿司2強時代か",
+      "link": "https://news.yahoo.co.jp/pickup/6605839?source=rss",
+      "pubDate": "2026-12-11T05:23:13.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] PayPayカードの「スマホタッチ決済」が前年同期比2.6倍に拡大　「PayPayスクラッチくじ」開始後は3倍超へ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news073.html",
+      "pubDate": "2026-12-11T05:00:00.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -32,14 +48,6 @@
       "title": "[ITmedia PC USER] HAVN製ピラーレスPCケース「HS 420」にF1チーム“メルセデスAMG”とコラボした特別デザインモデル",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news070.html",
       "pubDate": "2026-12-11T03:34:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 海外版Xperia、スーパードッチーモ、エヴァケータイ――“変わり種端末”を愛し続けた筆者のモバイル遍歴",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news069.html",
-      "pubDate": "2026-12-11T03:33:00.000Z"
     },
     {
       "category": "国際",
@@ -160,14 +168,6 @@
       "title": "硤合さん メダル授与に「感激」",
       "link": "https://news.yahoo.co.jp/pickup/6605786?source=rss",
       "pubDate": "2026-12-10T22:39:20.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "就活前倒しへ 選考3月、内定7月に",
-      "link": "https://news.yahoo.co.jp/pickup/6605784?source=rss",
-      "pubDate": "2026-12-10T22:18:47.000Z"
     },
     {
       "category": "国内",
