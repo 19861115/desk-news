@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T08:15:35.262Z",
+  "updatedAt": "2026-12-11T08:30:45.650Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "最期は自宅で 支える訪問薬剤師",
+      "link": "https://news.yahoo.co.jp/pickup/6605857?source=rss",
+      "pubDate": "2026-12-11T08:22:21.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -264,14 +272,6 @@
       "title": "キヤノンが2027年に「RF50mm F1.2L VCM」と「RF85mm F1.2L VCM」を発表？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/2027rf50mm-f12l-vcmrf85mm-f12l.html",
       "pubDate": "2026-12-09T04:57:16.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "脊髄損傷の再生医療新薬 有効性は",
-      "link": "https://news.yahoo.co.jp/pickup/6605580?source=rss",
-      "pubDate": "2026-12-09T03:53:51.000Z"
     },
     {
       "category": "デジカメinfo",
