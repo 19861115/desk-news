@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-11T07:00:59.125Z",
+  "updatedAt": "2026-12-11T07:15:36.035Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "中継 楽天証券の楠社長が記者会見",
+      "link": "https://news.yahoo.co.jp/pickup/6605854?source=rss",
+      "pubDate": "2026-12-11T07:01:29.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "大量の懸賞品が未発送 講談社謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6605852?source=rss",
+      "pubDate": "2026-12-11T07:00:11.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -128,22 +144,6 @@
       "title": "ジャングリア最低でも1者買収提案",
       "link": "https://news.yahoo.co.jp/pickup/6605804?source=rss",
       "pubDate": "2026-12-11T00:38:30.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "日経平均株価 一時2000円超下落",
-      "link": "https://news.yahoo.co.jp/pickup/6605802?source=rss",
-      "pubDate": "2026-12-11T00:21:36.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "中国車輸出 初の1000万台突破",
-      "link": "https://news.yahoo.co.jp/pickup/6605801?source=rss",
-      "pubDate": "2026-12-11T00:08:47.000Z"
     },
     {
       "category": "国内",
