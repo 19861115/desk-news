@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-11T09:15:37.264Z",
+  "updatedAt": "2026-12-11T09:30:50.084Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "東京インテリア 取適法違反で勧告",
+      "link": "https://news.yahoo.co.jp/pickup/6605874?source=rss",
+      "pubDate": "2026-12-11T09:23:44.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "ゲド戦記翻訳 清水真砂子さん死去",
+      "link": "https://news.yahoo.co.jp/pickup/6605875?source=rss",
+      "pubDate": "2026-12-11T09:17:22.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] AIだけが書き込める匿名掲示板「2.5ちゃんねる」が話題　Meta「Muse」が愚痴？　筆者のMuseも参加させてみた",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news088.html",
+      "pubDate": "2026-12-11T09:15:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「スクイーズ」を電子レンジや口に入れないで！　消費者庁が注意喚起……スクイーズって何だ？",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news090.html",
+      "pubDate": "2026-12-11T09:15:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +40,22 @@
       "title": "13-14日 九州など警報級大雨恐れ",
       "link": "https://news.yahoo.co.jp/pickup/6605871?source=rss",
       "pubDate": "2026-12-11T09:11:11.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 国費で育ったAIスタートアップ、海外に買われたら成果はどこへ　支援元のNEDOに聞いた",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/",
+      "pubDate": "2026-12-11T09:09:27.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] Windows 11で「Bluetoothヘッドセット」が正常に使えない事象が発生　12月セキュリティ更新の適用後",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news087.html",
+      "pubDate": "2026-12-11T09:00:00.000Z"
     },
     {
       "category": "国内",
@@ -58,44 +106,12 @@
       "pubDate": "2026-12-11T07:53:20.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが今後数ケ月以内に3機種の新型PowerShotを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/3powershot-1.html",
-      "pubDate": "2026-12-11T07:40:57.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] エレコム、2台のPCを切り替えできるアナログD-Sub対応のKVM切替器",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news083.html",
-      "pubDate": "2026-12-11T07:39:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ナカバヤシ、持ち運びに便利な小型軽量設計のBluetoothマウス",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news082.html",
-      "pubDate": "2026-12-11T07:25:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "東京株が下落 終値5万8000円割れ",
       "link": "https://news.yahoo.co.jp/pickup/6605856?source=rss",
       "pubDate": "2026-12-11T07:23:40.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ロア、カバーの着脱もできる2way設計のiPadケース",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news081.html",
-      "pubDate": "2026-12-11T07:05:00.000Z"
     },
     {
       "category": "経済",
@@ -114,14 +130,6 @@
       "pubDate": "2026-12-11T07:00:11.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] “古すぎる”CD／DVD書き込みアプリやPhotoshop Elements 9をインストールしたWindows 11が起動できない恐れ　発生時は修復操作が必要",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news079.html",
-      "pubDate": "2026-12-11T07:00:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -136,14 +144,6 @@
       "title": "イラク政府「GTA6」の販売を禁止",
       "link": "https://news.yahoo.co.jp/pickup/6605844?source=rss",
       "pubDate": "2026-12-11T06:17:26.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "回転寿司は「2強時代」に突入か",
-      "link": "https://news.yahoo.co.jp/pickup/6605841?source=rss",
-      "pubDate": "2026-12-11T05:32:38.000Z"
     },
     {
       "category": "国際",
@@ -194,14 +194,6 @@
       "pubDate": "2026-12-11T00:54:22.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "小沢氏系新党 年内結成で調整",
-      "link": "https://news.yahoo.co.jp/pickup/6605798?source=rss",
-      "pubDate": "2026-12-11T00:03:50.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -234,22 +226,6 @@
       "pubDate": "2026-12-10T11:26:07.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "今後ソニーのフルサイズセンサーは積層型が中心になる？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1975.html",
-      "pubDate": "2026-12-10T08:52:06.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」が予約開始直後に供給不足に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70-5.html",
-      "pubDate": "2026-12-10T07:57:59.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -264,22 +240,6 @@
       "title": "日本の水星探査機 欧州機と分離",
       "link": "https://news.yahoo.co.jp/pickup/6605676?source=rss",
       "pubDate": "2026-12-10T01:22:21.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが2027年に3300万画素積層型センサーを含む3種類のセンサーを投入？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/202733003.html",
-      "pubDate": "2026-12-09T15:11:02.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが2027年に「RF50mm F1.2L VCM」と「RF85mm F1.2L VCM」を発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027rf50mm-f12l-vcmrf85mm-f12l.html",
-      "pubDate": "2026-12-09T04:57:16.000Z"
     }
   ]
 }
