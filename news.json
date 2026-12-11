@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-11T02:45:37.421Z",
+  "updatedAt": "2026-12-11T03:00:57.189Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "正気でない トランプ氏がFRB批判",
+      "link": "https://news.yahoo.co.jp/pickup/6605822?source=rss",
+      "pubDate": "2026-12-11T02:52:16.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] LGエレ、17型モバイルディスプレイ「LG gram +view 17」にブラックカラーモデルを追加",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news068.html",
+      "pubDate": "2026-12-11T02:36:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "「おばさん」忘年会で受けた暴言",
       "link": "https://news.yahoo.co.jp/pickup/6605815?source=rss",
       "pubDate": "2026-12-11T02:34:06.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] ホンダ、「開発のエース」49歳の四竈真人取締役が社長昇格「若さと自由闊達さ取り戻す」",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/11/2000003948/",
+      "pubDate": "2026-12-11T02:26:49.000Z"
     },
     {
       "category": "ITmedia",
@@ -32,22 +56,6 @@
       "title": "[ITmedia News] Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
       "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
       "pubDate": "2026-12-11T02:14:25.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] GMO系「あんしんWPサーバー」不正アクセス、顧客のデータベースなど漏えい　管理者権限奪われる",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003945/",
-      "pubDate": "2026-12-11T02:09:31.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] サッカー協会アプリ、約250万件に漏えいのおそれ　退会者の顔写真も──JFA「保持期間は定めておらず」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003944/",
-      "pubDate": "2026-12-11T01:31:03.000Z"
     },
     {
       "category": "経済",
@@ -160,14 +168,6 @@
       "title": "就活前倒しへ 選考3月、内定7月に",
       "link": "https://news.yahoo.co.jp/pickup/6605784?source=rss",
       "pubDate": "2026-12-10T22:18:47.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "イスラエル ネタニヤフ氏が退陣",
-      "link": "https://news.yahoo.co.jp/pickup/6605781?source=rss",
-      "pubDate": "2026-12-10T21:14:29.000Z"
     },
     {
       "category": "国内",
