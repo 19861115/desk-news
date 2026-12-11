@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T06:30:46.457Z",
+  "updatedAt": "2026-12-11T06:45:35.864Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "私的訓練 小泉防衛相「強い怒り」",
+      "link": "https://news.yahoo.co.jp/pickup/6605845?source=rss",
+      "pubDate": "2026-12-11T06:31:58.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -176,14 +184,6 @@
       "title": "安保関連費5年総額80兆円超 調整",
       "link": "https://news.yahoo.co.jp/pickup/6605778?source=rss",
       "pubDate": "2026-12-10T14:37:17.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "高齢者の定義 働く現場に見る論点",
-      "link": "https://news.yahoo.co.jp/pickup/6605774?source=rss",
-      "pubDate": "2026-12-10T13:56:51.000Z"
     },
     {
       "category": "IT",
