@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-11T08:45:35.766Z",
+  "updatedAt": "2026-12-11T09:00:57.634Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "特殊詐欺 警察官を装う手口が増加",
+      "link": "https://news.yahoo.co.jp/pickup/6605867?source=rss",
+      "pubDate": "2026-12-11T08:55:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] JAL、モバイルバッテリーの持ち込み制限強化へ　“容量上限引き下げ”判断の経緯",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003968/",
+      "pubDate": "2026-12-11T08:28:12.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -87,14 +103,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia PC USER] “古すぎる”CD／DVD書き込みアプリやPhotoshop Elements 9をインストールしたWindows 11が起動できない恐れ　発生時は修復操作が必要",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news079.html",
-      "pubDate": "2026-12-11T07:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 2026年度上期のタブレット出荷台数、メモリ高騰や買い替え需要の反動で大幅減　MM総研調べ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news075.html",
       "pubDate": "2026-12-11T07:00:00.000Z"
     },
     {
@@ -192,14 +200,6 @@
       "title": "硤合さん メダル授与に「感激」",
       "link": "https://news.yahoo.co.jp/pickup/6605786?source=rss",
       "pubDate": "2026-12-10T22:39:20.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "安保関連費5年総額80兆円超 調整",
-      "link": "https://news.yahoo.co.jp/pickup/6605778?source=rss",
-      "pubDate": "2026-12-10T14:37:17.000Z"
     },
     {
       "category": "IT",
