@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-11T06:15:41.379Z",
+  "updatedAt": "2026-12-11T06:30:46.457Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "イラク政府「GTA6」の販売を禁止",
+      "link": "https://news.yahoo.co.jp/pickup/6605844?source=rss",
+      "pubDate": "2026-12-11T06:17:26.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] UQ mobileが「スマホトクするプログラム＋」開始　最大2.2万円の特典利用料を新設",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news078.html",
+      "pubDate": "2026-12-11T06:11:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -48,14 +64,6 @@
       "title": "[ITmedia News] 「イラストAC」運営会社に不正アクセス、クリエイターの個人情報漏えい　休止1週間、再開めどたたず",
       "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003954/",
       "pubDate": "2026-12-11T04:06:11.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] HAVN製ピラーレスPCケース「HS 420」にF1チーム“メルセデスAMG”とコラボした特別デザインモデル",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news070.html",
-      "pubDate": "2026-12-11T03:34:00.000Z"
     },
     {
       "category": "国際",
@@ -144,14 +152,6 @@
       "title": "怒号も イスラエル国会は一時騒然",
       "link": "https://news.yahoo.co.jp/pickup/6605799?source=rss",
       "pubDate": "2026-12-11T00:00:22.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "イスラエル新政権 今後の焦点は",
-      "link": "https://news.yahoo.co.jp/pickup/6605791?source=rss",
-      "pubDate": "2026-12-10T23:09:13.000Z"
     },
     {
       "category": "国内",
