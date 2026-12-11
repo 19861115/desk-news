@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T01:45:35.786Z",
+  "updatedAt": "2026-12-11T02:00:53.880Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] サッカー協会アプリ、約250万件に漏えいのおそれ　退会者の顔写真も──JFA「保持期間は定めておらず」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003944/",
+      "pubDate": "2026-12-11T01:31:03.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -72,14 +80,6 @@
       "title": "ジャングリア最低でも1者買収提案",
       "link": "https://news.yahoo.co.jp/pickup/6605804?source=rss",
       "pubDate": "2026-12-11T00:38:30.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 楽天証券も「KARTE」経由で漏えい　顧客情報最大156万8000件",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003941/",
-      "pubDate": "2026-12-11T00:34:13.000Z"
     },
     {
       "category": "経済",
