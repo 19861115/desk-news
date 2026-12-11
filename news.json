@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-11T07:15:36.035Z",
+  "updatedAt": "2026-12-11T07:30:47.849Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "東京株が下落 終値5万8000円割れ",
+      "link": "https://news.yahoo.co.jp/pickup/6605856?source=rss",
+      "pubDate": "2026-12-11T07:23:40.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ロア、カバーの着脱もできる2way設計のiPadケース",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news081.html",
+      "pubDate": "2026-12-11T07:05:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -16,6 +32,30 @@
       "title": "大量の懸賞品が未発送 講談社謝罪",
       "link": "https://news.yahoo.co.jp/pickup/6605852?source=rss",
       "pubDate": "2026-12-11T07:00:11.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] “古すぎる”CD／DVD書き込みアプリやPhotoshop Elements 9をインストールしたWindows 11が起動できない恐れ　発生時は修復操作が必要",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news079.html",
+      "pubDate": "2026-12-11T07:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 2026年度上期のタブレット出荷台数、メモリ高騰や買い替え需要の反動で大幅減　MM総研調べ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news075.html",
+      "pubDate": "2026-12-11T07:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] teppay、ビックカメラで20％還元キャンペーン　最大35％還元も　12月14日～25日",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news080.html",
+      "pubDate": "2026-12-11T06:54:00.000Z"
     },
     {
       "category": "国内",
@@ -34,28 +74,12 @@
       "pubDate": "2026-12-11T06:30:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] プロの色調整を“マウス向け”に作り直す　一見「スカスカ」なPremiereカラーモードの狙い　キーパーソンに聞く",
-      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
-      "pubDate": "2026-12-11T06:29:01.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "イラク政府「GTA6」の販売を禁止",
       "link": "https://news.yahoo.co.jp/pickup/6605844?source=rss",
       "pubDate": "2026-12-11T06:17:26.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] UQ mobileが「スマホトクするプログラム＋」開始　最大2.2万円の特典利用料を新設",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news078.html",
-      "pubDate": "2026-12-11T06:11:00.000Z"
     },
     {
       "category": "経済",
@@ -72,22 +96,6 @@
       "title": "アフリカ 女子選手への暴力が深刻",
       "link": "https://news.yahoo.co.jp/pickup/6605820?source=rss",
       "pubDate": "2026-12-11T05:29:52.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] PayPayカードの「スマホタッチ決済」が前年同期比2.6倍に拡大　「PayPayスクラッチくじ」開始後は3倍超へ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news073.html",
-      "pubDate": "2026-12-11T05:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] au料金プランのサブスク各種パック、12月23日で新規受付を終了　各種Netflixパック（P）は継続",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news072.html",
-      "pubDate": "2026-12-11T04:40:00.000Z"
     },
     {
       "category": "国際",
@@ -136,14 +144,6 @@
       "title": "MS製品脆弱性 政府更新呼びかけ",
       "link": "https://news.yahoo.co.jp/pickup/6605808?source=rss",
       "pubDate": "2026-12-11T00:54:22.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ジャングリア最低でも1者買収提案",
-      "link": "https://news.yahoo.co.jp/pickup/6605804?source=rss",
-      "pubDate": "2026-12-11T00:38:30.000Z"
     },
     {
       "category": "国内",
@@ -210,22 +210,6 @@
       "pubDate": "2026-12-10T11:26:07.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "今後ソニーのフルサイズセンサーは積層型が中心になる？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1975.html",
-      "pubDate": "2026-12-10T08:52:06.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」が予約開始直後に供給不足に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70-5.html",
-      "pubDate": "2026-12-10T07:57:59.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -242,14 +226,6 @@
       "pubDate": "2026-12-10T01:22:21.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが2027年に3300万画素積層型センサーを含む3種類のセンサーを投入？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/202733003.html",
-      "pubDate": "2026-12-09T15:11:02.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -258,28 +234,12 @@
       "pubDate": "2026-12-09T08:44:47.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが2027年に「RF50mm F1.2L VCM」と「RF85mm F1.2L VCM」を発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027rf50mm-f12l-vcmrf85mm-f12l.html",
-      "pubDate": "2026-12-09T04:57:16.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "脊髄損傷の再生医療新薬 有効性は",
       "link": "https://news.yahoo.co.jp/pickup/6605580?source=rss",
       "pubDate": "2026-12-09T03:53:51.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコン「Z70」はD500後継機ではないと報じられているが「Z90」は登場するのだろうか？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z70d500z90.html",
-      "pubDate": "2026-12-08T14:45:27.000Z"
     }
   ]
 }
