@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-11T00:01:02.338Z",
+  "updatedAt": "2026-12-11T00:15:37.658Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "中国車輸出 初の1000万台突破",
+      "link": "https://news.yahoo.co.jp/pickup/6605801?source=rss",
+      "pubDate": "2026-12-11T00:08:47.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "小沢氏系新党 年内結成で調整",
+      "link": "https://news.yahoo.co.jp/pickup/6605798?source=rss",
+      "pubDate": "2026-12-11T00:03:50.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "怒号も イスラエル国会は一時騒然",
+      "link": "https://news.yahoo.co.jp/pickup/6605799?source=rss",
+      "pubDate": "2026-12-11T00:00:22.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -90,14 +114,6 @@
       "pubDate": "2026-12-10T21:14:29.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米中貿易休戦 トランプ氏「延長」",
-      "link": "https://news.yahoo.co.jp/pickup/6605780?source=rss",
-      "pubDate": "2026-12-10T14:57:55.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -138,14 +154,6 @@
       "pubDate": "2026-12-10T12:35:11.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "国会会期延長へ 1週間を軸に調整",
-      "link": "https://news.yahoo.co.jp/pickup/6605758?source=rss",
-      "pubDate": "2026-12-10T12:07:59.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -176,14 +184,6 @@
       "title": "くら寿司純利益 前年度から49%減",
       "link": "https://news.yahoo.co.jp/pickup/6605746?source=rss",
       "pubDate": "2026-12-10T09:40:50.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ホンダ N-BOXなど1万台リコール",
-      "link": "https://news.yahoo.co.jp/pickup/6605744?source=rss",
-      "pubDate": "2026-12-10T09:23:53.000Z"
     },
     {
       "category": "デジカメinfo",
