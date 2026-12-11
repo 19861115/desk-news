@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-11T03:45:36.349Z",
+  "updatedAt": "2026-12-11T04:00:53.142Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] HAVN製ピラーレスPCケース「HS 420」にF1チーム“メルセデスAMG”とコラボした特別デザインモデル",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news070.html",
+      "pubDate": "2026-12-11T03:34:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 海外版Xperia、スーパードッチーモ、エヴァケータイ――“変わり種端末”を愛し続けた筆者のモバイル遍歴",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news069.html",
+      "pubDate": "2026-12-11T03:33:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "pubDate": "2026-12-11T03:32:56.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -26,36 +50,12 @@
       "pubDate": "2026-12-11T02:52:16.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] LGエレ、17型モバイルディスプレイ「LG gram +view 17」にブラックカラーモデルを追加",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/11/news068.html",
-      "pubDate": "2026-12-11T02:36:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "「おばさん」忘年会で受けた暴言",
       "link": "https://news.yahoo.co.jp/pickup/6605815?source=rss",
       "pubDate": "2026-12-11T02:34:06.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] ホンダ、「開発のエース」49歳の四竈真人取締役が社長昇格「若さと自由闊達さ取り戻す」",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/11/2000003948/",
-      "pubDate": "2026-12-11T02:26:49.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Luup、「私は飲酒運転してません」ラッピングのキックボード展開　年末にかけ注意喚起　夜は光る",
-      "link": "https://www.itmedia.co.jp/news/article/2612/10/2000003927/",
-      "pubDate": "2026-12-11T02:20:24.000Z"
     },
     {
       "category": "経済",
