@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T09:30:50.084Z",
+  "updatedAt": "2026-12-11T09:45:37.806Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "東大「国際卓越研究大」に落選",
+      "link": "https://news.yahoo.co.jp/pickup/6605879?source=rss",
+      "pubDate": "2026-12-11T09:38:18.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -32,6 +40,14 @@
       "title": "[ITmedia Mobile] 「スクイーズ」を電子レンジや口に入れないで！　消費者庁が注意喚起……スクイーズって何だ？",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/11/news090.html",
       "pubDate": "2026-12-11T09:15:00.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ハッセルブラッドが12月17日の新レンズ発表を予告（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1217.html",
+      "pubDate": "2026-12-11T09:13:14.000Z"
     },
     {
       "category": "国内",
@@ -106,6 +122,14 @@
       "pubDate": "2026-12-11T07:53:20.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンが今後数ケ月以内に3機種の新型PowerShotを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/3powershot-1.html",
+      "pubDate": "2026-12-11T07:40:57.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -160,14 +184,6 @@
       "title": "正気でない トランプ氏がFRB批判",
       "link": "https://news.yahoo.co.jp/pickup/6605822?source=rss",
       "pubDate": "2026-12-11T02:52:16.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "「おばさん」忘年会で受けた暴言",
-      "link": "https://news.yahoo.co.jp/pickup/6605815?source=rss",
-      "pubDate": "2026-12-11T02:34:06.000Z"
     },
     {
       "category": "国際",
@@ -226,6 +242,22 @@
       "pubDate": "2026-12-10T11:26:07.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "今後ソニーのフルサイズセンサーは積層型が中心になる？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1975.html",
+      "pubDate": "2026-12-10T08:52:06.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコン「Z70」が予約開始直後に供給不足に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z70-5.html",
+      "pubDate": "2026-12-10T07:57:59.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +272,14 @@
       "title": "日本の水星探査機 欧州機と分離",
       "link": "https://news.yahoo.co.jp/pickup/6605676?source=rss",
       "pubDate": "2026-12-10T01:22:21.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが2027年に3300万画素積層型センサーを含む3種類のセンサーを投入？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/202733003.html",
+      "pubDate": "2026-12-09T15:11:02.000Z"
     }
   ]
 }
