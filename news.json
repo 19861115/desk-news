@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T11:30:47.041Z",
+  "updatedAt": "2026-12-11T11:45:37.646Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "イタリア産生ハム 輸入再開合意へ",
+      "link": "https://news.yahoo.co.jp/pickup/6605886?source=rss",
+      "pubDate": "2026-12-11T11:35:31.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -152,14 +160,6 @@
       "title": "キヤノンが今後数ケ月以内に3機種の新型PowerShotを発表？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/3powershot-1.html",
       "pubDate": "2026-12-11T07:40:57.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "大量の懸賞品が未発送 講談社謝罪",
-      "link": "https://news.yahoo.co.jp/pickup/6605852?source=rss",
-      "pubDate": "2026-12-11T07:00:11.000Z"
     },
     {
       "category": "国際",
