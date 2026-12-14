@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T05:45:39.424Z",
+  "updatedAt": "2026-12-14T06:00:53.236Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "Meta インスタやMuseなど障害か",
+      "link": "https://news.yahoo.co.jp/pickup/6606199?source=rss",
+      "pubDate": "2026-12-14T05:50:35.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -248,14 +256,6 @@
       "title": "富士フイルム「X-T6」はAFは大きく進化したが画質はX-T5とほぼ同じ（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/x-t6-15.html",
       "pubDate": "2026-12-12T16:19:33.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "情報教育の拡充 人材不足など課題",
-      "link": "https://news.yahoo.co.jp/pickup/6606014?source=rss",
-      "pubDate": "2026-12-12T12:51:43.000Z"
     },
     {
       "category": "デジカメinfo",
