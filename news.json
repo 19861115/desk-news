@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-14T09:00:57.542Z",
+  "updatedAt": "2026-12-14T09:15:38.863Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "今年の漢字 5位に異彩放つ「旺」",
+      "link": "https://news.yahoo.co.jp/pickup/6606238?source=rss",
+      "pubDate": "2026-12-14T09:13:17.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "成田空港会社「土地収用」を申請",
+      "link": "https://news.yahoo.co.jp/pickup/6606235?source=rss",
+      "pubDate": "2026-12-14T09:03:57.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "中国最大級の航空ショー 識者分析",
+      "link": "https://news.yahoo.co.jp/pickup/6606229?source=rss",
+      "pubDate": "2026-12-14T09:01:52.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -114,14 +138,6 @@
       "pubDate": "2026-12-14T07:22:47.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "帰国のアステラス社員 心から安堵",
-      "link": "https://news.yahoo.co.jp/pickup/6606212?source=rss",
-      "pubDate": "2026-12-14T07:21:03.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -146,14 +162,6 @@
       "pubDate": "2026-12-14T06:50:00.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "常陸宮さまが入院 脳梗塞と診断",
-      "link": "https://news.yahoo.co.jp/pickup/6606207?source=rss",
-      "pubDate": "2026-12-14T06:45:09.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -168,14 +176,6 @@
       "title": "都心12月に9日連続降水 78年ぶり",
       "link": "https://news.yahoo.co.jp/pickup/6606195?source=rss",
       "pubDate": "2026-12-14T06:12:56.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "中国で拘束の邦人製薬社員が帰国",
-      "link": "https://news.yahoo.co.jp/pickup/6606189?source=rss",
-      "pubDate": "2026-12-14T03:59:20.000Z"
     },
     {
       "category": "科学",
@@ -210,14 +210,6 @@
       "pubDate": "2026-12-13T12:26:13.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "PetaPixelが選んだ2026年のベスト&amp;ワーストのカメラとレンズ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-10.html",
-      "pubDate": "2026-12-13T10:09:53.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -248,38 +240,6 @@
       "title": "ふたご座流星群 14日夜に極大",
       "link": "https://news.yahoo.co.jp/pickup/6606083?source=rss",
       "pubDate": "2026-12-13T06:00:46.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」はAFは大きく進化したが画質はX-T5とほぼ同じ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-15.html",
-      "pubDate": "2026-12-12T16:19:33.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ライカが認証機関に未発表カメラ（M12？）を登録、発表は2027年2月？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/m12-5.html",
-      "pubDate": "2026-12-12T08:00:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ハッセルブラッドが12月17日の新レンズ発表を予告（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1217.html",
-      "pubDate": "2026-12-11T09:13:14.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンが今後数ケ月以内に3機種の新型PowerShotを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/3powershot-1.html",
-      "pubDate": "2026-12-11T07:40:57.000Z"
     }
   ]
 }
