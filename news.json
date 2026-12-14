@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-14T05:15:34.995Z",
+  "updatedAt": "2026-12-14T05:30:50.061Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "韓国企業がゴルフ場買収 続く背景",
+      "link": "https://news.yahoo.co.jp/pickup/6606185?source=rss",
+      "pubDate": "2026-12-14T05:21:10.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+      "pubDate": "2026-12-14T05:20:00.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "消費減税法案 参院で可決・成立",
+      "link": "https://news.yahoo.co.jp/pickup/6606197?source=rss",
+      "pubDate": "2026-12-14T05:17:39.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +32,14 @@
       "title": "今年の漢字は「嵐」",
       "link": "https://news.yahoo.co.jp/pickup/6606196?source=rss",
       "pubDate": "2026-12-14T05:08:14.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] NUARL、聴覚補正システムを備えたハイエンド仕様の完全ワイヤレスイヤフォン",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news063.html",
+      "pubDate": "2026-12-14T04:58:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -56,22 +88,6 @@
       "title": "中国で拘束の邦人製薬社員が帰国",
       "link": "https://news.yahoo.co.jp/pickup/6606189?source=rss",
       "pubDate": "2026-12-14T03:59:20.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 思わず買ってしまった「Xbox Nano コントローラー」　ポータブルPCやスマホで“どこでもゲーム”にピッタリ",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news052.html",
-      "pubDate": "2026-12-14T03:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] MINIX、12世代Core i5を搭載したミニデスクトップ　4画面出力も利用可能",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news055.html",
-      "pubDate": "2026-12-14T03:20:00.000Z"
     },
     {
       "category": "科学",
@@ -154,28 +170,12 @@
       "pubDate": "2026-12-13T23:46:58.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "孤独死懸念 高齢者入居拒否相次ぐ",
-      "link": "https://news.yahoo.co.jp/pickup/6606153?source=rss",
-      "pubDate": "2026-12-13T23:17:13.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "米イスラエル 来週にも首脳会談か",
       "link": "https://news.yahoo.co.jp/pickup/6606150?source=rss",
       "pubDate": "2026-12-13T22:51:19.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "マクドナルド 鬼滅の刃とコラボ",
-      "link": "https://news.yahoo.co.jp/pickup/6606144?source=rss",
-      "pubDate": "2026-12-13T22:08:03.000Z"
     },
     {
       "category": "国際",
