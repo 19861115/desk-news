@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-14T00:00:56.336Z",
+  "updatedAt": "2026-12-14T00:15:36.837Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "大企業製造業 景況感7期連続改善",
+      "link": "https://news.yahoo.co.jp/pickup/6606159?source=rss",
+      "pubDate": "2026-12-14T00:12:54.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "新INFOBAR 誰が予約している?",
+      "link": "https://news.yahoo.co.jp/pickup/6606158?source=rss",
+      "pubDate": "2026-12-14T00:12:07.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -202,14 +218,6 @@
       "pubDate": "2026-12-13T05:10:40.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "全日空 会員サービスを一時停止",
-      "link": "https://news.yahoo.co.jp/pickup/6606061?source=rss",
-      "pubDate": "2026-12-13T02:29:45.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -248,14 +256,6 @@
       "title": "闘病の子ら メタバースで修学旅行",
       "link": "https://news.yahoo.co.jp/pickup/6606006?source=rss",
       "pubDate": "2026-12-12T11:56:55.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "若者8割生成AI利用「大事な存在」",
-      "link": "https://news.yahoo.co.jp/pickup/6606001?source=rss",
-      "pubDate": "2026-12-12T10:58:13.000Z"
     },
     {
       "category": "デジカメinfo",
