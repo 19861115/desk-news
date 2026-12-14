@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T09:30:48.220Z",
+  "updatedAt": "2026-12-14T09:45:39.974Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "なぜ「今年の漢字」の5位に「旺」",
+      "link": "https://news.yahoo.co.jp/pickup/6606241?source=rss",
+      "pubDate": "2026-12-14T09:37:33.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -16,14 +24,6 @@
       "title": "セパレート帰省 変わる家族観",
       "link": "https://news.yahoo.co.jp/pickup/6606240?source=rss",
       "pubDate": "2026-12-14T09:21:55.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "今年の漢字 5位に異彩放つ「旺」",
-      "link": "https://news.yahoo.co.jp/pickup/6606238?source=rss",
-      "pubDate": "2026-12-14T09:13:17.000Z"
     },
     {
       "category": "経済",
