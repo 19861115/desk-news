@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T05:00:53.873Z",
+  "updatedAt": "2026-12-14T05:15:34.995Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "今年の漢字は「嵐」",
+      "link": "https://news.yahoo.co.jp/pickup/6606196?source=rss",
+      "pubDate": "2026-12-14T05:08:14.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -160,14 +168,6 @@
       "title": "米イスラエル 来週にも首脳会談か",
       "link": "https://news.yahoo.co.jp/pickup/6606150?source=rss",
       "pubDate": "2026-12-13T22:51:19.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "消費減税法案 きょう本会議で採決",
-      "link": "https://news.yahoo.co.jp/pickup/6606149?source=rss",
-      "pubDate": "2026-12-13T22:39:23.000Z"
     },
     {
       "category": "経済",
