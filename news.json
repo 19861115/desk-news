@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-14T04:30:46.494Z",
+  "updatedAt": "2026-12-14T04:45:34.809Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "非核三原則の例外明記 見送り検討",
+      "link": "https://news.yahoo.co.jp/pickup/6606192?source=rss",
+      "pubDate": "2026-12-14T04:40:29.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "中国北西部でM5.8地震 39人死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606193?source=rss",
+      "pubDate": "2026-12-14T04:39:41.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -162,28 +178,12 @@
       "pubDate": "2026-12-13T22:08:03.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "関東は真冬のような寒さに 対策を",
-      "link": "https://news.yahoo.co.jp/pickup/6606141?source=rss",
-      "pubDate": "2026-12-13T21:31:16.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "NY中国人死亡遺族に寄付19億円超",
       "link": "https://news.yahoo.co.jp/pickup/6606134?source=rss",
       "pubDate": "2026-12-13T14:06:37.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "この苦しみは長すぎる ガザの住民",
-      "link": "https://news.yahoo.co.jp/pickup/6606133?source=rss",
-      "pubDate": "2026-12-13T13:55:08.000Z"
     },
     {
       "category": "科学",
