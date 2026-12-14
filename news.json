@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T01:30:45.335Z",
+  "updatedAt": "2026-12-14T01:45:34.864Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ボーナスに不満で退職 どう防ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6606167?source=rss",
+      "pubDate": "2026-12-14T01:30:24.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -8,14 +16,6 @@
       "title": "[ITmedia News] 国費で育ったAIスタートアップ、海外に買われたら成果はどこへ　支援元のNEDOに聞いた",
       "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/",
       "pubDate": "2026-12-14T01:25:16.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ボーナス受け取って退職 どう防ぐ",
-      "link": "https://news.yahoo.co.jp/pickup/6606165?source=rss",
-      "pubDate": "2026-12-14T01:04:58.000Z"
     },
     {
       "category": "国際",
