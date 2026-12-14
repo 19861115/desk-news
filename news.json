@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-14T02:45:37.803Z",
+  "updatedAt": "2026-12-14T03:00:54.132Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "首相が米到着 G20サミット出席へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606178?source=rss",
+      "pubDate": "2026-12-14T02:53:17.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "Microsoft Azure障害 日本も影響",
+      "link": "https://news.yahoo.co.jp/pickup/6606176?source=rss",
+      "pubDate": "2026-12-14T02:46:25.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ソースネクストの会員情報API、認証なしで3年間外部アクセス可能だった　「パスワード平文流出」の原因公表",
+      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003993/",
+      "pubDate": "2026-12-14T02:34:33.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
+      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+      "pubDate": "2026-12-14T02:31:32.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ASRock、デュアルモードを搭載したウルトラワイド34型湾曲ゲーミング液晶ディスプレイなど3製品",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news050.html",
+      "pubDate": "2026-12-14T02:26:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -58,14 +98,6 @@
       "pubDate": "2026-12-14T01:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 初代iPodの衝撃とiPhone 4の試練、サブスクからAIの時代へ　「音楽の聴き方」で振り返るモバイルの進化",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/12/news001.html",
-      "pubDate": "2026-12-14T01:00:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -74,28 +106,12 @@
       "pubDate": "2026-12-14T00:39:10.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Microsoft Azureで大規模障害、日本にも影響　ソフトウェア更新に起因する可能性",
-      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003989/",
-      "pubDate": "2026-12-14T00:32:39.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "新INFOBAR 誰が予約している?",
       "link": "https://news.yahoo.co.jp/pickup/6606158?source=rss",
       "pubDate": "2026-12-14T00:12:07.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] クラウドの「置き場所」悪くても、5割が引っ越しできず　調査で判明した“移転の壁”",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news028.html",
-      "pubDate": "2026-12-14T00:00:00.000Z"
     },
     {
       "category": "国内",
@@ -152,14 +168,6 @@
       "title": "NY中国人死亡遺族に寄付19億円超",
       "link": "https://news.yahoo.co.jp/pickup/6606134?source=rss",
       "pubDate": "2026-12-13T14:06:37.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "施設葬 新しい葬儀の形として注目",
-      "link": "https://news.yahoo.co.jp/pickup/6606132?source=rss",
-      "pubDate": "2026-12-13T13:57:04.000Z"
     },
     {
       "category": "国際",
@@ -248,14 +256,6 @@
       "title": "情報教育の拡充 人材不足など課題",
       "link": "https://news.yahoo.co.jp/pickup/6606014?source=rss",
       "pubDate": "2026-12-12T12:51:43.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "闘病の子ら メタバースで修学旅行",
-      "link": "https://news.yahoo.co.jp/pickup/6606006?source=rss",
-      "pubDate": "2026-12-12T11:56:55.000Z"
     },
     {
       "category": "デジカメinfo",
