@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T01:15:36.456Z",
+  "updatedAt": "2026-12-14T01:30:45.335Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 国費で育ったAIスタートアップ、海外に買われたら成果はどこへ　支援元のNEDOに聞いた",
+      "link": "https://www.itmedia.co.jp/news/article/2612/11/2000003970/",
+      "pubDate": "2026-12-14T01:25:16.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -16,6 +24,22 @@
       "title": "セルビアで工場爆発 献血に長い列",
       "link": "https://news.yahoo.co.jp/pickup/6606164?source=rss",
       "pubDate": "2026-12-14T01:02:52.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 【ダイソー】220円の「ステレオイヤホン」　ジッパー式で絡まりにくい、マイクやリモコンも搭載",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news036.html",
+      "pubDate": "2026-12-14T01:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 初代iPodの衝撃とiPhone 4の試練、サブスクからAIの時代へ　「音楽の聴き方」で振り返るモバイルの進化",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/12/news001.html",
+      "pubDate": "2026-12-14T01:00:00.000Z"
     },
     {
       "category": "経済",
@@ -50,36 +74,12 @@
       "pubDate": "2026-12-14T00:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] セコム系サーバ証明書が19日に一斉失効、緊急対応が必要に　大学や公的機関に広く影響　NII・JPRS発行分も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003987/",
-      "pubDate": "2026-12-13T23:55:41.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "財源説明「十分でない」8割 ANN",
       "link": "https://news.yahoo.co.jp/pickup/6606156?source=rss",
       "pubDate": "2026-12-13T23:46:58.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] SHIFTが「年収600万円以下」の採用をやめたワケ　年収に「300万円上乗せ」して採用したい人材は",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/14/news015.html",
-      "pubDate": "2026-12-13T23:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 多重下請けはもう必要ない　人月商売をやめたSHIFT、AI駆動開発で「プログラマー不要」と言い切る理由",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/14/news014.html",
-      "pubDate": "2026-12-13T23:30:00.000Z"
     },
     {
       "category": "国内",
