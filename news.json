@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T06:00:53.236Z",
+  "updatedAt": "2026-12-14T06:15:35.355Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "都心12月に9日連続降水 78年ぶり",
+      "link": "https://news.yahoo.co.jp/pickup/6606195?source=rss",
+      "pubDate": "2026-12-14T06:12:56.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -240,14 +248,6 @@
       "title": "ふたご座流星群 14日夜に極大",
       "link": "https://news.yahoo.co.jp/pickup/6606083?source=rss",
       "pubDate": "2026-12-13T06:00:46.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "「120年に1度」咲く花 次々と開花",
-      "link": "https://news.yahoo.co.jp/pickup/6606047?source=rss",
-      "pubDate": "2026-12-12T23:58:07.000Z"
     },
     {
       "category": "デジカメinfo",
