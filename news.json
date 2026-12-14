@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-14T09:15:38.863Z",
+  "updatedAt": "2026-12-14T09:30:48.220Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "おたふくかぜ 27年度に定期接種へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606239?source=rss",
+      "pubDate": "2026-12-14T09:26:24.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "セパレート帰省 変わる家族観",
+      "link": "https://news.yahoo.co.jp/pickup/6606240?source=rss",
+      "pubDate": "2026-12-14T09:21:55.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -24,6 +40,14 @@
       "title": "中国最大級の航空ショー 識者分析",
       "link": "https://news.yahoo.co.jp/pickup/6606229?source=rss",
       "pubDate": "2026-12-14T09:01:52.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] モバイルICOCAの「見せるモバイル定期券」は2027年3月13日から　JR東海エリア向けの「TOICAモデル」でも利用可能",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news076.html",
+      "pubDate": "2026-12-14T09:00:00.000Z"
     },
     {
       "category": "国内",
@@ -72,14 +96,6 @@
       "title": "[ITmedia News] Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？　同社に聞いた",
       "link": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
       "pubDate": "2026-12-14T08:22:37.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "配偶者はゲスト 変わる帰省の形",
-      "link": "https://news.yahoo.co.jp/pickup/6606210?source=rss",
-      "pubDate": "2026-12-14T08:16:47.000Z"
     },
     {
       "category": "国内",
@@ -162,14 +178,6 @@
       "pubDate": "2026-12-14T06:50:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ナカバヤシ、レトロデザインを採用した小型トイカメラ",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news068.html",
-      "pubDate": "2026-12-14T06:31:00.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -210,6 +218,14 @@
       "pubDate": "2026-12-13T12:26:13.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "PetaPixelが選んだ2026年のベスト&amp;ワーストのカメラとレンズ（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2026-10.html",
+      "pubDate": "2026-12-13T10:09:53.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -234,12 +250,36 @@
       "pubDate": "2026-12-13T06:07:12.000Z"
     },
     {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "ふたご座流星群 14日夜に極大",
-      "link": "https://news.yahoo.co.jp/pickup/6606083?source=rss",
-      "pubDate": "2026-12-13T06:00:46.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」はAFは大きく進化したが画質はX-T5とほぼ同じ（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6-15.html",
+      "pubDate": "2026-12-12T16:19:33.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ライカが認証機関に未発表カメラ（M12？）を登録、発表は2027年2月？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/m12-5.html",
+      "pubDate": "2026-12-12T08:00:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ハッセルブラッドが12月17日の新レンズ発表を予告（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1217.html",
+      "pubDate": "2026-12-11T09:13:14.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンが今後数ケ月以内に3機種の新型PowerShotを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/3powershot-1.html",
+      "pubDate": "2026-12-11T07:40:57.000Z"
     }
   ]
 }
