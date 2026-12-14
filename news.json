@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T10:15:37.068Z",
+  "updatedAt": "2026-12-14T10:30:47.303Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "6億円の海自ドローン 訓練中沈没",
+      "link": "https://news.yahoo.co.jp/pickup/6606243?source=rss",
+      "pubDate": "2026-12-14T10:16:17.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -56,14 +64,6 @@
       "title": "[ITmedia Mobile] モバイルICOCAの「見せるモバイル定期券」は2027年3月13日から　JR東海エリア向けの「TOICAモデル」でも利用可能",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news076.html",
       "pubDate": "2026-12-14T09:00:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "バックカントリーで遭難 どう防ぐ",
-      "link": "https://news.yahoo.co.jp/pickup/6606230?source=rss",
-      "pubDate": "2026-12-14T08:56:42.000Z"
     },
     {
       "category": "国際",
