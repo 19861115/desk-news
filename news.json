@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T08:30:46.268Z",
+  "updatedAt": "2026-12-14T08:45:37.179Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "日産 新型スカイラインを先行公開",
+      "link": "https://news.yahoo.co.jp/pickup/6606231?source=rss",
+      "pubDate": "2026-12-14T08:32:01.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -176,14 +184,6 @@
       "title": "Microsoft Azure障害 日本も影響",
       "link": "https://news.yahoo.co.jp/pickup/6606176?source=rss",
       "pubDate": "2026-12-14T02:46:25.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ボーナスに不満で退職 どう防ぐ",
-      "link": "https://news.yahoo.co.jp/pickup/6606167?source=rss",
-      "pubDate": "2026-12-14T01:30:24.000Z"
     },
     {
       "category": "国際",
