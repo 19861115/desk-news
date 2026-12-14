@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-14T23:15:34.849Z",
+  "updatedAt": "2026-12-14T23:30:49.380Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 企業の73％がAIプロジェクトを停止・縮小　「成果不足」以外の理由とは？",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news029.html",
+      "pubDate": "2026-12-14T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 丸亀製麺「年収2000万円の店長」実現できるか？　発表から1年「社員の幸せ→店の繁盛」計画、どこで苦戦？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/15/news014.html",
+      "pubDate": "2026-12-14T23:00:00.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -40,22 +56,6 @@
       "title": "[ITmedia News] 不正アクセスで停止中の「お名前.com」「ConoHa」レンタルサーバ順次再開へ　新環境に復元　データ侵害の有無は調査中",
       "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004026/",
       "pubDate": "2026-12-14T22:08:49.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 「どこが逆風なのか全く分からない」──なぜ、レゾナック社長はAI半導体の“減速“を心配しないのか？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/15/news011.html",
-      "pubDate": "2026-12-14T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 楽天証券の情報漏えいで集団訴訟へ、IT担当役員も被告に",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news069.html",
-      "pubDate": "2026-12-14T22:00:00.000Z"
     },
     {
       "category": "国内",
