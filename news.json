@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T07:45:34.755Z",
+  "updatedAt": "2026-12-14T08:00:54.085Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "ウ大統領G20招待されず 米国と溝",
+      "link": "https://news.yahoo.co.jp/pickup/6606219?source=rss",
+      "pubDate": "2026-12-14T07:46:09.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -69,6 +77,14 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] IIJmioの「Galaxy A25 5G」がMNPで一括4980円　2027年1月4日まで【スマホお得情報】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news051.html",
+      "pubDate": "2026-12-14T06:51:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
       "title": "[ITmedia Mobile] NHK受信料未払い　NHKが愛知のホテル運営元を提訴――「どうしてもご理解いただけなかったため」",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news071.html",
       "pubDate": "2026-12-14T06:50:00.000Z"
@@ -104,14 +120,6 @@
       "title": "[ITmedia PC USER] ハイエンドGPUの排熱対策に――200mmファン2基搭載のPCケース「Torrent 2」シリーズが店頭に",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news057.html",
       "pubDate": "2026-12-14T06:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] マウス、Core Ultra 9＋RTX 5070を搭載したクリエイター向け16型ノート",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news067.html",
-      "pubDate": "2026-12-14T06:26:00.000Z"
     },
     {
       "category": "科学",
@@ -192,14 +200,6 @@
       "title": "米イスラエル 来週にも首脳会談か",
       "link": "https://news.yahoo.co.jp/pickup/6606150?source=rss",
       "pubDate": "2026-12-13T22:51:19.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "NY中国人死亡遺族に寄付19億円超",
-      "link": "https://news.yahoo.co.jp/pickup/6606134?source=rss",
-      "pubDate": "2026-12-13T14:06:37.000Z"
     },
     {
       "category": "科学",
