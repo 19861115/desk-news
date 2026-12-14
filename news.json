@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-14T02:00:57.679Z",
+  "updatedAt": "2026-12-14T02:15:35.021Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "捨てられる食材 ビールに次々変身",
+      "link": "https://news.yahoo.co.jp/pickup/6606170?source=rss",
+      "pubDate": "2026-12-14T02:13:06.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "企業が選ぶ今年の漢字 1位「変」",
+      "link": "https://news.yahoo.co.jp/pickup/6606169?source=rss",
+      "pubDate": "2026-12-14T01:59:40.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -154,14 +170,6 @@
       "pubDate": "2026-12-13T13:55:08.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "利上げ公算大 住宅ローン負担は",
-      "link": "https://news.yahoo.co.jp/pickup/6606127?source=rss",
-      "pubDate": "2026-12-13T13:22:23.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -184,14 +192,6 @@
       "title": "Agoda CCOが語る生成AIの戦略",
       "link": "https://news.yahoo.co.jp/pickup/6606105?source=rss",
       "pubDate": "2026-12-13T09:44:49.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "香港ファンド 永守重信氏らを提訴",
-      "link": "https://news.yahoo.co.jp/pickup/6606101?source=rss",
-      "pubDate": "2026-12-13T08:48:15.000Z"
     },
     {
       "category": "科学",
