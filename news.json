@@ -1,13 +1,21 @@
 {
-  "updatedAt": "2026-12-14T01:00:53.935Z",
+  "updatedAt": "2026-12-14T01:15:36.456Z",
   "items": [
     {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
-      "title": "「ボーナス後退職」会社どう防ぐ",
-      "link": "https://news.yahoo.co.jp/pickup/6606162?source=rss",
-      "pubDate": "2026-12-14T00:52:13.000Z"
+      "title": "ボーナス受け取って退職 どう防ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6606165?source=rss",
+      "pubDate": "2026-12-14T01:04:58.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "セルビアで工場爆発 献血に長い列",
+      "link": "https://news.yahoo.co.jp/pickup/6606164?source=rss",
+      "pubDate": "2026-12-14T01:02:52.000Z"
     },
     {
       "category": "経済",
@@ -152,14 +160,6 @@
       "title": "利上げ公算大 住宅ローン負担は",
       "link": "https://news.yahoo.co.jp/pickup/6606127?source=rss",
       "pubDate": "2026-12-13T13:22:23.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "印で脱走のトラ捕獲 ゾウ2頭投入",
-      "link": "https://news.yahoo.co.jp/pickup/6606126?source=rss",
-      "pubDate": "2026-12-13T13:15:42.000Z"
     },
     {
       "category": "科学",
