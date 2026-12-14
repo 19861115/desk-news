@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:45:39.974Z",
+  "updatedAt": "2026-12-14T10:00:55.815Z",
   "items": [
     {
       "category": "国内",
@@ -8,6 +8,14 @@
       "title": "なぜ「今年の漢字」の5位に「旺」",
       "link": "https://news.yahoo.co.jp/pickup/6606241?source=rss",
       "pubDate": "2026-12-14T09:37:33.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Google Storeで「ホリデーセール」開催　Pixel 11 ProシリーズやPixel Watch 5などが対象",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news078.html",
+      "pubDate": "2026-12-14T09:32:00.000Z"
     },
     {
       "category": "科学",
@@ -138,6 +146,14 @@
       "pubDate": "2026-12-14T07:34:30.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] CIOのGaN急速充電器やシリコンケーブルが最大50％オフ　12月15日から「Amazon クリスマスセール」開催",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news074.html",
+      "pubDate": "2026-12-14T07:33:00.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -160,22 +176,6 @@
       "title": "[ITmedia Mobile] ヨドバシカメラに不正アクセス、顧客のメールアドレス約1043万件が流出　外部連携システムが標的に",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news073.html",
       "pubDate": "2026-12-14T07:13:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] IIJmioの「Galaxy A25 5G」がMNPで一括4980円　2027年1月4日まで【スマホお得情報】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news051.html",
-      "pubDate": "2026-12-14T06:51:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] NHK受信料未払い　NHKが愛知のホテル運営元を提訴――「どうしてもご理解いただけなかったため」",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/14/news071.html",
-      "pubDate": "2026-12-14T06:50:00.000Z"
     },
     {
       "category": "科学",
