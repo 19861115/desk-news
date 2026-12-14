@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T10:45:36.011Z",
+  "updatedAt": "2026-12-14T11:00:59.933Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "消費減税の財源 確保可能と財務相",
+      "link": "https://news.yahoo.co.jp/pickup/6606247?source=rss",
+      "pubDate": "2026-12-14T10:58:10.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -120,14 +128,6 @@
       "title": "子どもに付き添い入院 過酷な実態",
       "link": "https://news.yahoo.co.jp/pickup/6606222?source=rss",
       "pubDate": "2026-12-14T08:12:44.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "特別防衛監察を実施へ 防衛相表明",
-      "link": "https://news.yahoo.co.jp/pickup/6606225?source=rss",
-      "pubDate": "2026-12-14T08:08:27.000Z"
     },
     {
       "category": "国際",
