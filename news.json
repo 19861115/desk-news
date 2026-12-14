@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:15:36.837Z",
+  "updatedAt": "2026-12-14T00:30:47.573Z",
   "items": [
     {
       "category": "経済",
@@ -21,7 +21,15 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] セコム系サーバ証明書、19日に一斉失効へ　大学や公的機関に影響……NIIやJPRS発行分も　緊急対応が必要に",
+      "title": "[ITmedia エンタープライズ] クラウドの「置き場所」悪くても、5割が引っ越しできず　調査で判明した“移転の壁”",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news028.html",
+      "pubDate": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] セコム系サーバ証明書が19日に一斉失効、緊急対応が必要に　大学や公的機関に広く影響　NII・JPRS発行分も",
       "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003987/",
       "pubDate": "2026-12-13T23:55:41.000Z"
     },
@@ -63,14 +71,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エグゼクティブ] 第4回：現場主導の適応エンジン――チェンジエージェントの特定・権限設計・ネットワーク組織論",
       "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/14/2000003956/",
-      "pubDate": "2026-12-13T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 「SCS評価制度」の★取得、“障壁第1位“は？　IT担当者1017人が回答",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news025.html",
       "pubDate": "2026-12-13T23:00:00.000Z"
     },
     {
