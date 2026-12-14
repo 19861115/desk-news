@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-14T08:15:34.665Z",
+  "updatedAt": "2026-12-14T08:30:46.268Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "カナダのマーティン元首相が死去",
+      "link": "https://news.yahoo.co.jp/pickup/6606228?source=rss",
+      "pubDate": "2026-12-14T08:24:34.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Wantedly不正アクセス、勤務先・役職6156件など流出──名刺管理アプリの情報は？　同社に聞いた",
+      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000004016/",
+      "pubDate": "2026-12-14T08:22:37.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "配偶者はゲスト 変わる帰省の形",
+      "link": "https://news.yahoo.co.jp/pickup/6606210?source=rss",
+      "pubDate": "2026-12-14T08:16:47.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -106,28 +130,12 @@
       "pubDate": "2026-12-14T06:45:09.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "出産費用の負担軽減 医師側の懸念",
-      "link": "https://news.yahoo.co.jp/pickup/6606206?source=rss",
-      "pubDate": "2026-12-14T06:43:45.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia PC USER] ナカバヤシ、レトロデザインを採用した小型トイカメラ",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news068.html",
       "pubDate": "2026-12-14T06:31:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ハイエンドGPUの排熱対策に――200mmファン2基搭載のPCケース「Torrent 2」シリーズが店頭に",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news057.html",
-      "pubDate": "2026-12-14T06:30:00.000Z"
     },
     {
       "category": "科学",
@@ -192,14 +200,6 @@
       "title": "新INFOBAR 誰が予約している?",
       "link": "https://news.yahoo.co.jp/pickup/6606158?source=rss",
       "pubDate": "2026-12-14T00:12:07.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米イスラエル 来週にも首脳会談か",
-      "link": "https://news.yahoo.co.jp/pickup/6606150?source=rss",
-      "pubDate": "2026-12-13T22:51:19.000Z"
     },
     {
       "category": "科学",
