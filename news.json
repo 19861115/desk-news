@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-14T07:30:50.792Z",
+  "updatedAt": "2026-12-14T07:45:34.755Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "ヨドバシ 顧客メアド1043万件流出",
+      "link": "https://news.yahoo.co.jp/pickup/6606218?source=rss",
+      "pubDate": "2026-12-14T07:40:51.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "今年の漢字は「嵐」あなたの1字は",
+      "link": "https://news.yahoo.co.jp/pickup/6606214?source=rss",
+      "pubDate": "2026-12-14T07:34:30.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "中国北西部でM5.8地震 61人死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6606215?source=rss",
+      "pubDate": "2026-12-14T07:34:30.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "賃金伸びない日本 労使交渉の現状",
+      "link": "https://news.yahoo.co.jp/pickup/6606217?source=rss",
+      "pubDate": "2026-12-14T07:30:01.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -74,14 +106,6 @@
       "pubDate": "2026-12-14T06:30:00.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "スト少ない? 日本の賃金伸びぬ訳",
-      "link": "https://news.yahoo.co.jp/pickup/6606186?source=rss",
-      "pubDate": "2026-12-14T06:26:50.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -98,14 +122,6 @@
       "pubDate": "2026-12-14T06:12:56.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "Meta インスタやMuseなど障害か",
-      "link": "https://news.yahoo.co.jp/pickup/6606199?source=rss",
-      "pubDate": "2026-12-14T05:50:35.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -120,22 +136,6 @@
       "title": "消費減税法案 参院で可決・成立",
       "link": "https://news.yahoo.co.jp/pickup/6606197?source=rss",
       "pubDate": "2026-12-14T05:17:39.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "今年の漢字は「嵐」",
-      "link": "https://news.yahoo.co.jp/pickup/6606196?source=rss",
-      "pubDate": "2026-12-14T05:08:14.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "中国北西部でM5.8地震 39人死亡",
-      "link": "https://news.yahoo.co.jp/pickup/6606193?source=rss",
-      "pubDate": "2026-12-14T04:39:41.000Z"
     },
     {
       "category": "国際",
@@ -210,6 +210,14 @@
       "pubDate": "2026-12-13T12:26:13.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "PetaPixelが選んだ2026年のベスト&amp;ワーストのカメラとレンズ（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2026-10.html",
+      "pubDate": "2026-12-13T10:09:53.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -240,6 +248,38 @@
       "title": "ふたご座流星群 14日夜に極大",
       "link": "https://news.yahoo.co.jp/pickup/6606083?source=rss",
       "pubDate": "2026-12-13T06:00:46.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」はAFは大きく進化したが画質はX-T5とほぼ同じ（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6-15.html",
+      "pubDate": "2026-12-12T16:19:33.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ライカが認証機関に未発表カメラ（M12？）を登録、発表は2027年2月？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/m12-5.html",
+      "pubDate": "2026-12-12T08:00:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ハッセルブラッドが12月17日の新レンズ発表を予告（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1217.html",
+      "pubDate": "2026-12-11T09:13:14.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンが今後数ケ月以内に3機種の新型PowerShotを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/3powershot-1.html",
+      "pubDate": "2026-12-11T07:40:57.000Z"
     }
   ]
 }
