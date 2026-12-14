@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T06:30:48.279Z",
+  "updatedAt": "2026-12-14T06:45:39.736Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "出産費用の負担軽減 医師側の懸念",
+      "link": "https://news.yahoo.co.jp/pickup/6606206?source=rss",
+      "pubDate": "2026-12-14T06:43:45.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -176,14 +184,6 @@
       "title": "新INFOBAR 誰が予約している?",
       "link": "https://news.yahoo.co.jp/pickup/6606158?source=rss",
       "pubDate": "2026-12-14T00:12:07.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "財源説明「十分でない」8割 ANN",
-      "link": "https://news.yahoo.co.jp/pickup/6606156?source=rss",
-      "pubDate": "2026-12-13T23:46:58.000Z"
     },
     {
       "category": "国際",
