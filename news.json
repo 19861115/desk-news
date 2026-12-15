@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-15T06:45:38.030Z",
+  "updatedAt": "2026-12-15T07:00:57.386Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "日米中首脳が貿易巡り応酬 G20",
+      "link": "https://news.yahoo.co.jp/pickup/6606329?source=rss",
+      "pubDate": "2026-12-15T06:56:24.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 東京モノレール、QR乗車券を2027年3月13日に開始　モバイルチケットも自動改札機の直接通過に対応",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news075.html",
+      "pubDate": "2026-12-15T06:45:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "トキエア 民事再生法の適用申請",
       "link": "https://news.yahoo.co.jp/pickup/6606327?source=rss",
       "pubDate": "2026-12-15T06:32:33.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] コンテック、リアルタイム制御向けの独自チューニングを採用した産業用PCを発売",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/15/news074.html",
+      "pubDate": "2026-12-15T06:26:00.000Z"
     },
     {
       "category": "経済",
@@ -24,6 +48,14 @@
       "title": "自民総裁選 投票18歳〜に変更方針",
       "link": "https://news.yahoo.co.jp/pickup/6606324?source=rss",
       "pubDate": "2026-12-15T06:18:56.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] ドラッグストア「セイムス」、アプリ会員を2022年の「60万→320万人」まで増やせたワケ　何を変えた？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/14/news077.html",
+      "pubDate": "2026-12-15T06:15:00.000Z"
     },
     {
       "category": "経済",
@@ -66,36 +98,12 @@
       "pubDate": "2026-12-15T05:53:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] レノボ、Ryzen AI Max＋を搭載した超小型AIデスクトップPC",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/15/news068.html",
-      "pubDate": "2026-12-15T05:33:00.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "中国の地震「建物が一瞬で倒壊」",
       "link": "https://news.yahoo.co.jp/pickup/6606318?source=rss",
       "pubDate": "2026-12-15T04:51:26.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 血圧測定できるスマートウォッチ「HUAWEI WATCH D3」登場　薄型軽量化し、運動前後の測定にも対応",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news064.html",
-      "pubDate": "2026-12-15T04:15:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] Gloture、カチカチ押せるキースイッチ付きの小型トイカメラ",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/15/news063.html",
-      "pubDate": "2026-12-15T04:00:00.000Z"
     },
     {
       "category": "国際",
@@ -128,14 +136,6 @@
       "title": "大地震時に子どもだけ どう命守る",
       "link": "https://news.yahoo.co.jp/pickup/6606301?source=rss",
       "pubDate": "2026-12-15T02:15:22.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "情報共有 文民統制に課題と防衛相",
-      "link": "https://news.yahoo.co.jp/pickup/6606297?source=rss",
-      "pubDate": "2026-12-15T01:58:39.000Z"
     },
     {
       "category": "科学",
