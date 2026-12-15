@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-15T08:30:46.947Z",
+  "updatedAt": "2026-12-15T08:45:37.508Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "画像流出 パーク24社長が引責辞任",
+      "link": "https://news.yahoo.co.jp/pickup/6606340?source=rss",
+      "pubDate": "2026-12-15T08:33:25.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -96,14 +104,6 @@
       "title": "自民総裁選 投票18歳〜に変更方針",
       "link": "https://news.yahoo.co.jp/pickup/6606324?source=rss",
       "pubDate": "2026-12-15T06:18:56.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "人手不足倒産 退職止められぬ中小",
-      "link": "https://news.yahoo.co.jp/pickup/6606325?source=rss",
-      "pubDate": "2026-12-15T06:14:08.000Z"
     },
     {
       "category": "国内",
