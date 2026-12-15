@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-15T02:45:38.888Z",
+  "updatedAt": "2026-12-15T03:00:59.892Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "「未就学児のいじめ」現実と課題",
+      "link": "https://news.yahoo.co.jp/pickup/6606308?source=rss",
+      "pubDate": "2026-12-15T02:55:31.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "売れる「トイレ個室広告」出稿増",
+      "link": "https://news.yahoo.co.jp/pickup/6606313?source=rss",
+      "pubDate": "2026-12-15T02:54:30.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] XPPen、19型液晶ペンタブレット「Artist Pro 19」にタッチ機能対応モデルが追加",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/15/news062.html",
+      "pubDate": "2026-12-15T02:51:00.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "イタリア産生ハム 輸入条件で合意",
+      "link": "https://news.yahoo.co.jp/pickup/6606312?source=rss",
+      "pubDate": "2026-12-15T02:49:40.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -90,14 +122,6 @@
       "pubDate": "2026-12-15T00:28:27.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「iOS 27.3」配信開始　「Siri AI」で写真やメールを最大1000件一括操作可能に　SafariやiPhone Duoの新機能も",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news055.html",
-      "pubDate": "2026-12-15T00:07:00.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -120,14 +144,6 @@
       "title": "新潟のトキエア 民事再生法申請へ",
       "link": "https://news.yahoo.co.jp/pickup/6606279?source=rss",
       "pubDate": "2026-12-14T22:34:27.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "3尉死亡の私的訓練 別隊員も負傷",
-      "link": "https://news.yahoo.co.jp/pickup/6606275?source=rss",
-      "pubDate": "2026-12-14T21:51:52.000Z"
     },
     {
       "category": "国際",
@@ -170,22 +186,6 @@
       "pubDate": "2026-12-14T12:53:22.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "「賃上げ促進税制」廃止見送りへ",
-      "link": "https://news.yahoo.co.jp/pickup/6606255?source=rss",
-      "pubDate": "2026-12-14T12:18:56.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "タマホームに報告徴求命令 金融庁",
-      "link": "https://news.yahoo.co.jp/pickup/6606254?source=rss",
-      "pubDate": "2026-12-14T12:14:06.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -218,6 +218,14 @@
       "pubDate": "2026-12-14T08:49:35.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "DPReviewプロダクト･オブ･ザ・イヤー2026は「シグマ50-120mm F2.8 DC OS」が受賞（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/dpreview202650-120mm-f28-dc-os.html",
+      "pubDate": "2026-12-14T08:26:34.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -240,6 +248,38 @@
       "title": "硤合さん帰国「大変ハッピー」",
       "link": "https://news.yahoo.co.jp/pickup/6606180?source=rss",
       "pubDate": "2026-12-14T03:09:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "PetaPixelが選んだ2026年のベスト&amp;ワーストのカメラとレンズ（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2026-10.html",
+      "pubDate": "2026-12-13T10:09:53.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」はAFは大きく進化したが画質はX-T5とほぼ同じ（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6-15.html",
+      "pubDate": "2026-12-12T16:19:33.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ライカが認証機関に未発表カメラ（M12？）を登録、発表は2027年2月？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/m12-5.html",
+      "pubDate": "2026-12-12T08:00:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ハッセルブラッドが12月17日の新レンズ発表を予告（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1217.html",
+      "pubDate": "2026-12-11T09:13:14.000Z"
     }
   ]
 }
