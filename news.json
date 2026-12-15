@@ -1,13 +1,37 @@
 {
-  "updatedAt": "2026-12-15T08:45:37.508Z",
+  "updatedAt": "2026-12-15T09:01:01.957Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "コーセー 顧客3千人の顔写真流出",
+      "link": "https://news.yahoo.co.jp/pickup/6606344?source=rss",
+      "pubDate": "2026-12-15T08:48:50.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
-      "title": "画像流出 パーク24社長が引責辞任",
-      "link": "https://news.yahoo.co.jp/pickup/6606340?source=rss",
-      "pubDate": "2026-12-15T08:33:25.000Z"
+      "title": "ルネサス SHARP亀山第2工場買収",
+      "link": "https://news.yahoo.co.jp/pickup/6606338?source=rss",
+      "pubDate": "2026-12-15T08:45:50.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "免許画像流出 パーク24社長が辞任",
+      "link": "https://news.yahoo.co.jp/pickup/6606343?source=rss",
+      "pubDate": "2026-12-15T08:44:23.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 個人情報漏えいの「タイムズカー」、再発防止策を発表　2027年2月に専用相談窓口を設置、実害補償も表明",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news084.html",
+      "pubDate": "2026-12-15T08:39:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -16,6 +40,14 @@
       "title": "[ITmedia PC USER] 周囲の雑音を抑えて声を届ける　折りたためる通話用ヘッドセット「HP Poly Focus 625 Fold」を試す",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/15/news066.html",
       "pubDate": "2026-12-15T08:25:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 【ITmedia Mobile25周年祝辞】Xiaomi Japan：日本参入前の“フライング取材”から始まった異例づくしの展開とスピード感",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news083.html",
+      "pubDate": "2026-12-15T08:23:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -58,14 +90,6 @@
       "pubDate": "2026-12-15T07:14:41.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Apple、進化した「Siri AIで試すべき10のこと」を公開　メール一括整理や視覚検索に対応",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news078.html",
-      "pubDate": "2026-12-15T07:03:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -74,28 +98,12 @@
       "pubDate": "2026-12-15T06:56:24.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 東京モノレール、QR乗車券を2027年3月13日に開始　モバイルチケットも自動改札機の直接通過に対応",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news075.html",
-      "pubDate": "2026-12-15T06:45:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "トキエア 民事再生法の適用申請",
       "link": "https://news.yahoo.co.jp/pickup/6606327?source=rss",
       "pubDate": "2026-12-15T06:32:33.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "JAL 2歳から座席購入が必要に",
-      "link": "https://news.yahoo.co.jp/pickup/6606326?source=rss",
-      "pubDate": "2026-12-15T06:19:25.000Z"
     },
     {
       "category": "国内",
@@ -218,22 +226,6 @@
       "pubDate": "2026-12-14T09:26:24.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "DPReviewプロダクト･オブ･ザ・イヤー2026は「シグマ50-120mm F2.8 DC OS」が受賞（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/dpreview202650-120mm-f28-dc-os.html",
-      "pubDate": "2026-12-14T08:26:34.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "ヨドバシ 顧客メアド1043万件流出",
-      "link": "https://news.yahoo.co.jp/pickup/6606218?source=rss",
-      "pubDate": "2026-12-14T07:40:51.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -248,38 +240,6 @@
       "title": "硤合さん帰国「大変ハッピー」",
       "link": "https://news.yahoo.co.jp/pickup/6606180?source=rss",
       "pubDate": "2026-12-14T03:09:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "PetaPixelが選んだ2026年のベスト&amp;ワーストのカメラとレンズ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-10.html",
-      "pubDate": "2026-12-13T10:09:53.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」はAFは大きく進化したが画質はX-T5とほぼ同じ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-15.html",
-      "pubDate": "2026-12-12T16:19:33.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ライカが認証機関に未発表カメラ（M12？）を登録、発表は2027年2月？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/m12-5.html",
-      "pubDate": "2026-12-12T08:00:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ハッセルブラッドが12月17日の新レンズ発表を予告（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1217.html",
-      "pubDate": "2026-12-11T09:13:14.000Z"
     }
   ]
 }
