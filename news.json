@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-15T04:15:36.184Z",
+  "updatedAt": "2026-12-15T04:30:44.763Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 血圧測定できるスマートウォッチ「HUAWEI WATCH D3」登場　薄型軽量化し、運動前後の測定にも対応",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news064.html",
+      "pubDate": "2026-12-15T04:15:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] Gloture、カチカチ押せるキースイッチ付きの小型トイカメラ",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/15/news063.html",
+      "pubDate": "2026-12-15T04:00:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -34,14 +50,6 @@
       "pubDate": "2026-12-15T03:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] Windows Server 2016、1月13日でサポート終了　有償延長の対象外となるエディションは？",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news035.html",
-      "pubDate": "2026-12-15T03:00:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -56,14 +64,6 @@
       "title": "売れる「トイレ個室広告」出稿増",
       "link": "https://news.yahoo.co.jp/pickup/6606313?source=rss",
       "pubDate": "2026-12-15T02:54:30.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] XPPen、19型液晶ペンタブレット「Artist Pro 19」にタッチ機能対応モデルを追加",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/15/news062.html",
-      "pubDate": "2026-12-15T02:51:00.000Z"
     },
     {
       "category": "経済",
