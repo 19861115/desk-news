@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-14T23:45:40.355Z",
+  "updatedAt": "2026-12-15T00:01:02.235Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ANA会員サービス再開、初回はキャッシュクリア必要　不正アクセス検知で12日から停止",
+      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004028/",
+      "pubDate": "2026-12-14T23:54:35.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -48,14 +56,6 @@
       "title": "[ITmedia News] OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
       "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
       "pubDate": "2026-12-14T22:25:53.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 不正アクセスで停止中の「お名前.com」「ConoHa」レンタルサーバ順次再開へ　新環境に復元　データ侵害の有無は調査中",
-      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004026/",
-      "pubDate": "2026-12-14T22:08:49.000Z"
     },
     {
       "category": "国内",
