@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-15T05:45:35.410Z",
+  "updatedAt": "2026-12-15T06:00:54.723Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] レノボ、Ryzen AI Max＋を搭載した超小型AIデスクトップPC",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/15/news068.html",
+      "pubDate": "2026-12-15T05:33:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -47,14 +55,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] 1Passwordに不正アクセス　18年使う筆者が「乗り換えない」理由と、本当に怖い点",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news004.html",
-      "pubDate": "2026-12-15T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] タブレットに駆逐されなかったノートPC、今度こそ“AI”に役割を奪われるのか？――「慣れ」と「互換性」から解くPCの未来",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/15/news059.html",
       "pubDate": "2026-12-15T03:00:00.000Z"
     },
     {
