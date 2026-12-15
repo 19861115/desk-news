@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-15T06:00:54.723Z",
+  "updatedAt": "2026-12-15T06:15:38.363Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "人手不足倒産 退職止められぬ中小",
+      "link": "https://news.yahoo.co.jp/pickup/6606325?source=rss",
+      "pubDate": "2026-12-15T06:14:08.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "海外同性婚の有効判断 市即時抗告",
+      "link": "https://news.yahoo.co.jp/pickup/6606322?source=rss",
+      "pubDate": "2026-12-15T06:10:16.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "年賀状出さない企業約7割 調査",
+      "link": "https://news.yahoo.co.jp/pickup/6606323?source=rss",
+      "pubDate": "2026-12-15T06:00:02.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -85,14 +109,6 @@
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
-      "title": "「陰謀系」起用 政府広報の問題点",
-      "link": "https://news.yahoo.co.jp/pickup/6606309?source=rss",
-      "pubDate": "2026-12-15T02:40:17.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
       "title": "大地震時に子どもだけ どう命守る",
       "link": "https://news.yahoo.co.jp/pickup/6606301?source=rss",
       "pubDate": "2026-12-15T02:15:22.000Z"
@@ -122,14 +138,6 @@
       "pubDate": "2026-12-15T00:40:54.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "年賀状引き受け12/20から 注意を",
-      "link": "https://news.yahoo.co.jp/pickup/6606292?source=rss",
-      "pubDate": "2026-12-15T00:32:28.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -152,14 +160,6 @@
       "title": "ハッカー協力者拘束 日本警察貢献",
       "link": "https://news.yahoo.co.jp/pickup/6606281?source=rss",
       "pubDate": "2026-12-14T22:58:15.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "新潟のトキエア 民事再生法申請へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606279?source=rss",
-      "pubDate": "2026-12-14T22:34:27.000Z"
     },
     {
       "category": "国際",
@@ -218,14 +218,6 @@
       "pubDate": "2026-12-14T09:26:24.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "DPReviewプロダクト･オブ･ザ・イヤー2026は「シグマ50-120mm F2.8 DC OS」が受賞（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/dpreview202650-120mm-f28-dc-os.html",
-      "pubDate": "2026-12-14T08:26:34.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -248,38 +240,6 @@
       "title": "硤合さん帰国「大変ハッピー」",
       "link": "https://news.yahoo.co.jp/pickup/6606180?source=rss",
       "pubDate": "2026-12-14T03:09:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "PetaPixelが選んだ2026年のベスト&amp;ワーストのカメラとレンズ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-10.html",
-      "pubDate": "2026-12-13T10:09:53.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」はAFは大きく進化したが画質はX-T5とほぼ同じ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-15.html",
-      "pubDate": "2026-12-12T16:19:33.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ライカが認証機関に未発表カメラ（M12？）を登録、発表は2027年2月？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/m12-5.html",
-      "pubDate": "2026-12-12T08:00:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ハッセルブラッドが12月17日の新レンズ発表を予告（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1217.html",
-      "pubDate": "2026-12-11T09:13:14.000Z"
     }
   ]
 }
