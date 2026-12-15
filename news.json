@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-15T11:15:39.110Z",
+  "updatedAt": "2026-12-15T11:30:45.956Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "都心寒く感じても暖冬傾向 背景",
+      "link": "https://news.yahoo.co.jp/pickup/6606358?source=rss",
+      "pubDate": "2026-12-15T11:23:02.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "注文できないピザ表示 ドミノ謝罪",
+      "link": "https://news.yahoo.co.jp/pickup/6606357?source=rss",
+      "pubDate": "2026-12-15T11:21:59.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "減税巡る外食支援策に難 識者指摘",
+      "link": "https://news.yahoo.co.jp/pickup/6606359?source=rss",
+      "pubDate": "2026-12-15T11:16:39.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -42,14 +66,6 @@
       "pubDate": "2026-12-15T09:10:00.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "消費減税 政府の外食支援策の課題",
-      "link": "https://news.yahoo.co.jp/pickup/6606342?source=rss",
-      "pubDate": "2026-12-15T09:05:07.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -72,14 +88,6 @@
       "title": "コーセー 顧客3千人の顔写真流出",
       "link": "https://news.yahoo.co.jp/pickup/6606344?source=rss",
       "pubDate": "2026-12-15T08:48:50.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ルネサス SHARP亀山第2工場買収",
-      "link": "https://news.yahoo.co.jp/pickup/6606338?source=rss",
-      "pubDate": "2026-12-15T08:45:50.000Z"
     },
     {
       "category": "経済",
@@ -256,14 +264,6 @@
       "title": "都心12月に9日連続降水 78年ぶり",
       "link": "https://news.yahoo.co.jp/pickup/6606195?source=rss",
       "pubDate": "2026-12-14T06:12:56.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "硤合さん帰国「大変ハッピー」",
-      "link": "https://news.yahoo.co.jp/pickup/6606180?source=rss",
-      "pubDate": "2026-12-14T03:09:50.000Z"
     },
     {
       "category": "デジカメinfo",
