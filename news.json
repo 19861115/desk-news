@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-15T00:30:47.101Z",
+  "updatedAt": "2026-12-15T00:45:37.399Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "月に休み「ほぼない」若手首長4割",
+      "link": "https://news.yahoo.co.jp/pickup/6606289?source=rss",
+      "pubDate": "2026-12-15T00:40:54.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "年賀状引き受け12/20から 注意を",
+      "link": "https://news.yahoo.co.jp/pickup/6606292?source=rss",
+      "pubDate": "2026-12-15T00:32:28.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -16,14 +32,6 @@
       "title": "[ITmedia Mobile] 「iOS 27.3」配信開始　「Siri AI」で写真やメールを最大1000件一括操作可能に　脆弱性137件も修正",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news055.html",
       "pubDate": "2026-12-15T00:07:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "年賀状引受日 カレンダー表記注意",
-      "link": "https://news.yahoo.co.jp/pickup/6606287?source=rss",
-      "pubDate": "2026-12-15T00:06:35.000Z"
     },
     {
       "category": "国際",
@@ -184,14 +192,6 @@
       "title": "NY中国人死亡 全米で抗議活動",
       "link": "https://news.yahoo.co.jp/pickup/6606250?source=rss",
       "pubDate": "2026-12-14T11:36:06.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "6億円の海自ドローン 訓練中沈没",
-      "link": "https://news.yahoo.co.jp/pickup/6606243?source=rss",
-      "pubDate": "2026-12-14T10:16:17.000Z"
     },
     {
       "category": "科学",
