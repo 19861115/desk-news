@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-15T06:30:48.285Z",
+  "updatedAt": "2026-12-15T06:45:38.030Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "トキエア 民事再生法の適用申請",
+      "link": "https://news.yahoo.co.jp/pickup/6606327?source=rss",
+      "pubDate": "2026-12-15T06:32:33.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -112,14 +120,6 @@
       "title": "売れる「トイレ個室広告」出稿増",
       "link": "https://news.yahoo.co.jp/pickup/6606313?source=rss",
       "pubDate": "2026-12-15T02:54:30.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "イタリア産生ハム 輸入条件で合意",
-      "link": "https://news.yahoo.co.jp/pickup/6606312?source=rss",
-      "pubDate": "2026-12-15T02:49:40.000Z"
     },
     {
       "category": "国内",
