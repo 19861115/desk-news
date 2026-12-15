@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-15T09:45:37.845Z",
+  "updatedAt": "2026-12-15T10:00:56.823Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "蓮池透さん死去 蓮池薫さんの兄",
+      "link": "https://news.yahoo.co.jp/pickup/6606352?source=rss",
+      "pubDate": "2026-12-15T09:54:30.000Z"
+    },
     {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
@@ -32,6 +40,14 @@
       "title": "[ITmedia Mobile] Suica・PASMOの改札処理をサーバへ移行　通信障害時でも「タッチ＆ゴー」は維持、後日精算に対応",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news086.html",
       "pubDate": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 議事録を作成して要約できるAIノート「AISPEECH AINOTE A2」登場　AmiVoice APIで専門用語も認識",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news085.html",
+      "pubDate": "2026-12-15T08:49:00.000Z"
     },
     {
       "category": "IT",
@@ -72,14 +88,6 @@
       "title": "[ITmedia PC USER] 周囲の雑音を抑えて声を届ける　折りたためる通話用ヘッドセット「HP Poly Focus 625 Fold」を試す",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/15/news066.html",
       "pubDate": "2026-12-15T08:25:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 【ITmedia Mobile25周年祝辞】Xiaomi Japan：日本参入前の“フライング取材”から始まった異例づくしの展開とスピード感",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news083.html",
-      "pubDate": "2026-12-15T08:23:00.000Z"
     },
     {
       "category": "経済",
@@ -136,14 +144,6 @@
       "title": "自民総裁選 投票18歳〜に変更方針",
       "link": "https://news.yahoo.co.jp/pickup/6606324?source=rss",
       "pubDate": "2026-12-15T06:18:56.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "海外同性婚の有効判断 市即時抗告",
-      "link": "https://news.yahoo.co.jp/pickup/6606322?source=rss",
-      "pubDate": "2026-12-15T06:10:16.000Z"
     },
     {
       "category": "国際",
