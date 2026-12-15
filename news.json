@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-15T00:15:36.861Z",
+  "updatedAt": "2026-12-15T00:30:47.101Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "鳥インフル防げるか ダチョウ研究",
+      "link": "https://news.yahoo.co.jp/pickup/6606291?source=rss",
+      "pubDate": "2026-12-15T00:28:27.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「iOS 27.3」配信開始　「Siri AI」で写真やメールを最大1000件一括操作可能に　脆弱性137件も修正",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news055.html",
+      "pubDate": "2026-12-15T00:07:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -64,14 +80,6 @@
       "title": "[ITmedia ビジネスオンライン] AIばかり使っていたら「将来“詰む“かも……」　若手の不安、あながち間違っていないこれだけの理由",
       "link": "https://www.itmedia.co.jp/business/articles/2612/15/news006.html",
       "pubDate": "2026-12-14T22:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
-      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
-      "pubDate": "2026-12-14T22:25:53.000Z"
     },
     {
       "category": "国内",
@@ -240,14 +248,6 @@
       "title": "硤合さん帰国「大変ハッピー」",
       "link": "https://news.yahoo.co.jp/pickup/6606180?source=rss",
       "pubDate": "2026-12-14T03:09:50.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "モーニングサージ 血圧上昇に注意",
-      "link": "https://news.yahoo.co.jp/pickup/6606121?source=rss",
-      "pubDate": "2026-12-13T12:26:13.000Z"
     },
     {
       "category": "デジカメinfo",
