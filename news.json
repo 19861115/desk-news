@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-15T08:00:56.221Z",
+  "updatedAt": "2026-12-15T08:15:39.062Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "円相場が下落 一時1ドル162円台",
+      "link": "https://news.yahoo.co.jp/pickup/6606334?source=rss",
+      "pubDate": "2026-12-15T07:59:15.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -104,14 +112,6 @@
       "title": "海外同性婚の有効判断 市即時抗告",
       "link": "https://news.yahoo.co.jp/pickup/6606322?source=rss",
       "pubDate": "2026-12-15T06:10:16.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "年賀状出さない企業約7割 調査",
-      "link": "https://news.yahoo.co.jp/pickup/6606323?source=rss",
-      "pubDate": "2026-12-15T06:00:02.000Z"
     },
     {
       "category": "国際",
