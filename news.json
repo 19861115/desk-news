@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-15T04:45:38.158Z",
+  "updatedAt": "2026-12-15T05:01:05.561Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "中国の地震「建物が一瞬で倒壊」",
+      "link": "https://news.yahoo.co.jp/pickup/6606318?source=rss",
+      "pubDate": "2026-12-15T04:51:26.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -208,14 +216,6 @@
       "title": "おたふくかぜ 27年度に定期接種へ",
       "link": "https://news.yahoo.co.jp/pickup/6606239?source=rss",
       "pubDate": "2026-12-14T09:26:24.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "中国最大級の航空ショー 識者分析",
-      "link": "https://news.yahoo.co.jp/pickup/6606229?source=rss",
-      "pubDate": "2026-12-14T09:01:52.000Z"
     },
     {
       "category": "IT",
