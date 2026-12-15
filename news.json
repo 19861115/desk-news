@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-15T06:15:38.363Z",
+  "updatedAt": "2026-12-15T06:30:48.285Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "JAL 2歳から座席購入が必要に",
+      "link": "https://news.yahoo.co.jp/pickup/6606326?source=rss",
+      "pubDate": "2026-12-15T06:19:25.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "自民総裁選 投票18歳〜に変更方針",
+      "link": "https://news.yahoo.co.jp/pickup/6606324?source=rss",
+      "pubDate": "2026-12-15T06:18:56.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -24,6 +40,22 @@
       "title": "年賀状出さない企業約7割 調査",
       "link": "https://news.yahoo.co.jp/pickup/6606323?source=rss",
       "pubDate": "2026-12-15T06:00:02.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 企業が選ぶ今年の漢字、トップは「変」…AIで業務が変化　「耐」「高」「忍」苦難の1年",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/15/2000004043/",
+      "pubDate": "2026-12-15T05:59:41.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] キヤノンMJ、ビデオ管理ソフト「Milestone XProtect」の機能を強化　AI警備システム「AI Security asilla」との連携を実現",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/15/news069.html",
+      "pubDate": "2026-12-15T05:53:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -66,22 +98,6 @@
       "pubDate": "2026-12-15T03:25:04.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 睡眠が40分減る→フィッシングメールを踏む人が13%増　約1万人で抜き打ち実験　米研究PNAS掲載",
-      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000003856/",
-      "pubDate": "2026-12-15T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 1Passwordに不正アクセス　18年使う筆者が「乗り換えない」理由と、本当に怖い点",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news004.html",
-      "pubDate": "2026-12-15T03:00:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -120,22 +136,6 @@
       "title": "情報共有 文民統制に課題と防衛相",
       "link": "https://news.yahoo.co.jp/pickup/6606297?source=rss",
       "pubDate": "2026-12-15T01:58:39.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ツクルバ 新卒内定合意解約協議へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606300?source=rss",
-      "pubDate": "2026-12-15T01:51:16.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "月に休み「ほぼない」若手首長4割",
-      "link": "https://news.yahoo.co.jp/pickup/6606289?source=rss",
-      "pubDate": "2026-12-15T00:40:54.000Z"
     },
     {
       "category": "科学",
@@ -218,6 +218,14 @@
       "pubDate": "2026-12-14T09:26:24.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "DPReviewプロダクト･オブ･ザ・イヤー2026は「シグマ50-120mm F2.8 DC OS」が受賞（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/dpreview202650-120mm-f28-dc-os.html",
+      "pubDate": "2026-12-14T08:26:34.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -240,6 +248,38 @@
       "title": "硤合さん帰国「大変ハッピー」",
       "link": "https://news.yahoo.co.jp/pickup/6606180?source=rss",
       "pubDate": "2026-12-14T03:09:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "PetaPixelが選んだ2026年のベスト&amp;ワーストのカメラとレンズ（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2026-10.html",
+      "pubDate": "2026-12-13T10:09:53.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」はAFは大きく進化したが画質はX-T5とほぼ同じ（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6-15.html",
+      "pubDate": "2026-12-12T16:19:33.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ライカが認証機関に未発表カメラ（M12？）を登録、発表は2027年2月？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/m12-5.html",
+      "pubDate": "2026-12-12T08:00:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ハッセルブラッドが12月17日の新レンズ発表を予告（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1217.html",
+      "pubDate": "2026-12-11T09:13:14.000Z"
     }
   ]
 }
