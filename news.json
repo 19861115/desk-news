@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:30:45.956Z",
+  "updatedAt": "2026-12-15T11:45:43.618Z",
   "items": [
     {
       "category": "科学",
@@ -48,14 +48,6 @@
       "title": "蓮池透さん死去 蓮池薫さんの兄",
       "link": "https://news.yahoo.co.jp/pickup/6606352?source=rss",
       "pubDate": "2026-12-15T09:54:30.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
-      "pubDate": "2026-12-15T09:25:24.000Z"
     },
     {
       "category": "ITmedia",
@@ -120,14 +112,6 @@
       "title": "円相場が下落 一時1ドル162円台",
       "link": "https://news.yahoo.co.jp/pickup/6606334?source=rss",
       "pubDate": "2026-12-15T07:59:15.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1-47.html",
-      "pubDate": "2026-12-15T07:59:13.000Z"
     },
     {
       "category": "国際",
@@ -250,36 +234,12 @@
       "pubDate": "2026-12-14T09:26:24.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "DPReviewプロダクト･オブ･ザ・イヤー2026は「シグマ50-120mm F2.8 DC OS」が受賞（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/dpreview202650-120mm-f28-dc-os.html",
-      "pubDate": "2026-12-14T08:26:34.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "都心12月に9日連続降水 78年ぶり",
       "link": "https://news.yahoo.co.jp/pickup/6606195?source=rss",
       "pubDate": "2026-12-14T06:12:56.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "PetaPixelが選んだ2026年のベスト&amp;ワーストのカメラとレンズ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-10.html",
-      "pubDate": "2026-12-13T10:09:53.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」はAFは大きく進化したが画質はX-T5とほぼ同じ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-15.html",
-      "pubDate": "2026-12-12T16:19:33.000Z"
     }
   ]
 }
