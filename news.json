@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-15T07:15:34.639Z",
+  "updatedAt": "2026-12-15T07:30:44.768Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "NYの中国人殺害 被告が無罪主張",
+      "link": "https://news.yahoo.co.jp/pickup/6606330?source=rss",
+      "pubDate": "2026-12-15T07:19:58.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 国民・玉木氏、フロンティアAIは「人間の手に負えない」　核物質と同様の国際管理を提唱",
+      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004048/",
+      "pubDate": "2026-12-15T07:14:41.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Apple、進化した「Siri AIで試すべき10のこと」を公開　メール一括整理や視覚検索に対応",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news078.html",
+      "pubDate": "2026-12-15T07:03:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -80,22 +104,6 @@
       "title": "年賀状出さない企業約7割 調査",
       "link": "https://news.yahoo.co.jp/pickup/6606323?source=rss",
       "pubDate": "2026-12-15T06:00:02.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] 企業が選ぶ今年の漢字、トップは「変」…AIで業務が変化　「耐」「高」「忍」苦難の1年",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/15/2000004043/",
-      "pubDate": "2026-12-15T05:59:41.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] キヤノンMJ、ビデオ管理ソフト「Milestone XProtect」の機能を強化　AI警備システム「AI Security asilla」との連携を実現",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/15/news069.html",
-      "pubDate": "2026-12-15T05:53:00.000Z"
     },
     {
       "category": "国際",
@@ -200,14 +208,6 @@
       "title": "フィリピンでウミガメ大量死 調査",
       "link": "https://news.yahoo.co.jp/pickup/6606258?source=rss",
       "pubDate": "2026-12-14T12:53:22.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "NY中国人死亡 全米で抗議活動",
-      "link": "https://news.yahoo.co.jp/pickup/6606250?source=rss",
-      "pubDate": "2026-12-14T11:36:06.000Z"
     },
     {
       "category": "科学",
