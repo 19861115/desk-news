@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-15T09:15:35.515Z",
+  "updatedAt": "2026-12-15T09:30:46.654Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 「さくらのSSL」のJPRS証明書が19日から失効　利用者が18日までにすべきこと",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news039.html",
+      "pubDate": "2026-12-15T09:10:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "消費減税 政府の外食支援策の課題",
       "link": "https://news.yahoo.co.jp/pickup/6606342?source=rss",
       "pubDate": "2026-12-15T09:05:07.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Suica・PASMOの改札処理をサーバへ移行　通信障害時でも「タッチ＆ゴー」は維持、後日精算に対応",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news086.html",
+      "pubDate": "2026-12-15T09:00:00.000Z"
     },
     {
       "category": "IT",
@@ -58,20 +74,20 @@
       "pubDate": "2026-12-15T08:23:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
-      "pubDate": "2026-12-15T08:00:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "円相場が下落 一時1ドル162円台",
       "link": "https://news.yahoo.co.jp/pickup/6606334?source=rss",
       "pubDate": "2026-12-15T07:59:15.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1-47.html",
+      "pubDate": "2026-12-15T07:59:13.000Z"
     },
     {
       "category": "経済",
@@ -88,14 +104,6 @@
       "title": "NYの中国人殺害 被告が無罪主張",
       "link": "https://news.yahoo.co.jp/pickup/6606330?source=rss",
       "pubDate": "2026-12-15T07:19:58.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 国民・玉木氏、フロンティアAIは「人間の手に負えない」　核物質と同様の国際管理を提唱",
-      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004048/",
-      "pubDate": "2026-12-15T07:14:41.000Z"
     },
     {
       "category": "国内",
@@ -272,14 +280,6 @@
       "title": "ライカが認証機関に未発表カメラ（M12？）を登録、発表は2027年2月？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/m12-5.html",
       "pubDate": "2026-12-12T08:00:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ハッセルブラッドが12月17日の新レンズ発表を予告（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1217.html",
-      "pubDate": "2026-12-11T09:13:14.000Z"
     }
   ]
 }
