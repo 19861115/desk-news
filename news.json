@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-15T02:15:38.430Z",
+  "updatedAt": "2026-12-15T02:30:47.995Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知　ユーザーに設定や監視の強化呼びかけ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004033/",
+      "pubDate": "2026-12-15T02:16:51.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "大地震時に子どもだけ どう命守る",
+      "link": "https://news.yahoo.co.jp/pickup/6606301?source=rss",
+      "pubDate": "2026-12-15T02:15:22.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -82,14 +98,6 @@
       "pubDate": "2026-12-15T00:00:48.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ANA会員サービス再開、初回はキャッシュクリア必要　不正アクセス検知で12日から停止",
-      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004028/",
-      "pubDate": "2026-12-14T23:54:35.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -144,14 +152,6 @@
       "title": "引っ越し手続きの一元化 課題も",
       "link": "https://news.yahoo.co.jp/pickup/6606268?source=rss",
       "pubDate": "2026-12-14T14:11:30.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "ふるさと納税の手数料3%へ 調整",
-      "link": "https://news.yahoo.co.jp/pickup/6606262?source=rss",
-      "pubDate": "2026-12-14T13:18:42.000Z"
     },
     {
       "category": "IT",
