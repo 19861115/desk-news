@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-16T03:15:35.621Z",
+  "updatedAt": "2026-12-16T03:30:45.707Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "元を取る令和 物価高で変わる福袋",
+      "link": "https://news.yahoo.co.jp/pickup/6606431?source=rss",
+      "pubDate": "2026-12-16T03:29:14.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "「訪れるべき場所」新潟選出の訳",
+      "link": "https://news.yahoo.co.jp/pickup/6606428?source=rss",
+      "pubDate": "2026-12-16T03:19:58.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「年賀状離れ」加速か　2027年は企業の約7割が「出さない」　個人情報リスク懸念も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004073/",
+      "pubDate": "2026-12-16T03:08:12.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +32,38 @@
       "title": "ウ大統領 戦争終結するなら退任も",
       "link": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
       "pubDate": "2026-12-16T03:06:35.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+      "pubDate": "2026-12-16T03:01:15.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+      "pubDate": "2026-12-16T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 実売2万円弱でトラックパッド搭載！　iPadにつないだままWindowsやAndroidも操作できるエレコムのケース一体型キーボードの使い勝手を検証",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news070.html",
+      "pubDate": "2026-12-16T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] しわ一つまで本物を再現　葛飾北斎のデジタル複製作品を展示、貴重な海外所蔵品",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/16/2000004072/",
+      "pubDate": "2026-12-16T02:57:05.000Z"
     },
     {
       "category": "IT",
@@ -18,38 +74,6 @@
       "pubDate": "2026-12-16T02:52:25.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "物価高で変わる 2027年の福袋商戦",
-      "link": "https://news.yahoo.co.jp/pickup/6606423?source=rss",
-      "pubDate": "2026-12-16T02:50:02.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] マウス、240Hz駆動ディスプレイを備えたCore Ultra 7搭載15.3型ゲーミングノート",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news073.html",
-      "pubDate": "2026-12-16T02:36:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] セキュリティ対策で通販サイト閉店→全面刷新へ　ホームセンターのDCM「現行システムは老朽化」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004071/",
-      "pubDate": "2026-12-16T02:28:23.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
-      "pubDate": "2026-12-16T02:22:44.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -58,28 +82,12 @@
       "pubDate": "2026-12-16T02:19:45.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 交通系ICカードで上高地／乗鞍高原の玄関口へ――アルピコ交通が上高地線に「Suica」導入　Suica／モバイルSuica定期券にも対応（注意点あり）",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news072.html",
-      "pubDate": "2026-12-16T02:15:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "小売り各社 食料品減税へ準備加速",
       "link": "https://news.yahoo.co.jp/pickup/6606418?source=rss",
       "pubDate": "2026-12-16T02:12:52.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 漏えいした個人情報はどこへ？　ダークウェブで出回る日本のデータ、攻撃はより悪質に　専門家が警鐘",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004069/",
-      "pubDate": "2026-12-16T02:02:47.000Z"
     },
     {
       "category": "国内",
@@ -152,14 +160,6 @@
       "title": "露とウ捕虜交換 初日各500人解放",
       "link": "https://news.yahoo.co.jp/pickup/6606390?source=rss",
       "pubDate": "2026-12-15T21:39:31.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ローソン アバター接客を大幅増へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606387?source=rss",
-      "pubDate": "2026-12-15T15:20:00.000Z"
     },
     {
       "category": "国際",
