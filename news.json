@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-16T10:15:39.133Z",
+  "updatedAt": "2026-12-16T10:30:47.996Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "妻の事故時SP不在は防衛相の判断",
+      "link": "https://news.yahoo.co.jp/pickup/6606480?source=rss",
+      "pubDate": "2026-12-16T10:16:51.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "勤務時間外の連絡制限 実現する?",
       "link": "https://news.yahoo.co.jp/pickup/6606477?source=rss",
       "pubDate": "2026-12-16T10:09:20.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] AmazonでVポイントが利用可能に　三井住友カード決済なら最大1.6％還元",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news102.html",
+      "pubDate": "2026-12-16T09:59:00.000Z"
     },
     {
       "category": "国内",
@@ -82,6 +98,14 @@
       "pubDate": "2026-12-16T08:08:36.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 指輪をかざして決済できる「TaP RING」発売　au PAY プリペイドカードと連携、Pontaポイント還元も",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news094.html",
+      "pubDate": "2026-12-16T08:03:00.000Z"
+    },
+    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -114,36 +138,12 @@
       "pubDate": "2026-12-16T07:06:18.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
-      "pubDate": "2026-12-16T07:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] キオクシア、QLCフラッシュメモリを採用したPCIe 5.0対応のクライアント向けNVMe SSDを発表",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news092.html",
-      "pubDate": "2026-12-16T06:39:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "EV車の重さに応じ税負担増 方針",
       "link": "https://news.yahoo.co.jp/pickup/6606446?source=rss",
       "pubDate": "2026-12-16T06:14:27.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "別の「私的訓練」の様子 密着取材",
-      "link": "https://news.yahoo.co.jp/pickup/6606441?source=rss",
-      "pubDate": "2026-12-16T05:49:34.000Z"
     },
     {
       "category": "国際",
