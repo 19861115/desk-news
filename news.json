@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-16T01:45:37.499Z",
+  "updatedAt": "2026-12-16T02:01:02.011Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] The New York Times、GoogleとAIコンテンツ契約　AI製品に記事を提供",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
+      "pubDate": "2026-12-16T01:39:36.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 6.9型ディスプレイや7000mAhバッテリー搭載の「REDMI 15 5G（4GB＋128GB）」が15％オフの約3.1万円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news067.html",
+      "pubDate": "2026-12-16T01:34:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] キヤノンS＆S、中小企業の「SCS評価制度★4」取得を支援する3サービスを発表",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news059.html",
+      "pubDate": "2026-12-16T01:30:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +32,14 @@
       "title": "東京都心で20日降雪の可能性 注意",
       "link": "https://news.yahoo.co.jp/pickup/6606414?source=rss",
       "pubDate": "2026-12-16T01:29:59.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 約179gの軽量ボディーに6.7型有機ELを搭載した「motorola edge 60」が26％オフの4万4358円で販売中",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news066.html",
+      "pubDate": "2026-12-16T01:26:00.000Z"
     },
     {
       "category": "経済",
@@ -26,36 +58,12 @@
       "pubDate": "2026-12-16T01:18:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 不正アクセスで停止の「お名前.com」「ConoHa WING」サーバ再開遅延　データ閲覧の恐れも……ユーザーに不満",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004067/",
-      "pubDate": "2026-12-16T01:17:25.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "G20成果文書 AI規制に踏み込まず",
       "link": "https://news.yahoo.co.jp/pickup/6606412?source=rss",
       "pubDate": "2026-12-16T01:10:43.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 1型センサーカメラを搭載した「AQUOS R8 pro（整備済品）」が4万5976円で販売中",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news064.html",
-      "pubDate": "2026-12-16T01:09:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 【ダイソー】770円の「オーロラカラーワイヤレスイヤホン」　きらめく3色から選べる",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news049.html",
-      "pubDate": "2026-12-16T01:00:00.000Z"
     },
     {
       "category": "国内",
@@ -72,14 +80,6 @@
       "title": "G20閉幕 トランプ氏「成功」も溝",
       "link": "https://news.yahoo.co.jp/pickup/6606403?source=rss",
       "pubDate": "2026-12-15T23:47:57.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害　認証情報悪用され社内ファイル名流出",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/",
-      "pubDate": "2026-12-15T23:39:37.000Z"
     },
     {
       "category": "経済",
