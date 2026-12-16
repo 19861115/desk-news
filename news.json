@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-15T23:45:37.342Z",
+  "updatedAt": "2026-12-16T00:00:56.654Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "G20閉幕 トランプ氏「成功」も溝",
+      "link": "https://news.yahoo.co.jp/pickup/6606403?source=rss",
+      "pubDate": "2026-12-15T23:47:57.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] SaaS管理「ジョーシス」不正アクセス、コロプラで二次被害　認証情報悪用され社内ファイル名流出",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004065/",
+      "pubDate": "2026-12-15T23:39:37.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -56,14 +72,6 @@
       "title": "[ITmedia News] ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
       "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
       "pubDate": "2026-12-15T22:37:30.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 「日本製部品は納期40カ月待ち」　TSMCが装置大手3社に増産を迫った深刻な裏事情",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/16/news030.html",
-      "pubDate": "2026-12-15T22:00:00.000Z"
     },
     {
       "category": "国際",
@@ -152,14 +160,6 @@
       "title": "蓮池透さん死去 家族会元事務局長",
       "link": "https://news.yahoo.co.jp/pickup/6606363?source=rss",
       "pubDate": "2026-12-15T12:09:17.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "「トランプ色」のG20 議論の焦点",
-      "link": "https://news.yahoo.co.jp/pickup/6606360?source=rss",
-      "pubDate": "2026-12-15T11:52:18.000Z"
     },
     {
       "category": "科学",
