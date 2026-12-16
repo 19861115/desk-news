@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-16T02:45:36.060Z",
+  "updatedAt": "2026-12-16T03:00:58.691Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "EU AIによる解雇禁止へ法案提案",
+      "link": "https://news.yahoo.co.jp/pickup/6606424?source=rss",
+      "pubDate": "2026-12-16T02:52:25.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "物価高で変わる 2027年の福袋商戦",
+      "link": "https://news.yahoo.co.jp/pickup/6606423?source=rss",
+      "pubDate": "2026-12-16T02:50:02.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] マウス、240Hz駆動ディスプレイを備えたCore Ultra 7搭載15.3型ゲーミングノート",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news073.html",
+      "pubDate": "2026-12-16T02:36:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] セキュリティ対策で通販サイト閉店→全面刷新へ　ホームセンターのDCM「現行システムは老朽化」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004071/",
+      "pubDate": "2026-12-16T02:28:23.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -40,22 +72,6 @@
       "title": "[ITmedia News] 漏えいした個人情報はどこへ？　ダークウェブで出回る日本のデータ、攻撃はより悪質に　専門家が警鐘",
       "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004069/",
       "pubDate": "2026-12-16T02:02:47.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] クレディセゾン「推し活課」創設　100億円を投じて100万人のファンを狙う理由",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/16/news051.html",
-      "pubDate": "2026-12-16T02:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] The New York Times、GoogleとAIコンテンツ契約　AI製品に記事を提供",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
-      "pubDate": "2026-12-16T01:39:36.000Z"
     },
     {
       "category": "国内",
@@ -138,14 +154,6 @@
       "pubDate": "2026-12-15T15:20:00.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "就航わずか3年 トキエア経営破綻",
-      "link": "https://news.yahoo.co.jp/pickup/6606384?source=rss",
-      "pubDate": "2026-12-15T14:57:19.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -224,14 +232,6 @@
       "title": "韓国の無料国産AIサービス 詳細",
       "link": "https://news.yahoo.co.jp/pickup/6606270?source=rss",
       "pubDate": "2026-12-14T14:34:54.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "引っ越し手続きの一元化 課題も",
-      "link": "https://news.yahoo.co.jp/pickup/6606268?source=rss",
-      "pubDate": "2026-12-14T14:11:30.000Z"
     },
     {
       "category": "科学",
