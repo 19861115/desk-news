@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:15:37.379Z",
+  "updatedAt": "2026-12-16T09:30:51.123Z",
   "items": [
     {
       "category": "国内",
@@ -8,6 +8,14 @@
       "title": "アスベスト労災認定 年千人超続く",
       "link": "https://news.yahoo.co.jp/pickup/6606472?source=rss",
       "pubDate": "2026-12-16T09:07:01.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] トレンドマイクロ情報漏えい、副社長「われわれでさえ」侵害受けた　5万台超の対策を1台がすり抜ける",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news086.html",
+      "pubDate": "2026-12-16T09:00:00.000Z"
     },
     {
       "category": "国内",
@@ -128,14 +136,6 @@
       "title": "EV車の重さに応じ税負担増 方針",
       "link": "https://news.yahoo.co.jp/pickup/6606446?source=rss",
       "pubDate": "2026-12-16T06:14:27.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] デル、RTX Spark搭載ミニデスクトップ「Dell Creator Edition Desktop」の販売を開始",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news089.html",
-      "pubDate": "2026-12-16T06:11:00.000Z"
     },
     {
       "category": "国内",
