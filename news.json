@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-16T01:15:38.262Z",
+  "updatedAt": "2026-12-16T01:30:45.781Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "中小企業税優遇 年3千億円削減へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606413?source=rss",
+      "pubDate": "2026-12-16T01:18:13.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 約19分で100％充電、3眼カメラを備える「Xiaomi 13T Pro」が42％オフの6万3500円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news065.html",
+      "pubDate": "2026-12-16T01:18:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 不正アクセスで停止の「お名前.com」「ConoHa WING」サーバ再開遅延　データ閲覧の恐れも……ユーザーに不満",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004067/",
+      "pubDate": "2026-12-16T01:17:25.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +32,22 @@
       "title": "G20成果文書 AI規制に踏み込まず",
       "link": "https://news.yahoo.co.jp/pickup/6606412?source=rss",
       "pubDate": "2026-12-16T01:10:43.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 1型センサーカメラを搭載した「AQUOS R8 pro（整備済品）」が4万5976円で販売中",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news064.html",
+      "pubDate": "2026-12-16T01:09:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 【ダイソー】770円の「オーロラカラーワイヤレスイヤホン」　きらめく3色から選べる",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news049.html",
+      "pubDate": "2026-12-16T01:00:00.000Z"
     },
     {
       "category": "国内",
@@ -42,14 +82,6 @@
       "pubDate": "2026-12-15T23:26:02.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Google、音楽生成AI「Lyria 4」発表　鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
-      "pubDate": "2026-12-15T23:22:48.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -58,36 +90,12 @@
       "pubDate": "2026-12-15T23:02:23.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] アクセンチュアが指摘する「既存業務のAI化」の限界　業務をどう“作り直す”？",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
-      "pubDate": "2026-12-15T23:00:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "一部自衛官の「私的訓練」常態化",
       "link": "https://news.yahoo.co.jp/pickup/6606396?source=rss",
       "pubDate": "2026-12-15T22:52:44.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] コーセー、顧客の氏名や肌年齢など漏えい　オンラインカウンセリングサービスに不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004063/",
-      "pubDate": "2026-12-15T22:47:51.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
-      "pubDate": "2026-12-15T22:37:30.000Z"
     },
     {
       "category": "国際",
@@ -170,12 +178,12 @@
       "pubDate": "2026-12-15T11:23:02.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "雑誌「装苑」定期刊行を終了へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606355?source=rss",
-      "pubDate": "2026-12-15T10:44:05.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
+      "pubDate": "2026-12-15T09:25:24.000Z"
     },
     {
       "category": "IT",
@@ -184,6 +192,14 @@
       "title": "コーセー 顧客3千人の顔写真流出",
       "link": "https://news.yahoo.co.jp/pickup/6606344?source=rss",
       "pubDate": "2026-12-15T08:48:50.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1-47.html",
+      "pubDate": "2026-12-15T07:59:13.000Z"
     },
     {
       "category": "科学",
@@ -234,12 +250,36 @@
       "pubDate": "2026-12-14T09:26:24.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "DPReviewプロダクト･オブ･ザ・イヤー2026は「シグマ50-120mm F2.8 DC OS」が受賞（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/dpreview202650-120mm-f28-dc-os.html",
+      "pubDate": "2026-12-14T08:26:34.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "都心12月に9日連続降水 78年ぶり",
       "link": "https://news.yahoo.co.jp/pickup/6606195?source=rss",
       "pubDate": "2026-12-14T06:12:56.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "PetaPixelが選んだ2026年のベスト&amp;ワーストのカメラとレンズ（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2026-10.html",
+      "pubDate": "2026-12-13T10:09:53.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」はAFは大きく進化したが画質はX-T5とほぼ同じ（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6-15.html",
+      "pubDate": "2026-12-12T16:19:33.000Z"
     }
   ]
 }
