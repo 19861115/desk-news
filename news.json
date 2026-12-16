@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-16T04:00:55.956Z",
+  "updatedAt": "2026-12-16T04:15:36.263Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "タワレコなぜ今CDプレーヤー発売",
+      "link": "https://news.yahoo.co.jp/pickup/6606432?source=rss",
+      "pubDate": "2026-12-16T04:08:52.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -32,6 +40,14 @@
       "title": "「訪れるべき場所」新潟選出の訳",
       "link": "https://news.yahoo.co.jp/pickup/6606428?source=rss",
       "pubDate": "2026-12-16T03:19:58.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1976.html",
+      "pubDate": "2026-12-16T03:16:55.000Z"
     },
     {
       "category": "ITmedia",
@@ -128,14 +144,6 @@
       "title": "G20閉幕 トランプ氏「成功」も溝",
       "link": "https://news.yahoo.co.jp/pickup/6606403?source=rss",
       "pubDate": "2026-12-15T23:47:57.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "都営バス5本連続で満員通過 課題",
-      "link": "https://news.yahoo.co.jp/pickup/6606402?source=rss",
-      "pubDate": "2026-12-15T23:26:02.000Z"
     },
     {
       "category": "国内",
@@ -272,14 +280,6 @@
       "title": "PetaPixelが選んだ2026年のベスト&amp;ワーストのカメラとレンズ（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/2026-10.html",
       "pubDate": "2026-12-13T10:09:53.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」はAFは大きく進化したが画質はX-T5とほぼ同じ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6-15.html",
-      "pubDate": "2026-12-12T16:19:33.000Z"
     }
   ]
 }
