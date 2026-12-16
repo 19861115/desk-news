@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-16T00:15:37.769Z",
+  "updatedAt": "2026-12-16T00:30:45.601Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "原潜の結論速やかに 安保戦略原案",
+      "link": "https://news.yahoo.co.jp/pickup/6606407?source=rss",
+      "pubDate": "2026-12-16T00:28:04.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -152,14 +160,6 @@
       "title": "維新 非核三原則「堅持」案に反発",
       "link": "https://news.yahoo.co.jp/pickup/6606364?source=rss",
       "pubDate": "2026-12-15T12:14:44.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "蓮池透さん死去 家族会元事務局長",
-      "link": "https://news.yahoo.co.jp/pickup/6606363?source=rss",
-      "pubDate": "2026-12-15T12:09:17.000Z"
     },
     {
       "category": "科学",
