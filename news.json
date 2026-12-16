@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-16T05:01:02.331Z",
+  "updatedAt": "2026-12-16T05:15:39.757Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米大統領 台湾巡り習氏に理解示す",
+      "link": "https://news.yahoo.co.jp/pickup/6606439?source=rss",
+      "pubDate": "2026-12-16T05:12:40.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "3尉死亡 防衛相の責任問題が浮上",
+      "link": "https://news.yahoo.co.jp/pickup/6606438?source=rss",
+      "pubDate": "2026-12-16T05:07:15.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -146,28 +162,12 @@
       "pubDate": "2026-12-16T00:28:04.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "G20閉幕 トランプ氏「成功」も溝",
-      "link": "https://news.yahoo.co.jp/pickup/6606403?source=rss",
-      "pubDate": "2026-12-15T23:47:57.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "日米首脳が会談 G20で首相訪米中",
       "link": "https://news.yahoo.co.jp/pickup/6606398?source=rss",
       "pubDate": "2026-12-15T23:02:23.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "一部自衛官の「私的訓練」常態化",
-      "link": "https://news.yahoo.co.jp/pickup/6606396?source=rss",
-      "pubDate": "2026-12-15T22:52:44.000Z"
     },
     {
       "category": "IT",
