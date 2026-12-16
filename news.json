@@ -1,12 +1,36 @@
 {
-  "updatedAt": "2026-12-16T11:15:35.384Z",
+  "updatedAt": "2026-12-16T11:30:45.311Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "消防団員に「日本国籍」は必要か",
+      "link": "https://news.yahoo.co.jp/pickup/6606475?source=rss",
+      "pubDate": "2026-12-16T11:24:34.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "首相と習氏対話「台湾」発言後初",
+      "link": "https://news.yahoo.co.jp/pickup/6606485?source=rss",
+      "pubDate": "2026-12-16T11:20:13.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 新しいフォルダブルスマホか――Motorola MobilityがXに謎のティーザーを投稿　詳細はCES 2027で",
+      "title": "[ITmedia Mobile] iPhone Duoと同じ「パスポート型」？　Motorolaが新フォルダブルスマホを予告　詳細はCES 2027で",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news104.html",
+      "pubDate": "2026-12-16T10:48:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 折りたたみスマホで「やってはいけない」5つの行動　極寒での開閉は破損の恐れ、iPhone Duoユーザーも要注意",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news105.html",
       "pubDate": "2026-12-16T10:48:00.000Z"
     },
     {
@@ -82,14 +106,6 @@
       "pubDate": "2026-12-16T08:49:48.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 楽天モバイル、SIM再発行の本人確認方法をワンタイムパスワードから本人確認書類に変更",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news097.html",
-      "pubDate": "2026-12-16T08:42:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -122,28 +138,12 @@
       "pubDate": "2026-12-16T07:57:50.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "奨学金利率上昇 想定外の返済負担",
-      "link": "https://news.yahoo.co.jp/pickup/6606456?source=rss",
-      "pubDate": "2026-12-16T07:29:47.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "日本の探査機 試し撮りで火星写す",
       "link": "https://news.yahoo.co.jp/pickup/6606452?source=rss",
       "pubDate": "2026-12-16T07:06:18.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "EV車の重さに応じ税負担増 方針",
-      "link": "https://news.yahoo.co.jp/pickup/6606446?source=rss",
-      "pubDate": "2026-12-16T06:14:27.000Z"
     },
     {
       "category": "国際",
