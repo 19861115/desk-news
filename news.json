@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-16T10:00:59.054Z",
+  "updatedAt": "2026-12-16T10:15:39.133Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "勤務時間外の連絡制限 実現する?",
+      "link": "https://news.yahoo.co.jp/pickup/6606477?source=rss",
+      "pubDate": "2026-12-16T10:09:20.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -72,14 +80,6 @@
       "title": "エーザイ 39年ぶりにトップ交代",
       "link": "https://news.yahoo.co.jp/pickup/6606460?source=rss",
       "pubDate": "2026-12-16T08:08:36.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "アシアナ航空 38年の歴史に幕",
-      "link": "https://news.yahoo.co.jp/pickup/6606461?source=rss",
-      "pubDate": "2026-12-16T08:01:29.000Z"
     },
     {
       "category": "国際",
