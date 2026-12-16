@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-16T07:45:35.505Z",
+  "updatedAt": "2026-12-16T08:00:54.955Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "G20宣言「気候変動」に言及なし",
+      "link": "https://news.yahoo.co.jp/pickup/6606458?source=rss",
+      "pubDate": "2026-12-16T07:57:50.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -176,14 +184,6 @@
       "title": "防衛省の報告巡り首相「反省を」",
       "link": "https://news.yahoo.co.jp/pickup/6606419?source=rss",
       "pubDate": "2026-12-16T02:19:45.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "G20成果文書 AI規制に踏み込まず",
-      "link": "https://news.yahoo.co.jp/pickup/6606412?source=rss",
-      "pubDate": "2026-12-16T01:10:43.000Z"
     },
     {
       "category": "IT",
