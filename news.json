@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-16T06:15:37.800Z",
+  "updatedAt": "2026-12-16T06:30:47.048Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "EV車の重さに応じ税負担増 方針",
+      "link": "https://news.yahoo.co.jp/pickup/6606446?source=rss",
+      "pubDate": "2026-12-16T06:14:27.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] デル、RTX Spark搭載ミニデスクトップ「Dell Creator Edition Desktop」の販売を開始",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news089.html",
+      "pubDate": "2026-12-16T06:11:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -66,6 +82,14 @@
       "pubDate": "2026-12-16T04:40:28.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Galaxyのスマホやウォッチの購入でアクセサリーをプレゼント　サムスンが「Holidayキャンペーン」",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/16/news083.html",
+      "pubDate": "2026-12-16T04:23:00.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -114,28 +138,12 @@
       "pubDate": "2026-12-16T03:16:55.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「年賀状離れ」加速か　2027年は企業の約7割が「出さない」　個人情報リスク懸念も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004073/",
-      "pubDate": "2026-12-16T03:08:12.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "ウ大統領 戦争終結するなら退任も",
       "link": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
       "pubDate": "2026-12-16T03:06:35.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
-      "pubDate": "2026-12-16T03:01:15.000Z"
     },
     {
       "category": "IT",
@@ -168,14 +176,6 @@
       "title": "G20成果文書 AI規制に踏み込まず",
       "link": "https://news.yahoo.co.jp/pickup/6606412?source=rss",
       "pubDate": "2026-12-16T01:10:43.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "原潜の結論速やかに 安保戦略原案",
-      "link": "https://news.yahoo.co.jp/pickup/6606407?source=rss",
-      "pubDate": "2026-12-16T00:28:04.000Z"
     },
     {
       "category": "IT",
