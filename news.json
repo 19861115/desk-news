@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-16T05:45:35.268Z",
+  "updatedAt": "2026-12-16T06:00:53.822Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "別の「私的訓練」の様子 密着取材",
+      "link": "https://news.yahoo.co.jp/pickup/6606441?source=rss",
+      "pubDate": "2026-12-16T05:49:34.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ASUS、RTX Spark搭載クリエイター向けノート「ProArt P14／P16」に24GBメモリ搭載の下位構成モデルを追加",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news088.html",
+      "pubDate": "2026-12-16T05:30:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -114,14 +130,6 @@
       "pubDate": "2026-12-16T03:01:15.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
-      "pubDate": "2026-12-16T03:00:00.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -168,14 +176,6 @@
       "title": "原潜の結論速やかに 安保戦略原案",
       "link": "https://news.yahoo.co.jp/pickup/6606407?source=rss",
       "pubDate": "2026-12-16T00:28:04.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "日米首脳が会談 G20で首相訪米中",
-      "link": "https://news.yahoo.co.jp/pickup/6606398?source=rss",
-      "pubDate": "2026-12-15T23:02:23.000Z"
     },
     {
       "category": "IT",
