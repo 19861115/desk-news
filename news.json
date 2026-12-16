@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-16T06:00:53.822Z",
+  "updatedAt": "2026-12-16T06:15:37.800Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "中小企業に賃上げ6%の壁 どう対応",
+      "link": "https://news.yahoo.co.jp/pickup/6606445?source=rss",
+      "pubDate": "2026-12-16T05:59:59.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -144,14 +152,6 @@
       "title": "防衛省の報告巡り首相「反省を」",
       "link": "https://news.yahoo.co.jp/pickup/6606419?source=rss",
       "pubDate": "2026-12-16T02:19:45.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "小売り各社 食料品減税へ準備加速",
-      "link": "https://news.yahoo.co.jp/pickup/6606418?source=rss",
-      "pubDate": "2026-12-16T02:12:52.000Z"
     },
     {
       "category": "国内",
