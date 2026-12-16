@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-16T01:30:45.781Z",
+  "updatedAt": "2026-12-16T01:45:37.499Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "東京都心で20日降雪の可能性 注意",
+      "link": "https://news.yahoo.co.jp/pickup/6606414?source=rss",
+      "pubDate": "2026-12-16T01:29:59.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -160,14 +168,6 @@
       "title": "3COINS新作ボードゲーム発売中止",
       "link": "https://news.yahoo.co.jp/pickup/6606366?source=rss",
       "pubDate": "2026-12-15T12:42:33.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "維新 非核三原則「堅持」案に反発",
-      "link": "https://news.yahoo.co.jp/pickup/6606364?source=rss",
-      "pubDate": "2026-12-15T12:14:44.000Z"
     },
     {
       "category": "科学",
