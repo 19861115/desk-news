@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-16T03:45:35.234Z",
+  "updatedAt": "2026-12-16T04:00:55.956Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] エレコム、14型ノートの収納に対応した容量18Lのバックパック",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news080.html",
+      "pubDate": "2026-12-16T03:45:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
+      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+      "pubDate": "2026-12-16T03:29:50.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -48,22 +64,6 @@
       "title": "[ITmedia News] AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
       "link": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
       "pubDate": "2026-12-16T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 実売2万円弱でトラックパッド搭載！　iPadにつないだままWindowsやAndroidも操作できるエレコムのケース一体型キーボードの使い勝手を検証",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news070.html",
-      "pubDate": "2026-12-16T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] しわ一つまで本物を再現　葛飾北斎のデジタル複製作品を展示、貴重な海外所蔵品",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/16/2000004072/",
-      "pubDate": "2026-12-16T02:57:05.000Z"
     },
     {
       "category": "IT",
