@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-16T06:45:36.505Z",
+  "updatedAt": "2026-12-16T07:01:01.881Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] キオクシア、QLCフラッシュメモリを採用したPCIe 5.0対応のクライアント向けNVMe SSDを発表",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news092.html",
+      "pubDate": "2026-12-16T06:39:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 8万～10万円クラスに迫る色再現性で実売4万円弱！　日本エイサーの高コスパな16型モバイルディスプレイを試す",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news074.html",
+      "pubDate": "2026-12-16T06:30:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -98,22 +114,6 @@
       "pubDate": "2026-12-16T04:08:52.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] エレコム、14型ノートの収納に対応した容量18Lのバックパック",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/16/news080.html",
-      "pubDate": "2026-12-16T03:45:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
-      "pubDate": "2026-12-16T03:29:50.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -128,14 +128,6 @@
       "title": "「訪れるべき場所」新潟選出の訳",
       "link": "https://news.yahoo.co.jp/pickup/6606428?source=rss",
       "pubDate": "2026-12-16T03:19:58.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1976.html",
-      "pubDate": "2026-12-16T03:16:55.000Z"
     },
     {
       "category": "国際",
@@ -194,28 +186,12 @@
       "pubDate": "2026-12-15T11:23:02.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
-      "pubDate": "2026-12-15T09:25:24.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "コーセー 顧客3千人の顔写真流出",
       "link": "https://news.yahoo.co.jp/pickup/6606344?source=rss",
       "pubDate": "2026-12-15T08:48:50.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1-47.html",
-      "pubDate": "2026-12-15T07:59:13.000Z"
     },
     {
       "category": "科学",
@@ -258,28 +234,12 @@
       "pubDate": "2026-12-14T09:26:24.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "DPReviewプロダクト･オブ･ザ・イヤー2026は「シグマ50-120mm F2.8 DC OS」が受賞（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/dpreview202650-120mm-f28-dc-os.html",
-      "pubDate": "2026-12-14T08:26:34.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "都心12月に9日連続降水 78年ぶり",
       "link": "https://news.yahoo.co.jp/pickup/6606195?source=rss",
       "pubDate": "2026-12-14T06:12:56.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "PetaPixelが選んだ2026年のベスト&amp;ワーストのカメラとレンズ（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2026-10.html",
-      "pubDate": "2026-12-13T10:09:53.000Z"
     }
   ]
 }
