@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-17T03:45:34.986Z",
+  "updatedAt": "2026-12-17T04:00:55.177Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "食料品の消費減税 飲食店に影響は",
+      "link": "https://news.yahoo.co.jp/pickup/6606551?source=rss",
+      "pubDate": "2026-12-17T03:45:17.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 単品で買い足すより1万3860円安い　充電ケースとドングル付き「Poly Voyager Legend 50 USB-C +BT700」は誰に向くか",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/17/news055.html",
+      "pubDate": "2026-12-17T03:30:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 三井不動産が「おせっかいな大家」を自認するワケ　植田俊社長が語ったこと",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/17/news041.html",
+      "pubDate": "2026-12-17T03:30:00.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -82,28 +106,12 @@
       "pubDate": "2026-12-17T02:11:41.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
-      "pubDate": "2026-12-17T01:57:52.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "キャリア官僚秋採用 倍率は13.6倍",
       "link": "https://news.yahoo.co.jp/pickup/6606527?source=rss",
       "pubDate": "2026-12-17T01:35:31.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委が指導",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
-      "pubDate": "2026-12-17T01:32:25.000Z"
     },
     {
       "category": "経済",
@@ -184,14 +192,6 @@
       "title": "AI同士が雑談するサイト 注目",
       "link": "https://news.yahoo.co.jp/pickup/6606494?source=rss",
       "pubDate": "2026-12-16T12:37:23.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "勤務時間外の連絡制限 実現する?",
-      "link": "https://news.yahoo.co.jp/pickup/6606477?source=rss",
-      "pubDate": "2026-12-16T10:09:20.000Z"
     },
     {
       "category": "IT",
