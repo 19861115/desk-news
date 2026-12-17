@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-17T03:00:58.297Z",
+  "updatedAt": "2026-12-17T03:15:36.136Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "「真相解明を」3尉の遺族コメント",
+      "link": "https://news.yahoo.co.jp/pickup/6606544?source=rss",
+      "pubDate": "2026-12-17T03:13:28.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "雨水使ったフォー 味に深みとの声",
+      "link": "https://news.yahoo.co.jp/pickup/6606545?source=rss",
+      "pubDate": "2026-12-17T03:11:37.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "20-21日関東の平地でも雪の可能性",
+      "link": "https://news.yahoo.co.jp/pickup/6606546?source=rss",
+      "pubDate": "2026-12-17T03:11:25.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "自衛官逮捕 防衛相「極めて深刻」",
+      "link": "https://news.yahoo.co.jp/pickup/6606540?source=rss",
+      "pubDate": "2026-12-17T03:04:55.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -122,28 +154,12 @@
       "pubDate": "2026-12-16T22:49:39.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "私的訓練 陸自隊員ら5人を逮捕",
-      "link": "https://news.yahoo.co.jp/pickup/6606509?source=rss",
-      "pubDate": "2026-12-16T21:54:42.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "バンクシーが新作公開 ウェールズ",
       "link": "https://news.yahoo.co.jp/pickup/6606508?source=rss",
       "pubDate": "2026-12-16T21:40:41.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "私的訓練 報道後も内部説明一貫か",
-      "link": "https://news.yahoo.co.jp/pickup/6606501?source=rss",
-      "pubDate": "2026-12-16T14:30:40.000Z"
     },
     {
       "category": "デジカメinfo",
@@ -168,14 +184,6 @@
       "title": "AI同士が雑談するサイト 注目",
       "link": "https://news.yahoo.co.jp/pickup/6606494?source=rss",
       "pubDate": "2026-12-16T12:37:23.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "消防団員に「日本国籍」は必要か",
-      "link": "https://news.yahoo.co.jp/pickup/6606475?source=rss",
-      "pubDate": "2026-12-16T11:24:34.000Z"
     },
     {
       "category": "経済",
@@ -264,14 +272,6 @@
       "title": "フィリピンでウミガメ大量死 調査",
       "link": "https://news.yahoo.co.jp/pickup/6606258?source=rss",
       "pubDate": "2026-12-14T12:53:22.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "おたふくかぜ 27年度に定期接種へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606239?source=rss",
-      "pubDate": "2026-12-14T09:26:24.000Z"
     },
     {
       "category": "デジカメinfo",
