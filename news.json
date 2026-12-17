@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T01:30:44.502Z",
+  "updatedAt": "2026-12-17T01:45:40.031Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "キャリア官僚秋採用 倍率は13.6倍",
+      "link": "https://news.yahoo.co.jp/pickup/6606527?source=rss",
+      "pubDate": "2026-12-17T01:35:31.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -160,14 +168,6 @@
       "title": "情報漏えい パーク24に行政指導",
       "link": "https://news.yahoo.co.jp/pickup/6606490?source=rss",
       "pubDate": "2026-12-16T12:23:30.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "消防団員に「日本国籍」は必要か",
-      "link": "https://news.yahoo.co.jp/pickup/6606475?source=rss",
-      "pubDate": "2026-12-16T11:24:34.000Z"
     },
     {
       "category": "経済",
