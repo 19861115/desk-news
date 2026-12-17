@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:45:40.031Z",
+  "updatedAt": "2026-12-17T02:01:00.235Z",
   "items": [
     {
       "category": "国内",
@@ -8,6 +8,14 @@
       "title": "キャリア官僚秋採用 倍率は13.6倍",
       "link": "https://news.yahoo.co.jp/pickup/6606527?source=rss",
       "pubDate": "2026-12-17T01:35:31.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委が指導",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
+      "pubDate": "2026-12-17T01:32:25.000Z"
     },
     {
       "category": "ITmedia",
@@ -80,14 +88,6 @@
       "title": "[ITmedia News] 忍者ツールズの「忍者ブログ」に不正アクセス、メアドや暗号化パスワード流出",
       "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004103/",
       "pubDate": "2026-12-16T23:17:01.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AIは税理士事務所の仕事を奪うのか？　業務システムを自作した税理士の答え",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004083/",
-      "pubDate": "2026-12-16T23:10:00.000Z"
     },
     {
       "category": "IT",
