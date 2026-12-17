@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T06:00:58.865Z",
+  "updatedAt": "2026-12-17T06:15:37.150Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "防衛相「責任逃れるつもりない」",
+      "link": "https://news.yahoo.co.jp/pickup/6606565?source=rss",
+      "pubDate": "2026-12-17T06:00:52.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -138,14 +146,6 @@
       "pubDate": "2026-12-17T02:11:41.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "キャリア官僚秋採用 倍率は13.6倍",
-      "link": "https://news.yahoo.co.jp/pickup/6606527?source=rss",
-      "pubDate": "2026-12-17T01:35:31.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -186,14 +186,6 @@
       "pubDate": "2026-12-16T21:40:41.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンがFCCに未発表カメラ（EOS R9？）を登録（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/fcceos-r9.html",
-      "pubDate": "2026-12-16T14:10:05.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -218,14 +210,6 @@
       "pubDate": "2026-12-16T07:06:18.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1976.html",
-      "pubDate": "2026-12-16T03:16:55.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -242,22 +226,6 @@
       "pubDate": "2026-12-15T11:23:02.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
-      "pubDate": "2026-12-15T09:25:24.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1-47.html",
-      "pubDate": "2026-12-15T07:59:13.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -272,14 +240,6 @@
       "title": "フィリピンでウミガメ大量死 調査",
       "link": "https://news.yahoo.co.jp/pickup/6606258?source=rss",
       "pubDate": "2026-12-14T12:53:22.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "DPReviewプロダクト･オブ･ザ・イヤー2026は「シグマ50-120mm F2.8 DC OS」が受賞（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/dpreview202650-120mm-f28-dc-os.html",
-      "pubDate": "2026-12-14T08:26:34.000Z"
     }
   ]
 }
