@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T02:01:00.235Z",
+  "updatedAt": "2026-12-17T02:15:39.360Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "羽田事故 一部乗客に指示伝わらず",
+      "link": "https://news.yahoo.co.jp/pickup/6606533?source=rss",
+      "pubDate": "2026-12-17T02:11:41.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -184,14 +192,6 @@
       "title": "無料でPC配布した「電脳村」の今",
       "link": "https://news.yahoo.co.jp/pickup/6606468?source=rss",
       "pubDate": "2026-12-16T08:54:10.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "韓国訪日客 初の年間1千万人超え",
-      "link": "https://news.yahoo.co.jp/pickup/6606465?source=rss",
-      "pubDate": "2026-12-16T08:24:28.000Z"
     },
     {
       "category": "科学",
