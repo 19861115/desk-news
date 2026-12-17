@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T08:00:56.101Z",
+  "updatedAt": "2026-12-17T08:15:36.639Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "ドコモ通信障害 欠陥とミス重なる",
+      "link": "https://news.yahoo.co.jp/pickup/6606575?source=rss",
+      "pubDate": "2026-12-17T08:01:17.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -208,14 +216,6 @@
       "title": "AI同士が雑談するサイト 注目",
       "link": "https://news.yahoo.co.jp/pickup/6606494?source=rss",
       "pubDate": "2026-12-16T12:37:23.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "無料でPC配布した「電脳村」の今",
-      "link": "https://news.yahoo.co.jp/pickup/6606468?source=rss",
-      "pubDate": "2026-12-16T08:54:10.000Z"
     },
     {
       "category": "科学",
