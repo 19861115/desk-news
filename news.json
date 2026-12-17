@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T09:00:58.576Z",
+  "updatedAt": "2026-12-17T09:15:37.311Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "救急車がひっ迫 適切な119番とは",
+      "link": "https://news.yahoo.co.jp/pickup/6606594?source=rss",
+      "pubDate": "2026-12-17T09:04:39.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -152,14 +160,6 @@
       "title": "雨水使ったフォー 味に深みとの声",
       "link": "https://news.yahoo.co.jp/pickup/6606545?source=rss",
       "pubDate": "2026-12-17T03:11:37.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "20-21日関東の平地でも雪の可能性",
-      "link": "https://news.yahoo.co.jp/pickup/6606546?source=rss",
-      "pubDate": "2026-12-17T03:11:25.000Z"
     },
     {
       "category": "経済",
