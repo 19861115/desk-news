@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T07:15:38.662Z",
+  "updatedAt": "2026-12-17T07:30:44.670Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 【ITmedia Mobile25周年祝辞】IIJ：「みおふぉん」から日本初のフルMVNO、eSIMまで　多様な選択肢を提供",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news072.html",
+      "pubDate": "2026-12-17T06:56:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -80,14 +88,6 @@
       "title": "英BBC 受信料全世帯から徴収へ",
       "link": "https://news.yahoo.co.jp/pickup/6606563?source=rss",
       "pubDate": "2026-12-17T05:36:19.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] MSIが創立40周年記念デザインのPCパーツ5製品を投入　「りゅう座」モチーフのデザインを採用",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/17/news065.html",
-      "pubDate": "2026-12-17T05:29:00.000Z"
     },
     {
       "category": "国内",
