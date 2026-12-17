@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T05:45:37.002Z",
+  "updatedAt": "2026-12-17T06:00:58.865Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「みせるモバイル定期券」はなぜ自動精算に対応しない？　モバイルSuicaの新サービスにまつわる疑問をJR東日本に聞いてみた",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news066.html",
+      "pubDate": "2026-12-17T05:45:00.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -16,6 +24,14 @@
       "title": "英BBC 受信料全世帯から徴収へ",
       "link": "https://news.yahoo.co.jp/pickup/6606563?source=rss",
       "pubDate": "2026-12-17T05:36:19.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] MSIが創立40周年記念デザインのPCパーツ5製品を投入　「りゅう座」モチーフのデザインを採用",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/17/news065.html",
+      "pubDate": "2026-12-17T05:29:00.000Z"
     },
     {
       "category": "経済",
@@ -45,25 +61,9 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] PHPにまた「緊急」脆弱性、17日夜修正版公開へ　サポート中の全バージョンに影響",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
-      "pubDate": "2026-12-17T04:52:50.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] Hikvision、既存の電子黒板やディスプレイを手軽に“スマート化”できるAndroid搭載ワイヤレス画面共有キット",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/17/news059.html",
-      "pubDate": "2026-12-17T04:43:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 米4州、米中のAI大手を提訴　「核兵器開発競争」になぞらえ　十分な安全確保を要求",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004133/",
-      "pubDate": "2026-12-17T04:32:43.000Z"
+      "title": "[ITmedia Mobile] dカード、不正利用調査にAIを導入　調査期間の短縮や迅速な補償を目指す",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news071.html",
+      "pubDate": "2026-12-17T05:00:00.000Z"
     },
     {
       "category": "国内",
