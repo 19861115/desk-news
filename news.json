@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T23:01:00.122Z",
+  "updatedAt": "2026-12-17T23:15:36.766Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "介護報酬 3%上回るプラス改定へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606640?source=rss",
+      "pubDate": "2026-12-17T23:07:32.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -160,14 +168,6 @@
       "title": "隊員逮捕 陸幕長「重く受け止め」",
       "link": "https://news.yahoo.co.jp/pickup/6606613?source=rss",
       "pubDate": "2026-12-17T12:44:47.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "65～74歳の新名称案 円熟世代など",
-      "link": "https://news.yahoo.co.jp/pickup/6606606?source=rss",
-      "pubDate": "2026-12-17T11:21:12.000Z"
     },
     {
       "category": "国際",
