@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T11:15:36.763Z",
+  "updatedAt": "2026-12-17T11:30:51.998Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "65～74歳の新名称案 円熟世代など",
+      "link": "https://news.yahoo.co.jp/pickup/6606606?source=rss",
+      "pubDate": "2026-12-17T11:21:12.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -144,14 +152,6 @@
       "title": "明治 来年2月から100品値上げへ",
       "link": "https://news.yahoo.co.jp/pickup/6606566?source=rss",
       "pubDate": "2026-12-17T06:23:07.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "防衛相「責任逃れるつもりない」",
-      "link": "https://news.yahoo.co.jp/pickup/6606565?source=rss",
-      "pubDate": "2026-12-17T06:00:52.000Z"
     },
     {
       "category": "IT",
