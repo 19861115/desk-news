@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:15:38.126Z",
+  "updatedAt": "2026-12-17T00:30:53.820Z",
   "items": [
     {
       "category": "経済",
@@ -8,6 +8,14 @@
       "title": "新免税制度 買い物控える訪日客",
       "link": "https://news.yahoo.co.jp/pickup/6606522?source=rss",
       "pubDate": "2026-12-17T00:13:11.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+      "pubDate": "2026-12-17T00:05:30.000Z"
     },
     {
       "category": "国内",
@@ -64,14 +72,6 @@
       "title": "米4州司法長官ら 米中AI大手提訴",
       "link": "https://news.yahoo.co.jp/pickup/6606511?source=rss",
       "pubDate": "2026-12-16T22:49:39.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委の指導で判明",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
-      "pubDate": "2026-12-16T22:41:12.000Z"
     },
     {
       "category": "国内",
