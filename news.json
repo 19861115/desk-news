@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:15:36.766Z",
+  "updatedAt": "2026-12-17T23:30:53.183Z",
   "items": [
     {
       "category": "国内",
@@ -8,6 +8,38 @@
       "title": "介護報酬 3%上回るプラス改定へ",
       "link": "https://news.yahoo.co.jp/pickup/6606640?source=rss",
       "pubDate": "2026-12-17T23:07:32.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+      "pubDate": "2026-12-17T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] あなたの上司は孔子型？老子型？ 「人と会社を育てる」リーダーの見極め方",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/18/2000004145/",
+      "pubDate": "2026-12-17T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 10年前の「iPhone 7」が女子中高生に人気のワケ　“エモい”写りの正体と「完璧すぎない写真」を求める流れ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news030.html",
+      "pubDate": "2026-12-17T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] SBI系提供の銀行アプリに不正アクセス　脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004170/",
+      "pubDate": "2026-12-17T22:58:58.000Z"
     },
     {
       "category": "科学",
@@ -66,44 +98,12 @@
       "pubDate": "2026-12-17T22:20:40.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] コナミの通販サイト、顧客情報23年分・最大224万件流出か　配送情報やゲームのデジタルコードも",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
-      "pubDate": "2026-12-17T22:15:28.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
-      "pubDate": "2026-12-17T22:10:50.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "米議会 圧倒的多数で拒否権を覆す",
       "link": "https://news.yahoo.co.jp/pickup/6606629?source=rss",
       "pubDate": "2026-12-17T22:05:35.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 三菱ケミカル、年12万件の請求書業務を自動化　決め手は既存システムとの「つなぎ込み」",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news031.html",
-      "pubDate": "2026-12-17T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] そのルール、AIエージェントは回避できる　プロンプト頼みの統制の限界をIDCが指摘",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news036.html",
-      "pubDate": "2026-12-17T22:00:00.000Z"
     },
     {
       "category": "国内",
