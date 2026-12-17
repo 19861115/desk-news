@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-17T02:45:38.111Z",
+  "updatedAt": "2026-12-17T03:00:58.297Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "日立企業CM なじみの歌声消える",
+      "link": "https://news.yahoo.co.jp/pickup/6606543?source=rss",
+      "pubDate": "2026-12-17T02:56:24.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "金正恩氏体制15年 独裁固める",
+      "link": "https://news.yahoo.co.jp/pickup/6606539?source=rss",
+      "pubDate": "2026-12-17T02:46:55.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AppleとMicron、米国製メモリで提携拡大　自社製5Gモデム向け、85億ドル規模",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/",
+      "pubDate": "2026-12-17T02:34:06.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] HUION、16K筆圧ペンを備えたエントリー12.2型液晶ペンタブレット「Kamvas 12（Gen3）」",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/17/news054.html",
+      "pubDate": "2026-12-17T02:29:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -50,14 +82,6 @@
       "pubDate": "2026-12-17T01:15:29.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 充電ケースでタッチ操作できる　ワイヤレスイヤフォン「JBL TOUR PRO 3」がAmazonで32％オフ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news038.html",
-      "pubDate": "2026-12-17T01:00:00.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -72,14 +96,6 @@
       "title": "新免税制度 買い物控える訪日客",
       "link": "https://news.yahoo.co.jp/pickup/6606522?source=rss",
       "pubDate": "2026-12-17T00:13:11.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Google、「Gemini Live Duplex 1」発表　話しながら聞き、見て反応する全二重AIモデル",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
-      "pubDate": "2026-12-17T00:05:30.000Z"
     },
     {
       "category": "国内",
@@ -146,22 +162,6 @@
       "pubDate": "2026-12-16T13:44:19.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "世界で341人拘束 報道の自由は",
-      "link": "https://news.yahoo.co.jp/pickup/6606497?source=rss",
-      "pubDate": "2026-12-16T13:15:19.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "私的訓練 口外で数百万円要求か",
-      "link": "https://news.yahoo.co.jp/pickup/6606496?source=rss",
-      "pubDate": "2026-12-16T13:14:43.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -170,12 +170,12 @@
       "pubDate": "2026-12-16T12:37:23.000Z"
     },
     {
-      "category": "経済",
+      "category": "国内",
       "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "情報漏えい パーク24に行政指導",
-      "link": "https://news.yahoo.co.jp/pickup/6606490?source=rss",
-      "pubDate": "2026-12-16T12:23:30.000Z"
+      "badgeClass": "badge-domestic",
+      "title": "消防団員に「日本国籍」は必要か",
+      "link": "https://news.yahoo.co.jp/pickup/6606475?source=rss",
+      "pubDate": "2026-12-16T11:24:34.000Z"
     },
     {
       "category": "経済",
