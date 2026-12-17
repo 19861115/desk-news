@@ -1,6 +1,166 @@
 {
-  "updatedAt": "2026-12-17T11:45:37.065Z",
+  "updatedAt": "2026-12-17T23:01:00.122Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "なぜ各地で「120年に1度」の開花",
+      "link": "https://news.yahoo.co.jp/pickup/6606637?source=rss",
+      "pubDate": "2026-12-17T22:56:47.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米国の人口増加率 過去最低を更新",
+      "link": "https://news.yahoo.co.jp/pickup/6606636?source=rss",
+      "pubDate": "2026-12-17T22:53:26.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "空気中CO2からプラ合成 技術開発",
+      "link": "https://news.yahoo.co.jp/pickup/6606635?source=rss",
+      "pubDate": "2026-12-17T22:47:35.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "玩具商戦「キダルト」層に存在感",
+      "link": "https://news.yahoo.co.jp/pickup/6606633?source=rss",
+      "pubDate": "2026-12-17T22:42:12.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "関東で寒さ和らぐ 20-21日は雪か",
+      "link": "https://news.yahoo.co.jp/pickup/6606634?source=rss",
+      "pubDate": "2026-12-17T22:37:38.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] ミズノの「枕」が年間目標の“倍以上“売れたワケ　短期間で「約300本」のショート動画を作成、手応えは？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news027.html",
+      "pubDate": "2026-12-17T22:30:00.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "2027年度予算案 140兆円超見込み",
+      "link": "https://news.yahoo.co.jp/pickup/6606631?source=rss",
+      "pubDate": "2026-12-17T22:20:40.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] コナミの通販サイト、顧客情報23年分・最大224万件流出か　配送情報やゲームのデジタルコードも",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
+      "pubDate": "2026-12-17T22:15:28.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "pubDate": "2026-12-17T22:10:50.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米議会 圧倒的多数で拒否権を覆す",
+      "link": "https://news.yahoo.co.jp/pickup/6606629?source=rss",
+      "pubDate": "2026-12-17T22:05:35.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 三菱ケミカル、年12万件の請求書業務を自動化　決め手は既存システムとの「つなぎ込み」",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news031.html",
+      "pubDate": "2026-12-17T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] そのルール、AIエージェントは回避できる　プロンプト頼みの統制の限界をIDCが指摘",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news036.html",
+      "pubDate": "2026-12-17T22:00:00.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "死亡の3尉「生きて帰る」とメモ",
+      "link": "https://news.yahoo.co.jp/pickup/6606626?source=rss",
+      "pubDate": "2026-12-17T21:30:00.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "EUがTikTokに巨額制裁金3300億円",
+      "link": "https://news.yahoo.co.jp/pickup/6606623?source=rss",
+      "pubDate": "2026-12-17T14:19:07.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "非公選制の貴族院廃止 英首相計画",
+      "link": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
+      "pubDate": "2026-12-17T13:49:15.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ECBが0.25%利上げ決定 今年3回目",
+      "link": "https://news.yahoo.co.jp/pickup/6606618?source=rss",
+      "pubDate": "2026-12-17T13:46:01.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "1月にかけても暖冬傾向変わらず",
+      "link": "https://news.yahoo.co.jp/pickup/6606616?source=rss",
+      "pubDate": "2026-12-17T13:21:05.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "硫黄島の新たな陸地 一部なくなる",
+      "link": "https://news.yahoo.co.jp/pickup/6606615?source=rss",
+      "pubDate": "2026-12-17T13:19:59.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "ローソン 調理ロボ50店に拡大方針",
+      "link": "https://news.yahoo.co.jp/pickup/6606614?source=rss",
+      "pubDate": "2026-12-17T13:01:24.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "隊員逮捕 陸幕長「重く受け止め」",
+      "link": "https://news.yahoo.co.jp/pickup/6606613?source=rss",
+      "pubDate": "2026-12-17T12:44:47.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -10,52 +170,12 @@
       "pubDate": "2026-12-17T11:21:12.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "第3子1000万円案に反対半数 調査",
-      "link": "https://news.yahoo.co.jp/pickup/6606602?source=rss",
-      "pubDate": "2026-12-17T10:33:35.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "米中の「貿易休戦」延長する方針",
       "link": "https://news.yahoo.co.jp/pickup/6606601?source=rss",
       "pubDate": "2026-12-17T10:18:38.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] バッファロー、外付けSSD最大6割値下げ　半導体バブルの最中になぜ？",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004155/",
-      "pubDate": "2026-12-17T10:03:13.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい　顧客システムに侵入試みた形跡も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
-      "pubDate": "2026-12-17T09:48:23.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ソニー銀行に不正アクセス、121人分の口座番号が漏えい　氏名や住所も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/",
-      "pubDate": "2026-12-17T09:39:01.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] LINEで発毛剤の塗り忘れを防ぐ　大正製薬がミニアプリ「まいにちリアップ」を提供",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news081.html",
-      "pubDate": "2026-12-17T09:35:00.000Z"
     },
     {
       "category": "デジカメinfo",
@@ -72,38 +192,6 @@
       "title": "中国G20外交 人民日報に見る意図",
       "link": "https://news.yahoo.co.jp/pickup/6606592?source=rss",
       "pubDate": "2026-12-17T09:32:47.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
-      "pubDate": "2026-12-17T09:23:31.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "救急車がひっ迫 適切な119番とは",
-      "link": "https://news.yahoo.co.jp/pickup/6606594?source=rss",
-      "pubDate": "2026-12-17T09:04:39.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "給付付き税額控除2/3国負担で合意",
-      "link": "https://news.yahoo.co.jp/pickup/6606591?source=rss",
-      "pubDate": "2026-12-17T08:45:13.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ハマス襲撃の生存者 7億円当せん",
-      "link": "https://news.yahoo.co.jp/pickup/6606585?source=rss",
-      "pubDate": "2026-12-17T08:30:13.000Z"
     },
     {
       "category": "経済",
@@ -138,14 +226,6 @@
       "pubDate": "2026-12-17T06:54:57.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "陸尉の遺族 殺されたと思っている",
-      "link": "https://news.yahoo.co.jp/pickup/6606569?source=rss",
-      "pubDate": "2026-12-17T06:34:08.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -162,52 +242,12 @@
       "pubDate": "2026-12-17T05:36:58.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "英BBC 受信料全世帯から徴収へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606563?source=rss",
-      "pubDate": "2026-12-17T05:36:19.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "食料品の消費減税 飲食店に影響は",
-      "link": "https://news.yahoo.co.jp/pickup/6606551?source=rss",
-      "pubDate": "2026-12-17T03:45:17.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "雨水使ったフォー 味に深みとの声",
       "link": "https://news.yahoo.co.jp/pickup/6606545?source=rss",
       "pubDate": "2026-12-17T03:11:37.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "日立企業CM なじみの歌声消える",
-      "link": "https://news.yahoo.co.jp/pickup/6606543?source=rss",
-      "pubDate": "2026-12-17T02:56:24.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "金正恩氏体制15年 独裁固める",
-      "link": "https://news.yahoo.co.jp/pickup/6606539?source=rss",
-      "pubDate": "2026-12-17T02:46:55.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "米4州司法長官ら 米中AI大手提訴",
-      "link": "https://news.yahoo.co.jp/pickup/6606511?source=rss",
-      "pubDate": "2026-12-16T22:49:39.000Z"
     },
     {
       "category": "デジカメinfo",
@@ -218,36 +258,12 @@
       "pubDate": "2026-12-16T14:10:05.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "AI同士が雑談するサイト 注目",
-      "link": "https://news.yahoo.co.jp/pickup/6606494?source=rss",
-      "pubDate": "2026-12-16T12:37:23.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "日本の探査機 試し撮りで火星写す",
-      "link": "https://news.yahoo.co.jp/pickup/6606452?source=rss",
-      "pubDate": "2026-12-16T07:06:18.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
       "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/post-1976.html",
       "pubDate": "2026-12-16T03:16:55.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "都心寒く感じても暖冬傾向 背景",
-      "link": "https://news.yahoo.co.jp/pickup/6606358?source=rss",
-      "pubDate": "2026-12-15T11:23:02.000Z"
     },
     {
       "category": "デジカメinfo",
@@ -264,22 +280,6 @@
       "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/1-47.html",
       "pubDate": "2026-12-15T07:59:13.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "鳥インフル防げるか ダチョウ研究",
-      "link": "https://news.yahoo.co.jp/pickup/6606291?source=rss",
-      "pubDate": "2026-12-15T00:28:27.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "フィリピンでウミガメ大量死 調査",
-      "link": "https://news.yahoo.co.jp/pickup/6606258?source=rss",
-      "pubDate": "2026-12-14T12:53:22.000Z"
     }
   ]
 }
