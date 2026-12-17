@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-17T01:15:37.129Z",
+  "updatedAt": "2026-12-17T01:30:44.502Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+      "pubDate": "2026-12-17T01:20:39.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "愛されるロングセラー菓子の戦略",
+      "link": "https://news.yahoo.co.jp/pickup/6606530?source=rss",
+      "pubDate": "2026-12-17T01:15:29.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 充電ケースでタッチ操作できる　ワイヤレスイヤフォン「JBL TOUR PRO 3」がAmazonで32％オフ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news038.html",
+      "pubDate": "2026-12-17T01:00:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -56,22 +80,6 @@
       "title": "[ITmedia News] AIは税理士事務所の仕事を奪うのか？　業務システムを自作した税理士の答え",
       "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004083/",
       "pubDate": "2026-12-16T23:10:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 2028年末「専門家超えAI」誕生の確率50％超？　Anthropicが数理モデルで予測",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/17/news036.html",
-      "pubDate": "2026-12-16T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] “真のARグラス”の実力は？　アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004099/",
-      "pubDate": "2026-12-16T23:00:00.000Z"
     },
     {
       "category": "IT",
@@ -184,14 +192,6 @@
       "title": "韓国訪日客 初の年間1千万人超え",
       "link": "https://news.yahoo.co.jp/pickup/6606465?source=rss",
       "pubDate": "2026-12-16T08:24:28.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "塩パン 韓国スタイルで再ブーム",
-      "link": "https://news.yahoo.co.jp/pickup/6606462?source=rss",
-      "pubDate": "2026-12-16T08:20:33.000Z"
     },
     {
       "category": "科学",
