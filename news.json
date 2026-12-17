@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-17T04:15:47.709Z",
+  "updatedAt": "2026-12-17T04:30:47.511Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ピザハット、顧客データ407万件漏えい　カード番号の下4桁と有効期限も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004131/",
+      "pubDate": "2026-12-17T04:22:34.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ドコモ、5G SA障害3件で総務省へ事故報告書を提出　最大170万人に影響、原因と対策も発表",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news057.html",
+      "pubDate": "2026-12-17T04:22:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "地方税収の偏在是正で合意 国と都",
       "link": "https://news.yahoo.co.jp/pickup/6606557?source=rss",
       "pubDate": "2026-12-17T04:04:53.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 推し活旅行のキャンセル料やスマホ修理代に「ミニ保険」　日常の小さなリスクに備える　なっトクマネー",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/17/2000004130/",
+      "pubDate": "2026-12-17T04:02:25.000Z"
     },
     {
       "category": "経済",
@@ -32,14 +56,6 @@
       "title": "[ITmedia ビジネスオンライン] 三井不動産が「おせっかいな大家」を自認するワケ　植田俊社長が語ったこと",
       "link": "https://www.itmedia.co.jp/business/articles/2612/17/news041.html",
       "pubDate": "2026-12-17T03:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004125/",
-      "pubDate": "2026-12-17T03:18:42.000Z"
     },
     {
       "category": "国内",
@@ -88,22 +104,6 @@
       "title": "金正恩氏体制15年 独裁固める",
       "link": "https://news.yahoo.co.jp/pickup/6606539?source=rss",
       "pubDate": "2026-12-17T02:46:55.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AppleとMicron、米国製メモリで提携拡大　自社製5Gモデム向け、85億ドル規模",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/",
-      "pubDate": "2026-12-17T02:34:06.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] HUION、16K筆圧ペンを備えたエントリー12.2型液晶ペンタブレット「Kamvas 12（Gen3）」",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/17/news054.html",
-      "pubDate": "2026-12-17T02:29:00.000Z"
     },
     {
       "category": "経済",
