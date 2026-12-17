@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-17T08:45:37.046Z",
+  "updatedAt": "2026-12-17T09:00:58.576Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 2027年の「ブロードバンドユニバーサルサービス料」は2.2円から6.6円に値上げ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news077.html",
+      "pubDate": "2026-12-17T08:52:00.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "給付付き税額控除2/3国負担で合意",
+      "link": "https://news.yahoo.co.jp/pickup/6606591?source=rss",
+      "pubDate": "2026-12-17T08:45:13.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "ハマス襲撃の生存者 7億円当せん",
       "link": "https://news.yahoo.co.jp/pickup/6606585?source=rss",
       "pubDate": "2026-12-17T08:30:13.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 「プラットフォーム」でガッチリ守る――Intelが考えるサイバーセキュリティ",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/17/news075.html",
+      "pubDate": "2026-12-17T08:30:00.000Z"
     },
     {
       "category": "経済",
@@ -58,14 +82,6 @@
       "pubDate": "2026-12-17T07:36:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 【ITmedia Mobile25周年祝辞】IIJ：「みおふぉん」から日本初のフルMVNO、eSIMまで　多様な選択肢を提供",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news072.html",
-      "pubDate": "2026-12-17T06:56:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -80,14 +96,6 @@
       "title": "陸尉の遺族 殺されたと思っている",
       "link": "https://news.yahoo.co.jp/pickup/6606569?source=rss",
       "pubDate": "2026-12-17T06:34:08.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ドコモ、5G SA通信障害3件で「明確な補償は実施しない」方針　その理由は？",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news070.html",
-      "pubDate": "2026-12-17T06:25:00.000Z"
     },
     {
       "category": "経済",
@@ -152,14 +160,6 @@
       "title": "20-21日関東の平地でも雪の可能性",
       "link": "https://news.yahoo.co.jp/pickup/6606546?source=rss",
       "pubDate": "2026-12-17T03:11:25.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "自衛官逮捕 防衛相「極めて深刻」",
-      "link": "https://news.yahoo.co.jp/pickup/6606540?source=rss",
-      "pubDate": "2026-12-17T03:04:55.000Z"
     },
     {
       "category": "経済",
