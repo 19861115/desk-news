@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-17T04:45:33.875Z",
+  "updatedAt": "2026-12-17T05:00:57.044Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] PHPにまた「緊急」脆弱性、17日夜修正版公開へ　サポート中の全バージョンに影響",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004135/",
+      "pubDate": "2026-12-17T04:52:50.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] Hikvision、既存の電子黒板やディスプレイを手軽に“スマート化”できるAndroid搭載ワイヤレス画面共有キット",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/17/news059.html",
+      "pubDate": "2026-12-17T04:43:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 米4州、米中のAI大手を提訴　「核兵器開発競争」になぞらえ　十分な安全確保を要求",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004133/",
+      "pubDate": "2026-12-17T04:32:43.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -13,7 +37,7 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ドコモ、5G SA障害3件で総務省へ事故報告書を提出　最大170万人に影響、原因と対策も発表",
+      "title": "[ITmedia Mobile] ドコモ、5G SA障害3件で総務省へ事故報告書を提出　原因は「2つのソフトウェアバグ」",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news057.html",
       "pubDate": "2026-12-17T04:22:00.000Z"
     },
@@ -26,36 +50,12 @@
       "pubDate": "2026-12-17T04:04:53.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] 推し活旅行のキャンセル料やスマホ修理代に「ミニ保険」　日常の小さなリスクに備える　なっトクマネー",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/17/2000004130/",
-      "pubDate": "2026-12-17T04:02:25.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "食料品の消費減税 飲食店に影響は",
       "link": "https://news.yahoo.co.jp/pickup/6606551?source=rss",
       "pubDate": "2026-12-17T03:45:17.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 単品で買い足すより1万3860円安い　充電ケースとドングル付き「Poly Voyager Legend 50 USB-C +BT700」は誰に向くか",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/17/news055.html",
-      "pubDate": "2026-12-17T03:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 三井不動産が「おせっかいな大家」を自認するワケ　植田俊社長が語ったこと",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/17/news041.html",
-      "pubDate": "2026-12-17T03:30:00.000Z"
     },
     {
       "category": "国内",
