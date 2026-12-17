@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T03:15:36.136Z",
+  "updatedAt": "2026-12-17T03:30:52.950Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 電子契約「ジンジャーサイン」に不正アクセス、5社の契約書6件閲覧される",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004125/",
+      "pubDate": "2026-12-17T03:18:42.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -96,14 +104,6 @@
       "title": "[ITmedia News] タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委が指導",
       "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
       "pubDate": "2026-12-17T01:32:25.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
-      "pubDate": "2026-12-17T01:20:39.000Z"
     },
     {
       "category": "経済",
