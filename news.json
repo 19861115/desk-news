@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:01:08.813Z",
+  "updatedAt": "2026-12-17T10:15:36.380Z",
   "items": [
     {
       "category": "ITmedia",
@@ -202,6 +202,14 @@
       "pubDate": "2026-12-16T22:49:39.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンがFCCに未発表カメラ（EOS R9？）を登録（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/fcceos-r9.html",
+      "pubDate": "2026-12-16T14:10:05.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -218,12 +226,36 @@
       "pubDate": "2026-12-16T07:06:18.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1976.html",
+      "pubDate": "2026-12-16T03:16:55.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "都心寒く感じても暖冬傾向 背景",
       "link": "https://news.yahoo.co.jp/pickup/6606358?source=rss",
       "pubDate": "2026-12-15T11:23:02.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
+      "pubDate": "2026-12-15T09:25:24.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1-47.html",
+      "pubDate": "2026-12-15T07:59:13.000Z"
     },
     {
       "category": "科学",
@@ -240,6 +272,14 @@
       "title": "フィリピンでウミガメ大量死 調査",
       "link": "https://news.yahoo.co.jp/pickup/6606258?source=rss",
       "pubDate": "2026-12-14T12:53:22.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "DPReviewプロダクト･オブ･ザ・イヤー2026は「シグマ50-120mm F2.8 DC OS」が受賞（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/dpreview202650-120mm-f28-dc-os.html",
+      "pubDate": "2026-12-14T08:26:34.000Z"
     }
   ]
 }
