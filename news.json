@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T06:30:47.166Z",
+  "updatedAt": "2026-12-17T06:45:38.217Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "陸尉の遺族 殺されたと思っている",
+      "link": "https://news.yahoo.co.jp/pickup/6606569?source=rss",
+      "pubDate": "2026-12-17T06:34:08.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -96,14 +104,6 @@
       "title": "食料品の消費減税 飲食店に影響は",
       "link": "https://news.yahoo.co.jp/pickup/6606551?source=rss",
       "pubDate": "2026-12-17T03:45:17.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "「真相解明を」3尉の遺族コメント",
-      "link": "https://news.yahoo.co.jp/pickup/6606544?source=rss",
-      "pubDate": "2026-12-17T03:13:28.000Z"
     },
     {
       "category": "科学",
