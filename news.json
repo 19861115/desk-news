@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:15:39.360Z",
+  "updatedAt": "2026-12-17T02:30:47.215Z",
   "items": [
     {
       "category": "経済",
@@ -8,6 +8,14 @@
       "title": "羽田事故 一部乗客に指示伝わらず",
       "link": "https://news.yahoo.co.jp/pickup/6606533?source=rss",
       "pubDate": "2026-12-17T02:11:41.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
+      "pubDate": "2026-12-17T01:57:52.000Z"
     },
     {
       "category": "国内",
@@ -88,14 +96,6 @@
       "title": "極端な10年 グテレス氏最後の会見",
       "link": "https://news.yahoo.co.jp/pickup/6606520?source=rss",
       "pubDate": "2026-12-16T23:39:55.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 忍者ツールズの「忍者ブログ」に不正アクセス、メアドや暗号化パスワード流出",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004103/",
-      "pubDate": "2026-12-16T23:17:01.000Z"
     },
     {
       "category": "IT",
