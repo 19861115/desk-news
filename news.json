@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-17T09:15:37.311Z",
+  "updatedAt": "2026-12-17T09:30:47.783Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
+      "pubDate": "2026-12-17T09:23:31.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ドコモ通信障害で「5G SA離れ」を防げるか　坪谷副社長「品質の向上」「丁寧な説明」を重視",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news080.html",
+      "pubDate": "2026-12-17T09:13:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -50,14 +66,6 @@
       "pubDate": "2026-12-17T08:29:04.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] PHP「緊急」脆弱性でサービス一時停止、官民に広がる　シャドバやコドモン、図書館や消防サイトも",
-      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
-      "pubDate": "2026-12-17T08:05:43.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -80,14 +88,6 @@
       "title": "Google制裁金1600億円支払い合意",
       "link": "https://news.yahoo.co.jp/pickup/6606581?source=rss",
       "pubDate": "2026-12-17T07:56:15.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ハイエンド「OPPO Find X10」、楽天モバイルにMNP＋ポイント還元で2年実質約8万円に【スマホお得情報】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news073.html",
-      "pubDate": "2026-12-17T07:36:00.000Z"
     },
     {
       "category": "経済",
