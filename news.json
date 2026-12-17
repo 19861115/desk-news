@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-17T09:45:36.779Z",
+  "updatedAt": "2026-12-17T10:01:08.813Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 伊藤忠テクノソリューションズのクラウドサービスで認証情報漏えい　顧客システムに侵入試みた形跡も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004154/",
+      "pubDate": "2026-12-17T09:48:23.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ソニー銀行に不正アクセス、121人分の口座番号が漏えい　氏名や住所も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/",
+      "pubDate": "2026-12-17T09:39:01.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] LINEで発毛剤の塗り忘れを防ぐ　大正製薬がミニアプリ「まいにちリアップ」を提供",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news081.html",
+      "pubDate": "2026-12-17T09:35:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -34,14 +58,6 @@
       "pubDate": "2026-12-17T09:04:39.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 2027年の「ブロードバンドユニバーサルサービス料」は2.2円から6.6円に値上げ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news077.html",
-      "pubDate": "2026-12-17T08:52:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -58,14 +74,6 @@
       "pubDate": "2026-12-17T08:30:13.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 「プラットフォーム」でガッチリ守る――Intelが考えるサイバーセキュリティ",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/17/news075.html",
-      "pubDate": "2026-12-17T08:30:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -80,14 +88,6 @@
       "title": "ドコモ通信障害 欠陥とミス重なる",
       "link": "https://news.yahoo.co.jp/pickup/6606575?source=rss",
       "pubDate": "2026-12-17T08:01:17.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 半導体工場の「宿泊需要」つかめるか？　地酒が無料の「スーパーホテル」、広島・熊本・北海道の出店戦略",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/17/news042.html",
-      "pubDate": "2026-12-17T08:00:00.000Z"
     },
     {
       "category": "IT",
@@ -202,14 +202,6 @@
       "pubDate": "2026-12-16T22:49:39.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンがFCCに未発表カメラ（EOS R9？）を登録（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/fcceos-r9.html",
-      "pubDate": "2026-12-16T14:10:05.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -226,36 +218,12 @@
       "pubDate": "2026-12-16T07:06:18.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1976.html",
-      "pubDate": "2026-12-16T03:16:55.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "都心寒く感じても暖冬傾向 背景",
       "link": "https://news.yahoo.co.jp/pickup/6606358?source=rss",
       "pubDate": "2026-12-15T11:23:02.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
-      "pubDate": "2026-12-15T09:25:24.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1-47.html",
-      "pubDate": "2026-12-15T07:59:13.000Z"
     },
     {
       "category": "科学",
@@ -272,14 +240,6 @@
       "title": "フィリピンでウミガメ大量死 調査",
       "link": "https://news.yahoo.co.jp/pickup/6606258?source=rss",
       "pubDate": "2026-12-14T12:53:22.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "DPReviewプロダクト･オブ･ザ・イヤー2026は「シグマ50-120mm F2.8 DC OS」が受賞（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/dpreview202650-120mm-f28-dc-os.html",
-      "pubDate": "2026-12-14T08:26:34.000Z"
     }
   ]
 }
