@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T10:30:48.997Z",
+  "updatedAt": "2026-12-17T10:45:36.052Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "第3子1000万円案に反対半数 調査",
+      "link": "https://news.yahoo.co.jp/pickup/6606602?source=rss",
+      "pubDate": "2026-12-17T10:33:35.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -40,6 +48,14 @@
       "title": "[ITmedia Mobile] LINEで発毛剤の塗り忘れを防ぐ　大正製薬がミニアプリ「まいにちリアップ」を提供",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news081.html",
       "pubDate": "2026-12-17T09:35:00.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」のAF評価がレビュー担当者によって大きく異なる原因を解明（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6af-1.html",
+      "pubDate": "2026-12-17T09:33:07.000Z"
     },
     {
       "category": "国際",
@@ -154,14 +170,6 @@
       "pubDate": "2026-12-17T05:36:19.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "地方税収の偏在是正で合意 国と都",
-      "link": "https://news.yahoo.co.jp/pickup/6606557?source=rss",
-      "pubDate": "2026-12-17T04:04:53.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -272,14 +280,6 @@
       "title": "フィリピンでウミガメ大量死 調査",
       "link": "https://news.yahoo.co.jp/pickup/6606258?source=rss",
       "pubDate": "2026-12-14T12:53:22.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "DPReviewプロダクト･オブ･ザ・イヤー2026は「シグマ50-120mm F2.8 DC OS」が受賞（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/dpreview202650-120mm-f28-dc-os.html",
-      "pubDate": "2026-12-14T08:26:34.000Z"
     }
   ]
 }
