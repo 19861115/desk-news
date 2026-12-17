@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-17T05:30:47.647Z",
+  "updatedAt": "2026-12-17T05:45:37.002Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "建設業界のAI 若手成長どう支える",
+      "link": "https://news.yahoo.co.jp/pickup/6606549?source=rss",
+      "pubDate": "2026-12-17T05:36:58.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "英BBC 受信料全世帯から徴収へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606563?source=rss",
+      "pubDate": "2026-12-17T05:36:19.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -178,14 +194,6 @@
       "pubDate": "2026-12-16T14:10:05.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "G20 米大統領の「G2」演出目立つ",
-      "link": "https://news.yahoo.co.jp/pickup/6606499?source=rss",
-      "pubDate": "2026-12-16T13:44:19.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -224,14 +232,6 @@
       "title": "EU AIによる解雇禁止へ法案提案",
       "link": "https://news.yahoo.co.jp/pickup/6606424?source=rss",
       "pubDate": "2026-12-16T02:52:25.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "ChatGPTにPC操作代行で新機能",
-      "link": "https://news.yahoo.co.jp/pickup/6606380?source=rss",
-      "pubDate": "2026-12-15T14:04:09.000Z"
     },
     {
       "category": "科学",
