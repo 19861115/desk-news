@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T06:45:38.217Z",
+  "updatedAt": "2026-12-17T07:00:58.136Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "個人金融資産 2522兆円で過去最高",
+      "link": "https://news.yahoo.co.jp/pickup/6606572?source=rss",
+      "pubDate": "2026-12-17T06:54:57.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -10,12 +18,28 @@
       "pubDate": "2026-12-17T06:34:08.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ドコモ、5G SA通信障害3件で「明確な補償は実施しない」方針　その理由は？",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news070.html",
+      "pubDate": "2026-12-17T06:25:00.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "明治 来年2月から100品値上げへ",
       "link": "https://news.yahoo.co.jp/pickup/6606566?source=rss",
       "pubDate": "2026-12-17T06:23:07.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] aiwa、Celeronを搭載したエントリー10.1型タブレット　法人向けに先行で販売",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/17/news069.html",
+      "pubDate": "2026-12-17T06:16:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -64,30 +88,6 @@
       "title": "[ITmedia PC USER] MSIが創立40周年記念デザインのPCパーツ5製品を投入　「りゅう座」モチーフのデザインを採用",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/17/news065.html",
       "pubDate": "2026-12-17T05:29:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Ottocast、ミラーリング対応のドラレコ一体型ディスプレイオーディオ発売　クーポンで約35％オフ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/17/news053.html",
-      "pubDate": "2026-12-17T05:27:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "角川シネマ有楽町 1月24日で閉館",
-      "link": "https://news.yahoo.co.jp/pickup/6606560?source=rss",
-      "pubDate": "2026-12-17T05:02:08.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AIエージェントのID管理が「限界」に　大企業の3分の1がブロックチェーン導入へ【IDC予測】",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
-      "pubDate": "2026-12-17T05:00:00.000Z"
     },
     {
       "category": "国内",
