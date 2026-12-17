@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T04:00:55.177Z",
+  "updatedAt": "2026-12-17T04:15:47.709Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "地方税収の偏在是正で合意 国と都",
+      "link": "https://news.yahoo.co.jp/pickup/6606557?source=rss",
+      "pubDate": "2026-12-17T04:04:53.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -136,14 +144,6 @@
       "title": "新免税制度 買い物控える訪日客",
       "link": "https://news.yahoo.co.jp/pickup/6606522?source=rss",
       "pubDate": "2026-12-17T00:13:11.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "自衛官ら逮捕 傷害致死容疑も視野",
-      "link": "https://news.yahoo.co.jp/pickup/6606519?source=rss",
-      "pubDate": "2026-12-16T23:42:35.000Z"
     },
     {
       "category": "国際",
