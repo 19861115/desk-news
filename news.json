@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-17T00:01:09.364Z",
+  "updatedAt": "2026-12-17T00:15:38.126Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "新免税制度 買い物控える訪日客",
+      "link": "https://news.yahoo.co.jp/pickup/6606522?source=rss",
+      "pubDate": "2026-12-17T00:13:11.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -176,14 +184,6 @@
       "title": "塩パン 韓国スタイルで再ブーム",
       "link": "https://news.yahoo.co.jp/pickup/6606462?source=rss",
       "pubDate": "2026-12-16T08:20:33.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "エーザイ 39年ぶりにトップ交代",
-      "link": "https://news.yahoo.co.jp/pickup/6606460?source=rss",
-      "pubDate": "2026-12-16T08:08:36.000Z"
     },
     {
       "category": "国際",
