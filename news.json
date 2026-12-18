@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-18T03:01:13.186Z",
+  "updatedAt": "2026-12-18T03:15:40.063Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ジャングリア「年パス」発売 狙い",
+      "link": "https://news.yahoo.co.jp/pickup/6606666?source=rss",
+      "pubDate": "2026-12-18T03:04:16.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "日銀 政策金利1.5%に引き上げへ",
+      "link": "https://news.yahoo.co.jp/pickup/6606671?source=rss",
+      "pubDate": "2026-12-18T02:59:33.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -146,14 +162,6 @@
       "pubDate": "2026-12-17T22:47:35.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "玩具商戦「キダルト」層に存在感",
-      "link": "https://news.yahoo.co.jp/pickup/6606633?source=rss",
-      "pubDate": "2026-12-17T22:42:12.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -176,14 +184,6 @@
       "title": "非公選制の貴族院廃止 英首相計画",
       "link": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
       "pubDate": "2026-12-17T13:49:15.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ECBが0.25%利上げ決定 今年3回目",
-      "link": "https://news.yahoo.co.jp/pickup/6606618?source=rss",
-      "pubDate": "2026-12-17T13:46:01.000Z"
     },
     {
       "category": "科学",
@@ -218,6 +218,14 @@
       "pubDate": "2026-12-17T10:18:38.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」のAF評価がレビュー担当者によって大きく異なる原因を解明（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6af-1.html",
+      "pubDate": "2026-12-17T09:33:07.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -240,6 +248,38 @@
       "title": "雨水使ったフォー 味に深みとの声",
       "link": "https://news.yahoo.co.jp/pickup/6606545?source=rss",
       "pubDate": "2026-12-17T03:11:37.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンがFCCに未発表カメラ（EOS R9？）を登録（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/fcceos-r9.html",
+      "pubDate": "2026-12-16T14:10:05.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1976.html",
+      "pubDate": "2026-12-16T03:16:55.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
+      "pubDate": "2026-12-15T09:25:24.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1-47.html",
+      "pubDate": "2026-12-15T07:59:13.000Z"
     }
   ]
 }
