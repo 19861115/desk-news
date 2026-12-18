@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-18T05:01:00.966Z",
+  "updatedAt": "2026-12-18T05:15:53.297Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "私的訓練参加 当面見合わせを指示",
+      "link": "https://news.yahoo.co.jp/pickup/6606688?source=rss",
+      "pubDate": "2026-12-18T05:12:04.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "天皇ご一家の新たな愛犬写真公開",
+      "link": "https://news.yahoo.co.jp/pickup/6606687?source=rss",
+      "pubDate": "2026-12-18T05:05:06.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "住宅ローン 日銀利上げでどうなる",
+      "link": "https://news.yahoo.co.jp/pickup/6606689?source=rss",
+      "pubDate": "2026-12-18T05:02:30.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -74,14 +98,6 @@
       "pubDate": "2026-12-18T03:04:16.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "日銀 政策金利1.5%に引き上げへ",
-      "link": "https://news.yahoo.co.jp/pickup/6606671?source=rss",
-      "pubDate": "2026-12-18T02:59:33.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -112,22 +128,6 @@
       "title": "避難所「TKBB」48h以内に確保へ",
       "link": "https://news.yahoo.co.jp/pickup/6606662?source=rss",
       "pubDate": "2026-12-18T02:30:17.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "電子記録提出巡る起訴 取り消しへ",
-      "link": "https://news.yahoo.co.jp/pickup/6606660?source=rss",
-      "pubDate": "2026-12-18T02:00:48.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "卓越大落選の東大 財務運営に懸念",
-      "link": "https://news.yahoo.co.jp/pickup/6606655?source=rss",
-      "pubDate": "2026-12-18T01:15:24.000Z"
     },
     {
       "category": "国際",
@@ -218,14 +218,6 @@
       "pubDate": "2026-12-17T10:18:38.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」のAF評価がレビュー担当者によって大きく異なる原因を解明（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6af-1.html",
-      "pubDate": "2026-12-17T09:33:07.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -248,38 +240,6 @@
       "title": "雨水使ったフォー 味に深みとの声",
       "link": "https://news.yahoo.co.jp/pickup/6606545?source=rss",
       "pubDate": "2026-12-17T03:11:37.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンがFCCに未発表カメラ（EOS R9？）を登録（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/fcceos-r9.html",
-      "pubDate": "2026-12-16T14:10:05.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1976.html",
-      "pubDate": "2026-12-16T03:16:55.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
-      "pubDate": "2026-12-15T09:25:24.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1-47.html",
-      "pubDate": "2026-12-15T07:59:13.000Z"
     }
   ]
 }
