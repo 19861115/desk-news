@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-18T02:30:50.379Z",
+  "updatedAt": "2026-12-18T02:45:45.762Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "メタ「Muse」企業版投入へ 報道",
+      "link": "https://news.yahoo.co.jp/pickup/6606664?source=rss",
+      "pubDate": "2026-12-18T02:37:17.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "小泉防衛相「3回の報告はメール」",
+      "link": "https://news.yahoo.co.jp/pickup/6606663?source=rss",
+      "pubDate": "2026-12-18T02:32:33.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "避難所「TKBB」48h以内に確保へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606662?source=rss",
+      "pubDate": "2026-12-18T02:30:17.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -72,22 +96,6 @@
       "title": "日本 ウに5600億円の追加支援",
       "link": "https://news.yahoo.co.jp/pickup/6606652?source=rss",
       "pubDate": "2026-12-18T00:53:02.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "防衛相 監察で私の責任も明らかに",
-      "link": "https://news.yahoo.co.jp/pickup/6606651?source=rss",
-      "pubDate": "2026-12-18T00:32:11.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "日本版DBSシステム改修へ101億円",
-      "link": "https://news.yahoo.co.jp/pickup/6606649?source=rss",
-      "pubDate": "2026-12-18T00:27:55.000Z"
     },
     {
       "category": "国際",
@@ -232,14 +240,6 @@
       "title": "Google制裁金1600億円支払い合意",
       "link": "https://news.yahoo.co.jp/pickup/6606581?source=rss",
       "pubDate": "2026-12-17T07:56:15.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "建設業界のAI 若手成長どう支える",
-      "link": "https://news.yahoo.co.jp/pickup/6606549?source=rss",
-      "pubDate": "2026-12-17T05:36:58.000Z"
     },
     {
       "category": "科学",
