@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T04:45:56.192Z",
+  "updatedAt": "2026-12-18T05:01:00.966Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 年末年始は「サービスを止める」　相次ぐサイバー攻撃受け「計画停止」広がる",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004180/",
+      "pubDate": "2026-12-18T04:55:19.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -29,6 +37,14 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] Microsoftが「Windows 11」の12月更新をインストールできない問題の解消手順を案内　自動修復できない場合は「回復」を",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news076.html",
+      "pubDate": "2026-12-18T04:30:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
       "title": "[ITmedia Mobile] 12GBメモリと約5030万画素ライカカメラを搭載した「AQUOS R9（整備済み品）」が6万円",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news080.html",
       "pubDate": "2026-12-18T03:45:00.000Z"
@@ -48,22 +64,6 @@
       "title": "[ITmedia Mobile] 185Hz駆動ディスプレイと2億画素カメラを備えた「POCO F9 Pro 5G」が5％オフの11万3810円に",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news079.html",
       "pubDate": "2026-12-18T03:38:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] GIGABYTE、Ryzen 7＋RTX 5080搭載ゲーミングデスクトップ「AORUS PRIME 5」の新モデル",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news078.html",
-      "pubDate": "2026-12-18T03:24:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ライカ5倍望遠カメラやFeliCaに対応した「Xiaomi 15T Pro（12GB＋512GB）」が6％オフの11万2482円に",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news077.html",
-      "pubDate": "2026-12-18T03:21:00.000Z"
     },
     {
       "category": "経済",
@@ -218,6 +218,14 @@
       "pubDate": "2026-12-17T10:18:38.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」のAF評価がレビュー担当者によって大きく異なる原因を解明（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6af-1.html",
+      "pubDate": "2026-12-17T09:33:07.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -240,6 +248,38 @@
       "title": "雨水使ったフォー 味に深みとの声",
       "link": "https://news.yahoo.co.jp/pickup/6606545?source=rss",
       "pubDate": "2026-12-17T03:11:37.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンがFCCに未発表カメラ（EOS R9？）を登録（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/fcceos-r9.html",
+      "pubDate": "2026-12-16T14:10:05.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1976.html",
+      "pubDate": "2026-12-16T03:16:55.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
+      "pubDate": "2026-12-15T09:25:24.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1-47.html",
+      "pubDate": "2026-12-15T07:59:13.000Z"
     }
   ]
 }
