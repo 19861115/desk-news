@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-18T02:45:45.762Z",
+  "updatedAt": "2026-12-18T03:01:13.186Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "20日から関東で雪予報 寒暖差注意",
+      "link": "https://news.yahoo.co.jp/pickup/6606665?source=rss",
+      "pubDate": "2026-12-18T02:53:38.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 防衛費66兆円でも「急激な変化ない」　三菱重工社長が語る原子力潜水艦への対応方針",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news060.html",
+      "pubDate": "2026-12-18T02:45:00.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -8,6 +24,22 @@
       "title": "メタ「Muse」企業版投入へ 報道",
       "link": "https://news.yahoo.co.jp/pickup/6606664?source=rss",
       "pubDate": "2026-12-18T02:37:17.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Meta「Muse」がリアルタイム音声対話に対応　表情が変わるアバターと旅行計画や面接練習",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news075.html",
+      "pubDate": "2026-12-18T02:36:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] エイサー、Core Ultra 5／7を備えた14型／15.6型ビジネスノート",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news074.html",
+      "pubDate": "2026-12-18T02:35:00.000Z"
     },
     {
       "category": "国内",
@@ -50,30 +82,6 @@
       "pubDate": "2026-12-18T01:39:55.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/",
-      "pubDate": "2026-12-18T01:36:44.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 11月の大規模障害、結局何が原因なのか？　5割のIT責任者が「拙速なパッチ」を選ぶ",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html",
-      "pubDate": "2026-12-18T01:35:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] なぜ、8割超の非IT部門が技術人材を増やしたのか　Gartnerが分析",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news046.html",
-      "pubDate": "2026-12-18T01:35:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -88,14 +96,6 @@
       "title": "11月の消費者物価指数 2.6%上昇",
       "link": "https://news.yahoo.co.jp/pickup/6606653?source=rss",
       "pubDate": "2026-12-18T01:12:48.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "日本 ウに5600億円の追加支援",
-      "link": "https://news.yahoo.co.jp/pickup/6606652?source=rss",
-      "pubDate": "2026-12-18T00:53:02.000Z"
     },
     {
       "category": "国際",
@@ -218,14 +218,6 @@
       "pubDate": "2026-12-17T10:18:38.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」のAF評価がレビュー担当者によって大きく異なる原因を解明（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6af-1.html",
-      "pubDate": "2026-12-17T09:33:07.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -248,38 +240,6 @@
       "title": "雨水使ったフォー 味に深みとの声",
       "link": "https://news.yahoo.co.jp/pickup/6606545?source=rss",
       "pubDate": "2026-12-17T03:11:37.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンがFCCに未発表カメラ（EOS R9？）を登録（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/fcceos-r9.html",
-      "pubDate": "2026-12-16T14:10:05.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1976.html",
-      "pubDate": "2026-12-16T03:16:55.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
-      "pubDate": "2026-12-15T09:25:24.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ハッセルブラッドのアプリの対応機種に1インチセンサーの未発表カメラが追加（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1-47.html",
-      "pubDate": "2026-12-15T07:59:13.000Z"
     }
   ]
 }
