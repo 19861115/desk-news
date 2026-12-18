@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T11:15:42.503Z",
+  "updatedAt": "2026-12-18T11:30:52.153Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "銀行で預金金利の引き上げ相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6606729?source=rss",
+      "pubDate": "2026-12-18T11:16:52.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -112,14 +120,6 @@
       "title": "魚なぜDHA豊富 甲南大など研究",
       "link": "https://news.yahoo.co.jp/pickup/6606702?source=rss",
       "pubDate": "2026-12-18T06:55:27.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "減税 外食は3度目の縮小局面に?",
-      "link": "https://news.yahoo.co.jp/pickup/6606700?source=rss",
-      "pubDate": "2026-12-18T06:31:14.000Z"
     },
     {
       "category": "経済",
