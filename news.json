@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T01:00:57.167Z",
+  "updatedAt": "2026-12-18T01:15:41.595Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "11月の消費者物価指数 2.6%上昇",
+      "link": "https://news.yahoo.co.jp/pickup/6606653?source=rss",
+      "pubDate": "2026-12-18T01:12:48.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -208,14 +216,6 @@
       "title": "富士フイルム「X-T6」のAF評価がレビュー担当者によって大きく異なる原因を解明（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/x-t6af-1.html",
       "pubDate": "2026-12-17T09:33:07.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "新型パジェロ発売 7000台超を受注",
-      "link": "https://news.yahoo.co.jp/pickup/6606588?source=rss",
-      "pubDate": "2026-12-17T08:29:04.000Z"
     },
     {
       "category": "IT",
