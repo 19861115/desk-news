@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-18T09:45:40.936Z",
+  "updatedAt": "2026-12-18T10:01:11.764Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "原潜導入 総合的に検討と官房長官",
+      "link": "https://news.yahoo.co.jp/pickup/6606724?source=rss",
+      "pubDate": "2026-12-18T09:49:29.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] メルカリやメルペイなどの顧客情報流出か　7216人分の氏名や住所など　APIの設定ミスで",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
+      "pubDate": "2026-12-18T09:36:06.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] Node.js 26に「緊急」の脆弱性、更新だけでは終わらない、全プロセスの再起動を",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news097.html",
+      "pubDate": "2026-12-18T09:30:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -13,17 +37,17 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「INFOBAR ZERO」はメーカーには作れない“好き”から始まったプロジェクト　復活の舞台裏をKDDI砂原哲氏に聞く",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news103.html",
+      "pubDate": "2026-12-18T09:20:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
       "title": "[ITmedia Mobile] JR東日本の「JRE ID」が少なくとも約1.3万人分流出　ネット予約「えきねっと」経由で",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news102.html",
       "pubDate": "2026-12-18T08:45:00.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
-      "pubDate": "2026-12-18T08:41:39.000Z"
     },
     {
       "category": "ITmedia",
@@ -34,28 +58,12 @@
       "pubDate": "2026-12-18T08:22:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「UGREEN 300W 8ポート デスクトップ充電器」があれば、ノートPCやスマホなど複数の機器を1台でまとめて充電できる",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news099.html",
-      "pubDate": "2026-12-18T08:01:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "関東に雪予報 都心で積雪の可能性",
       "link": "https://news.yahoo.co.jp/pickup/6606708?source=rss",
       "pubDate": "2026-12-18T08:00:14.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] PHP脆弱性で即日終了したゲーム「ワールドクエスト」　運営者に聞いた当時の葛藤──決断までの20分",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004113/",
-      "pubDate": "2026-12-18T08:00:00.000Z"
     },
     {
       "category": "国内",
@@ -74,28 +82,12 @@
       "pubDate": "2026-12-18T07:43:16.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 「SwitchBot ハブ4」をハブ3ユーザーが試して分かったこと　AI音声「Kata」は“割と使える”が、設定のハードルは高い",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news086.html",
-      "pubDate": "2026-12-18T07:40:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "ソニー生命 新たな金銭詐取が判明",
       "link": "https://news.yahoo.co.jp/pickup/6606699?source=rss",
       "pubDate": "2026-12-18T07:38:47.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが「GFX180」を2027年前半に発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/gfx1802027.html",
-      "pubDate": "2026-12-18T07:35:17.000Z"
     },
     {
       "category": "科学",
@@ -120,14 +112,6 @@
       "title": "ジャングリア「年パス」導入理由",
       "link": "https://news.yahoo.co.jp/pickup/6606697?source=rss",
       "pubDate": "2026-12-18T06:12:22.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "警視庁 1960年以来の警察署再編へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606694?source=rss",
-      "pubDate": "2026-12-18T05:43:57.000Z"
     },
     {
       "category": "国内",
@@ -242,14 +226,6 @@
       "pubDate": "2026-12-17T10:18:38.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」のAF評価がレビュー担当者によって大きく異なる原因を解明（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6af-1.html",
-      "pubDate": "2026-12-17T09:33:07.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -264,22 +240,6 @@
       "title": "Google制裁金1600億円支払い合意",
       "link": "https://news.yahoo.co.jp/pickup/6606581?source=rss",
       "pubDate": "2026-12-17T07:56:15.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンがFCCに未発表カメラ（EOS R9？）を登録（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/fcceos-r9.html",
-      "pubDate": "2026-12-16T14:10:05.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1976.html",
-      "pubDate": "2026-12-16T03:16:55.000Z"
     }
   ]
 }
