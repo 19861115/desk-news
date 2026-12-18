@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T07:45:45.196Z",
+  "updatedAt": "2026-12-18T08:01:00.734Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "新たな安保3文書 政府が閣議決定",
+      "link": "https://news.yahoo.co.jp/pickup/6606707?source=rss",
+      "pubDate": "2026-12-18T07:52:50.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -10,20 +18,20 @@
       "pubDate": "2026-12-18T07:43:16.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 「SwitchBot ハブ4」をハブ3ユーザーが試して分かったこと　AI音声「Kata」は“割と使える”が、設定のハードルは高い",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news086.html",
+      "pubDate": "2026-12-18T07:40:00.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "ソニー生命 新たな金銭詐取が判明",
       "link": "https://news.yahoo.co.jp/pickup/6606699?source=rss",
       "pubDate": "2026-12-18T07:38:47.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "政府 新たな安保3文書を閣議決定",
-      "link": "https://news.yahoo.co.jp/pickup/6606706?source=rss",
-      "pubDate": "2026-12-18T07:32:59.000Z"
     },
     {
       "category": "ITmedia",
@@ -64,14 +72,6 @@
       "title": "魚なぜDHA豊富 甲南大など研究",
       "link": "https://news.yahoo.co.jp/pickup/6606702?source=rss",
       "pubDate": "2026-12-18T06:55:27.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Google検索、ログインしないと4ページ目が見られない？　報告相次ぐ　同社「定期的に対策を講じている」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004188/",
-      "pubDate": "2026-12-18T06:38:08.000Z"
     },
     {
       "category": "経済",
