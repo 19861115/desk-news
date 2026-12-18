@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T01:15:41.595Z",
+  "updatedAt": "2026-12-18T01:30:51.631Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "卓越大落選の東大 財務運営に懸念",
+      "link": "https://news.yahoo.co.jp/pickup/6606655?source=rss",
+      "pubDate": "2026-12-18T01:15:24.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +16,22 @@
       "title": "11月の消費者物価指数 2.6%上昇",
       "link": "https://news.yahoo.co.jp/pickup/6606653?source=rss",
       "pubDate": "2026-12-18T01:12:48.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Gmail、「他社メアドを送信元に」機能廃止を撤回　ユーザーの声を受け存続へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004171/",
+      "pubDate": "2026-12-18T01:03:49.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 【ワークマン】3900円の「デイクロスバックパック」　日常利用から旅行まで対応",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news056.html",
+      "pubDate": "2026-12-18T01:00:00.000Z"
     },
     {
       "category": "国内",
@@ -90,22 +114,6 @@
       "pubDate": "2026-12-17T23:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 10年前の「iPhone 7」が女子中高生に人気のワケ　“エモい”写りの正体と「完璧すぎない写真」を求める流れ",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news030.html",
-      "pubDate": "2026-12-17T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] SBI系提供の銀行アプリに不正アクセス　脆弱性の修正が間に合わなかった5行で口座番号やトークンなど漏えいか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004170/",
-      "pubDate": "2026-12-17T22:58:58.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -136,14 +144,6 @@
       "title": "玩具商戦「キダルト」層に存在感",
       "link": "https://news.yahoo.co.jp/pickup/6606633?source=rss",
       "pubDate": "2026-12-17T22:42:12.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "関東で寒さ和らぐ 20-21日は雪か",
-      "link": "https://news.yahoo.co.jp/pickup/6606634?source=rss",
-      "pubDate": "2026-12-17T22:37:38.000Z"
     },
     {
       "category": "国際",
