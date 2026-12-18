@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-18T06:45:42.616Z",
+  "updatedAt": "2026-12-18T07:01:02.133Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "魚なぜDHA豊富 甲南大など研究",
+      "link": "https://news.yahoo.co.jp/pickup/6606702?source=rss",
+      "pubDate": "2026-12-18T06:55:27.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Google検索、ログインしないと4ページ目が見られない？　報告相次ぐ　同社「定期的に対策を講じている」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004188/",
+      "pubDate": "2026-12-18T06:38:08.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -10,12 +26,28 @@
       "pubDate": "2026-12-18T06:31:14.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] MOTTERU、1.5m長の巻取り式USB Type-Cケーブル",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news090.html",
+      "pubDate": "2026-12-18T06:29:00.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "中継・日銀総裁会見 利上げ決定",
       "link": "https://news.yahoo.co.jp/pickup/6606698?source=rss",
       "pubDate": "2026-12-18T06:28:33.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] アンカー、ノートPCのバッテリー劣化を抑制できるUSB充電器",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news089.html",
+      "pubDate": "2026-12-18T06:23:00.000Z"
     },
     {
       "category": "経済",
@@ -74,36 +106,12 @@
       "pubDate": "2026-12-18T05:02:30.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 年末年始は「サービスを止める」　相次ぐサイバー攻撃受け「計画停止」広がる",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004180/",
-      "pubDate": "2026-12-18T04:59:56.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "日銀が1.5%に利上げ あなたの声は",
       "link": "https://news.yahoo.co.jp/pickup/6606682?source=rss",
       "pubDate": "2026-12-18T04:38:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] Microsoftが「Windows 11」の12月更新をインストールできない問題の解消手順を案内　自動修復できない場合は「回復」を",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news076.html",
-      "pubDate": "2026-12-18T04:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 12GBメモリと約5030万画素ライカカメラを搭載した「AQUOS R9（整備済み品）」が6万円",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news080.html",
-      "pubDate": "2026-12-18T03:45:00.000Z"
     },
     {
       "category": "国内",
@@ -144,6 +152,14 @@
       "title": "なぜ各地で「120年に1度」の開花",
       "link": "https://news.yahoo.co.jp/pickup/6606637?source=rss",
       "pubDate": "2026-12-17T22:56:47.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米国の人口増加率 過去最低を更新",
+      "link": "https://news.yahoo.co.jp/pickup/6606636?source=rss",
+      "pubDate": "2026-12-17T22:53:26.000Z"
     },
     {
       "category": "科学",
@@ -218,14 +234,6 @@
       "pubDate": "2026-12-17T09:33:07.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "中国G20外交 人民日報に見る意図",
-      "link": "https://news.yahoo.co.jp/pickup/6606592?source=rss",
-      "pubDate": "2026-12-17T09:32:47.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -240,14 +248,6 @@
       "title": "Google制裁金1600億円支払い合意",
       "link": "https://news.yahoo.co.jp/pickup/6606581?source=rss",
       "pubDate": "2026-12-17T07:56:15.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "雨水使ったフォー 味に深みとの声",
-      "link": "https://news.yahoo.co.jp/pickup/6606545?source=rss",
-      "pubDate": "2026-12-17T03:11:37.000Z"
     },
     {
       "category": "デジカメinfo",
