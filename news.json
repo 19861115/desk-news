@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T06:00:59.299Z",
+  "updatedAt": "2026-12-18T06:15:38.419Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ジャングリア「年パス」導入理由",
+      "link": "https://news.yahoo.co.jp/pickup/6606697?source=rss",
+      "pubDate": "2026-12-18T06:12:22.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -96,14 +104,6 @@
       "title": "[ITmedia ビジネスオンライン] 三菱重工社長、防衛費66兆円に対し「当社に急激な変化ない」　原子力潜水艦への対応方針は？",
       "link": "https://www.itmedia.co.jp/business/articles/2612/18/news060.html",
       "pubDate": "2026-12-18T03:45:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ジャングリア「年パス」発売 狙い",
-      "link": "https://news.yahoo.co.jp/pickup/6606666?source=rss",
-      "pubDate": "2026-12-18T03:04:16.000Z"
     },
     {
       "category": "国内",
