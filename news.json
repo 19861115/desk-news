@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-18T00:01:10.352Z",
+  "updatedAt": "2026-12-18T00:15:39.130Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "無人餃子店が激減 ブームなぜ終了",
+      "link": "https://news.yahoo.co.jp/pickup/6606647?source=rss",
+      "pubDate": "2026-12-18T00:13:00.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "東横INNなぜぬいぐるみ専用ベッド",
+      "link": "https://news.yahoo.co.jp/pickup/6606645?source=rss",
+      "pubDate": "2026-12-18T00:05:02.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -216,22 +232,6 @@
       "title": "Google制裁金1600億円支払い合意",
       "link": "https://news.yahoo.co.jp/pickup/6606581?source=rss",
       "pubDate": "2026-12-17T07:56:15.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "個人金融資産 2522兆円で過去最高",
-      "link": "https://news.yahoo.co.jp/pickup/6606572?source=rss",
-      "pubDate": "2026-12-17T06:54:57.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "明治 来年2月から100品値上げへ",
-      "link": "https://news.yahoo.co.jp/pickup/6606566?source=rss",
-      "pubDate": "2026-12-17T06:23:07.000Z"
     },
     {
       "category": "IT",
