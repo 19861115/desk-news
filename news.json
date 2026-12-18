@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-18T07:15:41.725Z",
+  "updatedAt": "2026-12-18T07:30:48.156Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 山善のチューナーレスTV「QRK-43TL4K5」があれば、YouTubeやNetflixを43型の4K画面で楽しめる",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news094.html",
+      "pubDate": "2026-12-18T07:06:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 「HHKBパーフェクトセット」が期間限定で再登場！　本体＋オプション4点が約20％オフ、最大1万2590円お得に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news091.html",
+      "pubDate": "2026-12-18T07:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 約1.1kgの軽さと最大30時間駆動を両立させた14型Copilot+ PC「LG gram 14」なら充電器を持たずに1日中使える",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news093.html",
+      "pubDate": "2026-12-18T06:59:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「UGREEN Zapix 25W 2in1ワイヤレス充電器」があれば、iPhoneとAirPodsをケーブルなしで同時充電できる",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news092.html",
+      "pubDate": "2026-12-18T06:56:00.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -26,28 +58,12 @@
       "pubDate": "2026-12-18T06:31:14.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] MOTTERU、1.5m長の巻取り式USB Type-Cケーブル",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news090.html",
-      "pubDate": "2026-12-18T06:29:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "中継・日銀総裁会見 利上げ決定",
       "link": "https://news.yahoo.co.jp/pickup/6606698?source=rss",
       "pubDate": "2026-12-18T06:28:33.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] アンカー、ノートPCのバッテリー劣化を抑制できるUSB充電器",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news089.html",
-      "pubDate": "2026-12-18T06:23:00.000Z"
     },
     {
       "category": "経済",
@@ -58,28 +74,12 @@
       "pubDate": "2026-12-18T06:12:22.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] Aladdin X、声で家電を操作できるスマート音声アシスタント「Aladdin X Home Hub」",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news085.html",
-      "pubDate": "2026-12-18T06:06:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "警視庁 1960年以来の警察署再編へ",
       "link": "https://news.yahoo.co.jp/pickup/6606694?source=rss",
       "pubDate": "2026-12-18T05:43:57.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「Yahoo! JAPAN ID」新規登録時に「LINEアカウント連携」が必要に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
-      "pubDate": "2026-12-18T05:31:45.000Z"
     },
     {
       "category": "国内",
