@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T00:45:41.779Z",
+  "updatedAt": "2026-12-18T01:00:57.167Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "日本 ウに5600億円の追加支援",
+      "link": "https://news.yahoo.co.jp/pickup/6606652?source=rss",
+      "pubDate": "2026-12-18T00:53:02.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -128,14 +136,6 @@
       "title": "関東で寒さ和らぐ 20-21日は雪か",
       "link": "https://news.yahoo.co.jp/pickup/6606634?source=rss",
       "pubDate": "2026-12-17T22:37:38.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "2027年度予算案 140兆円超見込み",
-      "link": "https://news.yahoo.co.jp/pickup/6606631?source=rss",
-      "pubDate": "2026-12-17T22:20:40.000Z"
     },
     {
       "category": "国際",
