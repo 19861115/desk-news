@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:01:11.764Z",
+  "updatedAt": "2026-12-18T10:15:39.317Z",
   "items": [
     {
       "category": "国内",
@@ -50,6 +50,14 @@
       "pubDate": "2026-12-18T08:45:00.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
+      "pubDate": "2026-12-18T08:41:39.000Z"
+    },
+    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -88,6 +96,14 @@
       "title": "ソニー生命 新たな金銭詐取が判明",
       "link": "https://news.yahoo.co.jp/pickup/6606699?source=rss",
       "pubDate": "2026-12-18T07:38:47.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「GFX180」を2027年前半に発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/gfx1802027.html",
+      "pubDate": "2026-12-18T07:35:17.000Z"
     },
     {
       "category": "科学",
@@ -226,6 +242,14 @@
       "pubDate": "2026-12-17T10:18:38.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルム「X-T6」のAF評価がレビュー担当者によって大きく異なる原因を解明（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/x-t6af-1.html",
+      "pubDate": "2026-12-17T09:33:07.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -240,6 +264,22 @@
       "title": "Google制裁金1600億円支払い合意",
       "link": "https://news.yahoo.co.jp/pickup/6606581?source=rss",
       "pubDate": "2026-12-17T07:56:15.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "キヤノンがFCCに未発表カメラ（EOS R9？）を登録（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/fcceos-r9.html",
+      "pubDate": "2026-12-16T14:10:05.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1976.html",
+      "pubDate": "2026-12-16T03:16:55.000Z"
     }
   ]
 }
