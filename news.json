@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T10:15:39.317Z",
+  "updatedAt": "2026-12-18T10:30:52.565Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] サーバ証明書の一斉失効、一部を22日に延期　「人命や重要インフラなどに重大な影響」の可能性　JPRS",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
+      "pubDate": "2026-12-18T10:08:51.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -56,14 +64,6 @@
       "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/aps-c-49.html",
       "pubDate": "2026-12-18T08:41:39.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ビックカメラが「d払い」で＋5％還元キャンペーン開催　最大4000ポイント",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news088.html",
-      "pubDate": "2026-12-18T08:22:00.000Z"
     },
     {
       "category": "国内",
