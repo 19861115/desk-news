@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-18T07:30:48.156Z",
+  "updatedAt": "2026-12-18T07:45:45.196Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "置き配盗難は原則補償せず 国指針",
+      "link": "https://news.yahoo.co.jp/pickup/6606705?source=rss",
+      "pubDate": "2026-12-18T07:43:16.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ソニー生命 新たな金銭詐取が判明",
+      "link": "https://news.yahoo.co.jp/pickup/6606699?source=rss",
+      "pubDate": "2026-12-18T07:38:47.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "政府 新たな安保3文書を閣議決定",
+      "link": "https://news.yahoo.co.jp/pickup/6606706?source=rss",
+      "pubDate": "2026-12-18T07:32:59.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -61,14 +85,6 @@
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
-      "title": "中継・日銀総裁会見 利上げ決定",
-      "link": "https://news.yahoo.co.jp/pickup/6606698?source=rss",
-      "pubDate": "2026-12-18T06:28:33.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
       "title": "ジャングリア「年パス」導入理由",
       "link": "https://news.yahoo.co.jp/pickup/6606697?source=rss",
       "pubDate": "2026-12-18T06:12:22.000Z"
@@ -106,14 +122,6 @@
       "pubDate": "2026-12-18T05:02:30.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "日銀が1.5%に利上げ あなたの声は",
-      "link": "https://news.yahoo.co.jp/pickup/6606682?source=rss",
-      "pubDate": "2026-12-18T04:38:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -128,14 +136,6 @@
       "title": "メタ「Muse」企業版投入へ 報道",
       "link": "https://news.yahoo.co.jp/pickup/6606664?source=rss",
       "pubDate": "2026-12-18T02:37:17.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "小泉防衛相「3回の報告はメール」",
-      "link": "https://news.yahoo.co.jp/pickup/6606663?source=rss",
-      "pubDate": "2026-12-18T02:32:33.000Z"
     },
     {
       "category": "国際",
