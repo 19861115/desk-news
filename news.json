@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T08:15:42.845Z",
+  "updatedAt": "2026-12-18T08:30:51.487Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「UGREEN 300W 8ポート デスクトップ充電器」があれば、ノートPCやスマホなど複数の機器を1台でまとめて充電できる",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news099.html",
+      "pubDate": "2026-12-18T08:01:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "関東に雪予報 都心で積雪の可能性",
       "link": "https://news.yahoo.co.jp/pickup/6606708?source=rss",
       "pubDate": "2026-12-18T08:00:14.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] PHP脆弱性で即日終了したゲーム「ワールドクエスト」　運営者に聞いた当時の葛藤──決断までの20分",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004113/",
+      "pubDate": "2026-12-18T08:00:00.000Z"
     },
     {
       "category": "国内",
@@ -56,22 +72,6 @@
       "title": "[ITmedia PC USER] 「HHKBパーフェクトセット」が期間限定で再登場！　本体＋オプション4点が約20％オフ、最大1万2590円お得に",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news091.html",
       "pubDate": "2026-12-18T07:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 約1.1kgの軽さと最大30時間駆動を両立させた14型Copilot+ PC「LG gram 14」なら充電器を持たずに1日中使える",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news093.html",
-      "pubDate": "2026-12-18T06:59:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「UGREEN Zapix 25W 2in1ワイヤレス充電器」があれば、iPhoneとAirPodsをケーブルなしで同時充電できる",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news092.html",
-      "pubDate": "2026-12-18T06:56:00.000Z"
     },
     {
       "category": "科学",
