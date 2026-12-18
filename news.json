@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-18T00:15:39.130Z",
+  "updatedAt": "2026-12-18T00:30:50.774Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "日本版DBSシステム改修へ101億円",
+      "link": "https://news.yahoo.co.jp/pickup/6606649?source=rss",
+      "pubDate": "2026-12-18T00:27:55.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "中国車販売禁止へ 米議会を通過",
+      "link": "https://news.yahoo.co.jp/pickup/6606650?source=rss",
+      "pubDate": "2026-12-18T00:19:30.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -16,6 +32,14 @@
       "title": "東横INNなぜぬいぐるみ専用ベッド",
       "link": "https://news.yahoo.co.jp/pickup/6606645?source=rss",
       "pubDate": "2026-12-18T00:05:02.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Adobeのキーマンに聞く、Premiereに搭載されたAIアシスタントの意義とは",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004159/",
+      "pubDate": "2026-12-18T00:00:00.000Z"
     },
     {
       "category": "国内",
@@ -98,14 +122,6 @@
       "pubDate": "2026-12-17T22:37:38.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] ミズノの「枕」が年間目標の“倍以上“売れたワケ　短期間で「約300本」のショート動画を作成、手応えは？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news027.html",
-      "pubDate": "2026-12-17T22:30:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -178,14 +194,6 @@
       "pubDate": "2026-12-17T13:01:24.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "隊員逮捕 陸幕長「重く受け止め」",
-      "link": "https://news.yahoo.co.jp/pickup/6606613?source=rss",
-      "pubDate": "2026-12-17T12:44:47.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -200,14 +208,6 @@
       "title": "富士フイルム「X-T6」のAF評価がレビュー担当者によって大きく異なる原因を解明（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/x-t6af-1.html",
       "pubDate": "2026-12-17T09:33:07.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "中国G20外交 人民日報に見る意図",
-      "link": "https://news.yahoo.co.jp/pickup/6606592?source=rss",
-      "pubDate": "2026-12-17T09:32:47.000Z"
     },
     {
       "category": "経済",
