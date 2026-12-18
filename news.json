@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-18T01:45:38.313Z",
+  "updatedAt": "2026-12-18T02:01:03.025Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 自前技術は「ほどほど」で急成長　インドの車メーカー「マヒンドラ」を分解して見えた勝算の正体",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news041.html",
+      "pubDate": "2026-12-18T01:45:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] ?飲める氷?アイススラリー機能初搭載　三菱電機が冷蔵庫新製品　暑熱対策ニーズに照準",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/18/2000004174/",
+      "pubDate": "2026-12-18T01:39:55.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/",
+      "pubDate": "2026-12-18T01:36:44.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 11月の大規模障害、結局何が原因なのか？　5割のIT責任者が「拙速なパッチ」を選ぶ",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html",
+      "pubDate": "2026-12-18T01:35:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] なぜ、8割超の非IT部門が技術人材を増やしたのか　Gartnerが分析",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news046.html",
+      "pubDate": "2026-12-18T01:35:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -16,22 +56,6 @@
       "title": "11月の消費者物価指数 2.6%上昇",
       "link": "https://news.yahoo.co.jp/pickup/6606653?source=rss",
       "pubDate": "2026-12-18T01:12:48.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Gmail、「他社メアドを送信元に」機能廃止を撤回　ユーザーの声を受け存続へ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004171/",
-      "pubDate": "2026-12-18T01:03:49.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 【ワークマン】3900円の「デイクロスバックパック」　日常利用から旅行まで対応",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news056.html",
-      "pubDate": "2026-12-18T01:00:00.000Z"
     },
     {
       "category": "国内",
@@ -82,36 +106,12 @@
       "pubDate": "2026-12-18T00:05:02.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Adobeのキーマンに聞く、Premiereに搭載されたAIアシスタントの意義とは",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004159/",
-      "pubDate": "2026-12-18T00:00:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "介護報酬 3%上回るプラス改定へ",
       "link": "https://news.yahoo.co.jp/pickup/6606640?source=rss",
       "pubDate": "2026-12-17T23:07:32.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
-      "pubDate": "2026-12-17T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] あなたの上司は孔子型？老子型？ 「人と会社を育てる」リーダーの見極め方",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/18/2000004145/",
-      "pubDate": "2026-12-17T23:00:00.000Z"
     },
     {
       "category": "科学",
