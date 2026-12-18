@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T05:30:52.121Z",
+  "updatedAt": "2026-12-18T05:45:41.106Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "警視庁 1960年以来の警察署再編へ",
+      "link": "https://news.yahoo.co.jp/pickup/6606694?source=rss",
+      "pubDate": "2026-12-18T05:43:57.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -120,14 +128,6 @@
       "title": "小泉防衛相「3回の報告はメール」",
       "link": "https://news.yahoo.co.jp/pickup/6606663?source=rss",
       "pubDate": "2026-12-18T02:32:33.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "避難所「TKBB」48h以内に確保へ",
-      "link": "https://news.yahoo.co.jp/pickup/6606662?source=rss",
-      "pubDate": "2026-12-18T02:30:17.000Z"
     },
     {
       "category": "国際",
