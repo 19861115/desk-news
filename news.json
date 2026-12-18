@@ -1,13 +1,45 @@
 {
-  "updatedAt": "2026-12-18T03:45:39.231Z",
+  "updatedAt": "2026-12-18T04:01:03.732Z",
   "items": [
     {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Node.js 26系に「緊急」脆弱性、遠隔からコード実行の恐れ　今すぐ更新を",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004178/",
-      "pubDate": "2026-12-18T03:15:47.000Z"
+      "title": "[ITmedia Mobile] 12GBメモリと約5030万画素ライカカメラを搭載した「AQUOS R9（整備済み品）」が6万円",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news080.html",
+      "pubDate": "2026-12-18T03:45:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 三菱重工社長、防衛費66兆円に対し「当社に急激な変化ない」　原子力潜水艦への対応方針は？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news060.html",
+      "pubDate": "2026-12-18T03:45:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 185Hz駆動ディスプレイと2億画素カメラを備えた「POCO F9 Pro 5G」が5％オフの11万3810円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news079.html",
+      "pubDate": "2026-12-18T03:38:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] GIGABYTE、Ryzen 7＋RTX 5080搭載ゲーミングデスクトップ「AORUS PRIME 5」の新モデル",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news078.html",
+      "pubDate": "2026-12-18T03:24:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ライカ5倍望遠カメラやFeliCaに対応した「Xiaomi 15T Pro（12GB＋512GB）」が6％オフの11万2482円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news077.html",
+      "pubDate": "2026-12-18T03:21:00.000Z"
     },
     {
       "category": "経済",
@@ -16,30 +48,6 @@
       "title": "ジャングリア「年パス」発売 狙い",
       "link": "https://news.yahoo.co.jp/pickup/6606666?source=rss",
       "pubDate": "2026-12-18T03:04:16.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 子供のSNS、年齢制限見送り　事業者に確認義務付け　「ガチャ課金」も規制へ　こども庁",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004176/",
-      "pubDate": "2026-12-18T03:02:38.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 日本は日常の延長、欧米は「区切り」　約1分でAI故人を生成できる「RightBack.ai」で日本語版だけに見られる“ある傾向”とは？",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news071.html",
-      "pubDate": "2026-12-18T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
-      "pubDate": "2026-12-18T03:00:00.000Z"
     },
     {
       "category": "経済",
@@ -56,14 +64,6 @@
       "title": "20日から関東で雪予報 寒暖差注意",
       "link": "https://news.yahoo.co.jp/pickup/6606665?source=rss",
       "pubDate": "2026-12-18T02:53:38.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 防衛費66兆円でも「急激な変化ない」　三菱重工社長が語る原子力潜水艦への対応方針",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news060.html",
-      "pubDate": "2026-12-18T02:45:00.000Z"
     },
     {
       "category": "IT",
