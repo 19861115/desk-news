@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T08:01:00.734Z",
+  "updatedAt": "2026-12-18T08:15:42.845Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "関東に雪予報 都心で積雪の可能性",
+      "link": "https://news.yahoo.co.jp/pickup/6606708?source=rss",
+      "pubDate": "2026-12-18T08:00:14.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -120,14 +128,6 @@
       "title": "住宅ローン 日銀利上げでどうなる",
       "link": "https://news.yahoo.co.jp/pickup/6606689?source=rss",
       "pubDate": "2026-12-18T05:02:30.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "20日から関東で雪予報 寒暖差注意",
-      "link": "https://news.yahoo.co.jp/pickup/6606665?source=rss",
-      "pubDate": "2026-12-18T02:53:38.000Z"
     },
     {
       "category": "IT",
