@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T06:15:38.419Z",
+  "updatedAt": "2026-12-18T06:30:51.599Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "中継・日銀総裁会見 利上げ決定",
+      "link": "https://news.yahoo.co.jp/pickup/6606698?source=rss",
+      "pubDate": "2026-12-18T06:28:33.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "ジャングリア「年パス」導入理由",
       "link": "https://news.yahoo.co.jp/pickup/6606697?source=rss",
       "pubDate": "2026-12-18T06:12:22.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] Aladdin X、声で家電を操作できるスマート音声アシスタント「Aladdin X Home Hub」",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/18/news085.html",
+      "pubDate": "2026-12-18T06:06:00.000Z"
     },
     {
       "category": "国内",
@@ -74,14 +90,6 @@
       "pubDate": "2026-12-18T04:35:33.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "減税 外食市場は3度目の転換点?",
-      "link": "https://news.yahoo.co.jp/pickup/6606677?source=rss",
-      "pubDate": "2026-12-18T04:31:09.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -95,14 +103,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia Mobile] 12GBメモリと約5030万画素ライカカメラを搭載した「AQUOS R9（整備済み品）」が6万円",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news080.html",
-      "pubDate": "2026-12-18T03:45:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 三菱重工社長、防衛費66兆円に対し「当社に急激な変化ない」　原子力潜水艦への対応方針は？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/18/news060.html",
       "pubDate": "2026-12-18T03:45:00.000Z"
     },
     {
