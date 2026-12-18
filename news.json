@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T09:15:40.400Z",
+  "updatedAt": "2026-12-18T09:30:51.674Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "小沢G参院議員 自由党結成を表明",
+      "link": "https://news.yahoo.co.jp/pickup/6606721?source=rss",
+      "pubDate": "2026-12-18T09:22:04.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -8,6 +16,14 @@
       "title": "[ITmedia Mobile] JR東日本の「JRE ID」が少なくとも約1.3万人分流出　ネット予約「えきねっと」経由で",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news102.html",
       "pubDate": "2026-12-18T08:45:00.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
+      "pubDate": "2026-12-18T08:41:39.000Z"
     },
     {
       "category": "ITmedia",
@@ -120,14 +136,6 @@
       "title": "私的訓練参加 当面見合わせを指示",
       "link": "https://news.yahoo.co.jp/pickup/6606688?source=rss",
       "pubDate": "2026-12-18T05:12:04.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "天皇ご一家の新たな愛犬写真公開",
-      "link": "https://news.yahoo.co.jp/pickup/6606687?source=rss",
-      "pubDate": "2026-12-18T05:05:06.000Z"
     },
     {
       "category": "経済",
@@ -272,14 +280,6 @@
       "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/post-1976.html",
       "pubDate": "2026-12-16T03:16:55.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "リコーが「GR IV」シリーズの価格改定（値上げ）をアナウンス（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/gr-iv-8.html",
-      "pubDate": "2026-12-15T09:25:24.000Z"
     }
   ]
 }
