@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-18T06:30:51.599Z",
+  "updatedAt": "2026-12-18T06:45:42.616Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "減税 外食は3度目の縮小局面に?",
+      "link": "https://news.yahoo.co.jp/pickup/6606700?source=rss",
+      "pubDate": "2026-12-18T06:31:14.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -82,14 +90,6 @@
       "pubDate": "2026-12-18T04:38:00.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "忘年会に前向きも 20代の意識変化",
-      "link": "https://news.yahoo.co.jp/pickup/6606686?source=rss",
-      "pubDate": "2026-12-18T04:35:33.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -144,14 +144,6 @@
       "title": "なぜ各地で「120年に1度」の開花",
       "link": "https://news.yahoo.co.jp/pickup/6606637?source=rss",
       "pubDate": "2026-12-17T22:56:47.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米国の人口増加率 過去最低を更新",
-      "link": "https://news.yahoo.co.jp/pickup/6606636?source=rss",
-      "pubDate": "2026-12-17T22:53:26.000Z"
     },
     {
       "category": "科学",
@@ -224,6 +216,14 @@
       "title": "富士フイルム「X-T6」のAF評価がレビュー担当者によって大きく異なる原因を解明（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/x-t6af-1.html",
       "pubDate": "2026-12-17T09:33:07.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "中国G20外交 人民日報に見る意図",
+      "link": "https://news.yahoo.co.jp/pickup/6606592?source=rss",
+      "pubDate": "2026-12-17T09:32:47.000Z"
     },
     {
       "category": "IT",
