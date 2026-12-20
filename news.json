@@ -1,285 +1,245 @@
 {
-  "updatedAt": "2026-12-18T11:45:40.271Z",
+  "updatedAt": "2026-12-20T23:01:10.787Z",
   "items": [
     {
-      "category": "経済",
+      "category": "国際",
       "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "銀行で預金金利の引き上げ相次ぐ",
-      "link": "https://news.yahoo.co.jp/pickup/6606729?source=rss",
-      "pubDate": "2026-12-18T11:16:52.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 国産AIモデルに新顔、Noetraが初のLLM開発　去年公開の米中オープンモデルと同等以上の性能に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
-      "pubDate": "2026-12-18T10:39:59.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] サーバ証明書の一斉失効、一部を22日に延期　「人命や重要インフラなどに重大な影響」の可能性　JPRS",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
-      "pubDate": "2026-12-18T10:08:51.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "原潜導入 総合的に検討と官房長官",
-      "link": "https://news.yahoo.co.jp/pickup/6606724?source=rss",
-      "pubDate": "2026-12-18T09:49:29.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] メルカリやメルペイなどの顧客情報流出か　7216人分の氏名や住所など　APIの設定ミスで",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
-      "pubDate": "2026-12-18T09:36:06.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] Node.js 26に「緊急」の脆弱性、更新だけでは終わらない、全プロセスの再起動を",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news097.html",
-      "pubDate": "2026-12-18T09:30:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "小沢G参院議員 自由党結成を表明",
-      "link": "https://news.yahoo.co.jp/pickup/6606721?source=rss",
-      "pubDate": "2026-12-18T09:22:04.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「INFOBAR ZERO」はメーカーには作れない“好き”から始まったプロジェクト　復活の舞台裏をKDDI砂原哲氏に聞く",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news103.html",
-      "pubDate": "2026-12-18T09:20:00.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
-      "pubDate": "2026-12-18T08:41:39.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "関東に雪予報 都心で積雪の可能性",
-      "link": "https://news.yahoo.co.jp/pickup/6606708?source=rss",
-      "pubDate": "2026-12-18T08:00:14.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "新たな安保3文書 政府が閣議決定",
-      "link": "https://news.yahoo.co.jp/pickup/6606707?source=rss",
-      "pubDate": "2026-12-18T07:52:50.000Z"
+      "badgeClass": "badge-world",
+      "title": "米の移民「流出超過」懸念の声",
+      "link": "https://news.yahoo.co.jp/pickup/6607016?source=rss",
+      "pubDate": "2026-12-20T22:57:25.000Z"
     },
     {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
-      "title": "置き配盗難は原則補償せず 国指針",
-      "link": "https://news.yahoo.co.jp/pickup/6606705?source=rss",
-      "pubDate": "2026-12-18T07:43:16.000Z"
+      "title": "セブンティーンアイス売上増 なぜ",
+      "link": "https://news.yahoo.co.jp/pickup/6607012?source=rss",
+      "pubDate": "2026-12-20T22:40:34.000Z"
     },
     {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
-      "title": "ソニー生命 新たな金銭詐取が判明",
-      "link": "https://news.yahoo.co.jp/pickup/6606699?source=rss",
-      "pubDate": "2026-12-18T07:38:47.000Z"
+      "title": "関東で雪 高速・物流などへの影響",
+      "link": "https://news.yahoo.co.jp/pickup/6607014?source=rss",
+      "pubDate": "2026-12-20T22:37:39.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが「GFX180」を2027年前半に発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/gfx1802027.html",
-      "pubDate": "2026-12-18T07:35:17.000Z"
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+      "pubDate": "2026-12-20T22:25:27.000Z"
     },
     {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "魚なぜDHA豊富 甲南大など研究",
-      "link": "https://news.yahoo.co.jp/pickup/6606702?source=rss",
-      "pubDate": "2026-12-18T06:55:27.000Z"
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ファミマのネットプリントから印刷情報36万件漏えいか　アプリ関連サーバに不正アクセス",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004202/",
+      "pubDate": "2026-12-20T22:00:00.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ジャングリア「年パス」導入理由",
-      "link": "https://news.yahoo.co.jp/pickup/6606697?source=rss",
-      "pubDate": "2026-12-18T06:12:22.000Z"
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 東大阪市の物流会社が“100種類のシステム”を内製!?　「自社エンジニアの採用」にこだわるワケ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/21/news009.html",
+      "pubDate": "2026-12-20T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] AIが船長に？　「釣り人の課題」が生んだシステムは「船のOS」になれるのか",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/21/news007.html",
+      "pubDate": "2026-12-20T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] セキュリティ企業17社の2027年予測総まとめ　次の脅威は「攻撃されていないAIエージェント」か",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news027.html",
+      "pubDate": "2026-12-20T22:00:00.000Z"
     },
     {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
-      "title": "私的訓練参加 当面見合わせを指示",
-      "link": "https://news.yahoo.co.jp/pickup/6606688?source=rss",
-      "pubDate": "2026-12-18T05:12:04.000Z"
+      "title": "関東で積雪 21日朝は路面凍結注意",
+      "link": "https://news.yahoo.co.jp/pickup/6607008?source=rss",
+      "pubDate": "2026-12-20T21:32:36.000Z"
     },
     {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
-      "title": "住宅ローン 日銀利上げでどうなる",
-      "link": "https://news.yahoo.co.jp/pickup/6606689?source=rss",
-      "pubDate": "2026-12-18T05:02:30.000Z"
+      "title": "MUFG 貯蓄預金の受け付け再開へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607007?source=rss",
+      "pubDate": "2026-12-20T21:17:04.000Z"
     },
     {
-      "category": "IT",
+      "category": "国内",
       "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "メタ「Muse」企業版投入へ 報道",
-      "link": "https://news.yahoo.co.jp/pickup/6606664?source=rss",
-      "pubDate": "2026-12-18T02:37:17.000Z"
+      "badgeClass": "badge-domestic",
+      "title": "消費税減税「評価せず」50% 読売",
+      "link": "https://news.yahoo.co.jp/pickup/6606995?source=rss",
+      "pubDate": "2026-12-20T14:07:51.000Z"
     },
     {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
-      "title": "中国車販売禁止へ 米議会を通過",
-      "link": "https://news.yahoo.co.jp/pickup/6606650?source=rss",
-      "pubDate": "2026-12-18T00:19:30.000Z"
+      "title": "バンス氏にやじ 保守層支持揺らぎ",
+      "link": "https://news.yahoo.co.jp/pickup/6606992?source=rss",
+      "pubDate": "2026-12-20T13:21:08.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "雪予想の関東 現地からのSNS投稿",
+      "link": "https://news.yahoo.co.jp/pickup/6606989?source=rss",
+      "pubDate": "2026-12-20T12:37:50.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "キラキラネームで破局 当事者本音",
+      "link": "https://news.yahoo.co.jp/pickup/6606984?source=rss",
+      "pubDate": "2026-12-20T11:39:49.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "安保3文書改定 米が「補足声明」",
+      "link": "https://news.yahoo.co.jp/pickup/6606980?source=rss",
+      "pubDate": "2026-12-20T11:23:41.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "日中韓環境相会合 協力強化で声明",
+      "link": "https://news.yahoo.co.jp/pickup/6606983?source=rss",
+      "pubDate": "2026-12-20T11:17:17.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "帰省時の費用負担 親側のモヤモヤ",
+      "link": "https://news.yahoo.co.jp/pickup/6606975?source=rss",
+      "pubDate": "2026-12-20T10:43:19.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "中国主導のAI協力機構 運用を開始",
+      "link": "https://news.yahoo.co.jp/pickup/6606962?source=rss",
+      "pubDate": "2026-12-20T08:49:11.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "若手に社宅好評 他企業とシェアも",
+      "link": "https://news.yahoo.co.jp/pickup/6606957?source=rss",
+      "pubDate": "2026-12-20T08:01:05.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "安倍元首相の銅像建立 台湾・台南",
+      "link": "https://news.yahoo.co.jp/pickup/6606945?source=rss",
+      "pubDate": "2026-12-20T06:58:51.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "固定電話やめた 役場で試行錯誤",
+      "link": "https://news.yahoo.co.jp/pickup/6606942?source=rss",
+      "pubDate": "2026-12-20T06:38:16.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "MIXI復調 mixi・モンストの次の柱",
+      "link": "https://news.yahoo.co.jp/pickup/6606900?source=rss",
+      "pubDate": "2026-12-20T00:32:41.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "AI利用料が増大 企業の悩みの種に",
+      "link": "https://news.yahoo.co.jp/pickup/6606856?source=rss",
+      "pubDate": "2026-12-19T11:22:58.000Z"
     },
     {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
-      "title": "なぜ各地で「120年に1度」の開花",
-      "link": "https://news.yahoo.co.jp/pickup/6606637?source=rss",
-      "pubDate": "2026-12-17T22:56:47.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米国の人口増加率 過去最低を更新",
-      "link": "https://news.yahoo.co.jp/pickup/6606636?source=rss",
-      "pubDate": "2026-12-17T22:53:26.000Z"
+      "title": "26歳で全身性脱毛症に 描いた理想",
+      "link": "https://news.yahoo.co.jp/pickup/6606857?source=rss",
+      "pubDate": "2026-12-19T11:17:47.000Z"
     },
     {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
-      "title": "空気中CO2からプラ合成 技術開発",
-      "link": "https://news.yahoo.co.jp/pickup/6606635?source=rss",
-      "pubDate": "2026-12-17T22:47:35.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米議会 圧倒的多数で拒否権を覆す",
-      "link": "https://news.yahoo.co.jp/pickup/6606629?source=rss",
-      "pubDate": "2026-12-17T22:05:35.000Z"
+      "title": "排泄物で発電 研究する大学院生",
+      "link": "https://news.yahoo.co.jp/pickup/6606814?source=rss",
+      "pubDate": "2026-12-19T07:16:40.000Z"
     },
     {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
-      "title": "EUがTikTokに巨額制裁金3300億円",
-      "link": "https://news.yahoo.co.jp/pickup/6606623?source=rss",
-      "pubDate": "2026-12-17T14:19:07.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "非公選制の貴族院廃止 英首相計画",
-      "link": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
-      "pubDate": "2026-12-17T13:49:15.000Z"
+      "title": "シュレッダー細断文をAI復元 話題",
+      "link": "https://news.yahoo.co.jp/pickup/6606810?source=rss",
+      "pubDate": "2026-12-19T06:32:26.000Z"
     },
     {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
-      "title": "1月にかけても暖冬傾向変わらず",
-      "link": "https://news.yahoo.co.jp/pickup/6606616?source=rss",
-      "pubDate": "2026-12-17T13:21:05.000Z"
+      "title": "予報官泣かせ 難しい関東の雪予想",
+      "link": "https://news.yahoo.co.jp/pickup/6606808?source=rss",
+      "pubDate": "2026-12-19T06:16:15.000Z"
     },
     {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
-      "title": "硫黄島の新たな陸地 一部なくなる",
-      "link": "https://news.yahoo.co.jp/pickup/6606615?source=rss",
-      "pubDate": "2026-12-17T13:19:59.000Z"
+      "title": "プレート内部で起きた地震か 識者",
+      "link": "https://news.yahoo.co.jp/pickup/6606798?source=rss",
+      "pubDate": "2026-12-19T04:34:46.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "大物釣ると特定外来生物 思い複雑",
+      "link": "https://news.yahoo.co.jp/pickup/6606780?source=rss",
+      "pubDate": "2026-12-19T01:47:43.000Z"
     },
     {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
-      "title": "ローソン 調理ロボ50店に拡大方針",
-      "link": "https://news.yahoo.co.jp/pickup/6606614?source=rss",
-      "pubDate": "2026-12-17T13:01:24.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米中の「貿易休戦」延長する方針",
-      "link": "https://news.yahoo.co.jp/pickup/6606601?source=rss",
-      "pubDate": "2026-12-17T10:18:38.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルム「X-T6」のAF評価がレビュー担当者によって大きく異なる原因を解明（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/x-t6af-1.html",
-      "pubDate": "2026-12-17T09:33:07.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "ドコモ通信障害 欠陥とミス重なる",
-      "link": "https://news.yahoo.co.jp/pickup/6606575?source=rss",
-      "pubDate": "2026-12-17T08:01:17.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "Google制裁金1600億円支払い合意",
-      "link": "https://news.yahoo.co.jp/pickup/6606581?source=rss",
-      "pubDate": "2026-12-17T07:56:15.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "キヤノンがFCCに未発表カメラ（EOS R9？）を登録（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/fcceos-r9.html",
-      "pubDate": "2026-12-16T14:10:05.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが間もなく「α1II」のセンサーをベースに大幅に高速化した新型積層型センサーを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1976.html",
-      "pubDate": "2026-12-16T03:16:55.000Z"
+      "title": "ファミマ 印刷情報36万件漏えいか",
+      "link": "https://news.yahoo.co.jp/pickup/6606758?source=rss",
+      "pubDate": "2026-12-18T22:49:02.000Z"
     }
   ]
 }
