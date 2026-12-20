@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-20T23:01:10.787Z",
+  "updatedAt": "2026-12-20T23:30:53.842Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "中国のゴルフ場 急な閉鎖が相次ぐ",
+      "link": "https://news.yahoo.co.jp/pickup/6607020?source=rss",
+      "pubDate": "2026-12-20T23:26:00.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "地下水大量採取 届け出義務づけへ",
+      "link": "https://news.yahoo.co.jp/pickup/6607019?source=rss",
+      "pubDate": "2026-12-20T23:13:37.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "生成AIが偽サイトに誘導 なぜ誤信",
+      "link": "https://news.yahoo.co.jp/pickup/6607018?source=rss",
+      "pubDate": "2026-12-20T23:12:31.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "20代に広がる体の「虚弱」実態",
+      "link": "https://news.yahoo.co.jp/pickup/6607017?source=rss",
+      "pubDate": "2026-12-20T23:08:59.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 2029年までに運用人件費の4割、再配分へ　AI時代に台頭する「3つの専門職」",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news022.html",
+      "pubDate": "2026-12-20T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+      "pubDate": "2026-12-20T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 「結局、何が言いたいの？」と言われないための、伝わる話の組み立て方",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/21/2000004147/",
+      "pubDate": "2026-12-20T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 2027年、総務は「つくって終わり」を卒業する　職場を育てる“ぶらぶら総務”のススメ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/21/news003.html",
+      "pubDate": "2026-12-20T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
+      "pubDate": "2026-12-20T23:00:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -26,46 +98,6 @@
       "pubDate": "2026-12-20T22:37:39.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
-      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
-      "pubDate": "2026-12-20T22:25:27.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ファミマのネットプリントから印刷情報36万件漏えいか　アプリ関連サーバに不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004202/",
-      "pubDate": "2026-12-20T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 東大阪市の物流会社が“100種類のシステム”を内製!?　「自社エンジニアの採用」にこだわるワケ",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/21/news009.html",
-      "pubDate": "2026-12-20T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] AIが船長に？　「釣り人の課題」が生んだシステムは「船のOS」になれるのか",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/21/news007.html",
-      "pubDate": "2026-12-20T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] セキュリティ企業17社の2027年予測総まとめ　次の脅威は「攻撃されていないAIエージェント」か",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news027.html",
-      "pubDate": "2026-12-20T22:00:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -80,6 +112,14 @@
       "title": "MUFG 貯蓄預金の受け付け再開へ",
       "link": "https://news.yahoo.co.jp/pickup/6607007?source=rss",
       "pubDate": "2026-12-20T21:17:04.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-5.html",
+      "pubDate": "2026-12-20T14:44:20.000Z"
     },
     {
       "category": "国内",
@@ -122,14 +162,6 @@
       "pubDate": "2026-12-20T11:23:41.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "日中韓環境相会合 協力強化で声明",
-      "link": "https://news.yahoo.co.jp/pickup/6606983?source=rss",
-      "pubDate": "2026-12-20T11:17:17.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -152,14 +184,6 @@
       "title": "若手に社宅好評 他企業とシェアも",
       "link": "https://news.yahoo.co.jp/pickup/6606957?source=rss",
       "pubDate": "2026-12-20T08:01:05.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "安倍元首相の銅像建立 台湾・台南",
-      "link": "https://news.yahoo.co.jp/pickup/6606945?source=rss",
-      "pubDate": "2026-12-20T06:58:51.000Z"
     },
     {
       "category": "IT",
@@ -213,17 +237,17 @@
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
-      "title": "予報官泣かせ 難しい関東の雪予想",
-      "link": "https://news.yahoo.co.jp/pickup/6606808?source=rss",
-      "pubDate": "2026-12-19T06:16:15.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
       "title": "プレート内部で起きた地震か 識者",
       "link": "https://news.yahoo.co.jp/pickup/6606798?source=rss",
       "pubDate": "2026-12-19T04:34:46.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1100-1.html",
+      "pubDate": "2026-12-19T02:33:01.000Z"
     },
     {
       "category": "科学",
@@ -234,12 +258,28 @@
       "pubDate": "2026-12-19T01:47:43.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "ファミマ 印刷情報36万件漏えいか",
-      "link": "https://news.yahoo.co.jp/pickup/6606758?source=rss",
-      "pubDate": "2026-12-18T22:49:02.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-2.html",
+      "pubDate": "2026-12-18T15:56:19.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
+      "pubDate": "2026-12-18T08:41:39.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「GFX180」を2027年前半に発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/gfx1802027.html",
+      "pubDate": "2026-12-18T07:35:17.000Z"
     }
   ]
 }
