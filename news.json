@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-20T23:30:53.842Z",
+  "updatedAt": "2026-12-20T23:45:41.271Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "約70年前に精子を提供 92歳の訴え",
+      "link": "https://news.yahoo.co.jp/pickup/6607021?source=rss",
+      "pubDate": "2026-12-20T23:34:13.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -248,14 +256,6 @@
       "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/1100-1.html",
       "pubDate": "2026-12-19T02:33:01.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "大物釣ると特定外来生物 思い複雑",
-      "link": "https://news.yahoo.co.jp/pickup/6606780?source=rss",
-      "pubDate": "2026-12-19T01:47:43.000Z"
     },
     {
       "category": "デジカメinfo",
