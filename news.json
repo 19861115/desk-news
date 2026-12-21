@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:15:42.552Z",
+  "updatedAt": "2026-12-21T01:30:56.894Z",
   "items": [
     {
       "category": "国内",
@@ -16,6 +16,22 @@
       "title": "中学部活の地域展開 休日実施1割",
       "link": "https://news.yahoo.co.jp/pickup/6607032?source=rss",
       "pubDate": "2026-12-21T01:06:09.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「ウマ娘」などに影響、NHNテコラスへの不正アクセスは顧客システムの侵害が起点　脆弱性突かれ管理サーバに侵入許す",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004208/",
+      "pubDate": "2026-12-21T01:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 平均約30dBのノイズを低減　ワイヤレスイヤフォン「HUAWEI FreeBuds Neo」がAmazonで13％オフ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/21/news028.html",
+      "pubDate": "2026-12-21T01:00:00.000Z"
     },
     {
       "category": "国際",
@@ -104,22 +120,6 @@
       "title": "20代に広がる体の「虚弱」実態",
       "link": "https://news.yahoo.co.jp/pickup/6607017?source=rss",
       "pubDate": "2026-12-20T23:08:59.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 2029年までに運用人件費の4割、再配分へ　AI時代に台頭する「3つの専門職」",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news022.html",
-      "pubDate": "2026-12-20T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味",
-      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
-      "pubDate": "2026-12-20T23:00:00.000Z"
     },
     {
       "category": "国際",
