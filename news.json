@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:15:45.692Z",
+  "updatedAt": "2026-12-21T23:30:54.880Z",
   "items": [
     {
       "category": "国内",
@@ -24,6 +24,22 @@
       "title": "ゼレンスキー大統領に政治的脅威",
       "link": "https://news.yahoo.co.jp/pickup/6607129?source=rss",
       "pubDate": "2026-12-21T23:02:27.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 摩擦を下げる――経営層、CIO・CISO、現場の月曜日から始めること",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/22/2000003840/",
+      "pubDate": "2026-12-21T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] ユニクロの「自動化倉庫」がスゴイ　「人員9割減」「0歩でピッキング」──中では何が起きているのか？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/22/news015.html",
+      "pubDate": "2026-12-21T23:00:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -63,22 +79,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia ビジネスオンライン] テナント満室、なぜ？　セガサミー本社内の「コワーキングスペース」が引く手あまたなワケ",
       "link": "https://www.itmedia.co.jp/business/articles/2612/22/news055.html",
-      "pubDate": "2026-12-21T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] ECの退会ページ訪問が4.7倍に　「退会しても万全ではない」中で個人ができること",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news034.html",
-      "pubDate": "2026-12-21T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] メモリ価格7倍超でも企業はプライベートITを選ぶ　稼働率20％のサーバの引き上げて対応する方法",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news026.html",
       "pubDate": "2026-12-21T22:00:00.000Z"
     },
     {
