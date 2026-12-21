@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-21T09:45:43.020Z",
+  "updatedAt": "2026-12-21T10:01:05.468Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "三井住友信託銀377万人分漏えいか",
+      "link": "https://news.yahoo.co.jp/pickup/6607090?source=rss",
+      "pubDate": "2026-12-21T09:56:25.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 三井住友銀行アプリ、iOS 18未満のサポート終了へ――不正出金報道が関係か　同行に理由を聞いた",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004254/",
+      "pubDate": "2026-12-21T09:46:41.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "マイナポータル障害 一部申請停止",
       "link": "https://news.yahoo.co.jp/pickup/6607084?source=rss",
       "pubDate": "2026-12-21T09:35:43.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] JR東の通販サイト「JRE MALL」、最大約15万人分の会員情報漏えい　購入商品や配送先も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004252/",
+      "pubDate": "2026-12-21T09:26:04.000Z"
     },
     {
       "category": "科学",
@@ -74,28 +98,12 @@
       "pubDate": "2026-12-21T08:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Y!mobileの認定中古「iPhone 15（128GB）」、年末年始セールで半額の3万7800円【スマホお得情報】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/21/news078.html",
-      "pubDate": "2026-12-21T07:58:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "駐屯地の衛生隊員「訓練」を目撃",
       "link": "https://news.yahoo.co.jp/pickup/6607070?source=rss",
       "pubDate": "2026-12-21T07:46:56.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] Mini LEDによる高輝度／高コントラストな75型TV「ハイセンス 75U9R」が23.5万円で買える",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news077.html",
-      "pubDate": "2026-12-21T07:42:00.000Z"
     },
     {
       "category": "IT",
@@ -192,14 +200,6 @@
       "title": "中国のゴルフ場 急な閉鎖が相次ぐ",
       "link": "https://news.yahoo.co.jp/pickup/6607020?source=rss",
       "pubDate": "2026-12-20T23:26:00.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "生成AIが偽サイトに誘導 なぜ誤信",
-      "link": "https://news.yahoo.co.jp/pickup/6607018?source=rss",
-      "pubDate": "2026-12-20T23:12:31.000Z"
     },
     {
       "category": "科学",
