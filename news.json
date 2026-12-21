@@ -1,37 +1,125 @@
 {
-  "updatedAt": "2026-12-21T11:45:42.669Z",
+  "updatedAt": "2026-12-21T23:01:05.664Z",
   "items": [
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "防衛相への報告メール 内容判明",
-      "link": "https://news.yahoo.co.jp/pickup/6607097?source=rss",
-      "pubDate": "2026-12-21T11:41:10.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AI文字起こしツール「Notta」、サイバー攻撃でサービス停止　顧客データへの影響を調査中",
-      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004260/",
-      "pubDate": "2026-12-21T10:43:53.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/",
-      "pubDate": "2026-12-21T10:30:56.000Z"
+      "title": "[ITmedia News] ファンケルのECサイトにまた不正アクセス　67万人の個人情報閲覧される",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004266/",
+      "pubDate": "2026-12-21T22:51:03.000Z"
     },
     {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
-      "title": "内閣支持率初めて6割下回る FNN",
-      "link": "https://news.yahoo.co.jp/pickup/6607093?source=rss",
-      "pubDate": "2026-12-21T10:28:25.000Z"
+      "title": "朝冷え込み強まる 路面状況確認を",
+      "link": "https://news.yahoo.co.jp/pickup/6607125?source=rss",
+      "pubDate": "2026-12-21T22:34:04.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "スーパー玉出運営に39億円を追徴",
+      "link": "https://news.yahoo.co.jp/pickup/6607123?source=rss",
+      "pubDate": "2026-12-21T22:17:19.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
+      "pubDate": "2026-12-21T22:16:42.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] テナント満室、なぜ？　セガサミー本社内の「コワーキングスペース」が引く手あまたなワケ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/22/news055.html",
+      "pubDate": "2026-12-21T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] ECの退会ページ訪問が4.7倍に　「退会しても万全ではない」中で個人ができること",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news034.html",
+      "pubDate": "2026-12-21T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] メモリ価格7倍超でも企業はプライベートITを選ぶ　稼働率20％のサーバの引き上げて対応する方法",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news026.html",
+      "pubDate": "2026-12-21T22:00:00.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "勤務間休息確保へ 措置義務化案",
+      "link": "https://news.yahoo.co.jp/pickup/6607122?source=rss",
+      "pubDate": "2026-12-21T21:55:08.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "月着陸機 マントル由来の岩石発見",
+      "link": "https://news.yahoo.co.jp/pickup/6607116?source=rss",
+      "pubDate": "2026-12-21T14:18:03.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "27年度予算案 150兆円超で調整",
+      "link": "https://news.yahoo.co.jp/pickup/6607118?source=rss",
+      "pubDate": "2026-12-21T14:17:05.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "ガザに仏のバロ外相 制限解除要求",
+      "link": "https://news.yahoo.co.jp/pickup/6607117?source=rss",
+      "pubDate": "2026-12-21T14:08:36.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "内廷費と皇族費 30年ぶり増額へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607114?source=rss",
+      "pubDate": "2026-12-21T14:06:16.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "性暴力などで公立教職員処分 最多",
+      "link": "https://news.yahoo.co.jp/pickup/6607113?source=rss",
+      "pubDate": "2026-12-21T13:34:06.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "ウが東部で領土100平方キロを奪還",
+      "link": "https://news.yahoo.co.jp/pickup/6607106?source=rss",
+      "pubDate": "2026-12-21T12:45:16.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "宿泊予約サイト使い到着「閉館」",
+      "link": "https://news.yahoo.co.jp/pickup/6607100?source=rss",
+      "pubDate": "2026-12-21T12:04:39.000Z"
     },
     {
       "category": "IT",
@@ -50,14 +138,6 @@
       "pubDate": "2026-12-21T09:56:25.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 三井住友銀行アプリ、iOS 18未満のサポート終了へ――不正出金報道が関係か　同行に理由を聞いた",
-      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004254/",
-      "pubDate": "2026-12-21T09:46:41.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -66,36 +146,12 @@
       "pubDate": "2026-12-21T09:35:43.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] JR東の通販サイト「JRE MALL」、最大約15万人分の会員情報漏えい　購入商品や配送先も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004252/",
-      "pubDate": "2026-12-21T09:26:04.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "ハダカメヘビの逃走行動解明 研究",
       "link": "https://news.yahoo.co.jp/pickup/6607081?source=rss",
       "pubDate": "2026-12-21T09:05:21.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "高い性能 原潜導入の検討急ぐ政府",
-      "link": "https://news.yahoo.co.jp/pickup/6607075?source=rss",
-      "pubDate": "2026-12-21T09:03:14.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Geminiは「ジェミナイ」なのか「ジェミニ」なのか――2026年を振り返る（1月編）",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/21/news080.html",
-      "pubDate": "2026-12-21T09:00:00.000Z"
     },
     {
       "category": "IT",
@@ -112,22 +168,6 @@
       "title": "トラブル相次ぐ中古車IKKI 破産へ",
       "link": "https://news.yahoo.co.jp/pickup/6607073?source=rss",
       "pubDate": "2026-12-21T08:23:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "年末は日本海側で広く大雪の恐れ",
-      "link": "https://news.yahoo.co.jp/pickup/6607072?source=rss",
-      "pubDate": "2026-12-21T08:04:45.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "駐屯地の衛生隊員「訓練」を目撃",
-      "link": "https://news.yahoo.co.jp/pickup/6607070?source=rss",
-      "pubDate": "2026-12-21T07:46:56.000Z"
     },
     {
       "category": "デジカメinfo",
@@ -160,22 +200,6 @@
       "title": "NORTH FACE古着人気も新品課題",
       "link": "https://news.yahoo.co.jp/pickup/6607062?source=rss",
       "pubDate": "2026-12-21T05:50:11.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "「タコベル」が日本で増えぬ背景",
-      "link": "https://news.yahoo.co.jp/pickup/6607050?source=rss",
-      "pubDate": "2026-12-21T04:13:17.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "首都圏の中古マンション価格下落",
-      "link": "https://news.yahoo.co.jp/pickup/6607042?source=rss",
-      "pubDate": "2026-12-21T03:01:02.000Z"
     },
     {
       "category": "国際",
@@ -218,14 +242,6 @@
       "pubDate": "2026-12-20T23:08:59.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米の移民「流出超過」懸念の声",
-      "link": "https://news.yahoo.co.jp/pickup/6607016?source=rss",
-      "pubDate": "2026-12-20T22:57:25.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
@@ -234,28 +250,12 @@
       "pubDate": "2026-12-20T14:44:20.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "バンス氏にやじ 保守層支持揺らぎ",
-      "link": "https://news.yahoo.co.jp/pickup/6606992?source=rss",
-      "pubDate": "2026-12-20T13:21:08.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "26歳で全身性脱毛症に 描いた理想",
       "link": "https://news.yahoo.co.jp/pickup/6606857?source=rss",
       "pubDate": "2026-12-19T11:17:47.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "排泄物で発電 研究する大学院生",
-      "link": "https://news.yahoo.co.jp/pickup/6606814?source=rss",
-      "pubDate": "2026-12-19T07:16:40.000Z"
     },
     {
       "category": "デジカメinfo",
