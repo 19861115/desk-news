@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-21T01:01:05.022Z",
+  "updatedAt": "2026-12-21T01:15:42.552Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "私的訓練 平然と仲間に向けた銃口",
+      "link": "https://news.yahoo.co.jp/pickup/6607033?source=rss",
+      "pubDate": "2026-12-21T01:07:50.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "中学部活の地域展開 休日実施1割",
+      "link": "https://news.yahoo.co.jp/pickup/6607032?source=rss",
+      "pubDate": "2026-12-21T01:06:09.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -154,28 +170,12 @@
       "pubDate": "2026-12-20T14:44:20.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "消費税減税「評価せず」50% 読売",
-      "link": "https://news.yahoo.co.jp/pickup/6606995?source=rss",
-      "pubDate": "2026-12-20T14:07:51.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "バンス氏にやじ 保守層支持揺らぎ",
       "link": "https://news.yahoo.co.jp/pickup/6606992?source=rss",
       "pubDate": "2026-12-20T13:21:08.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "雪予想の関東 現地からのSNS投稿",
-      "link": "https://news.yahoo.co.jp/pickup/6606989?source=rss",
-      "pubDate": "2026-12-20T12:37:50.000Z"
     },
     {
       "category": "国際",
