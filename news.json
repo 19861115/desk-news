@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-21T11:30:51.919Z",
+  "updatedAt": "2026-12-21T11:45:42.669Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "防衛相への報告メール 内容判明",
+      "link": "https://news.yahoo.co.jp/pickup/6607097?source=rss",
+      "pubDate": "2026-12-21T11:41:10.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -152,14 +160,6 @@
       "title": "NORTH FACE古着人気も新品課題",
       "link": "https://news.yahoo.co.jp/pickup/6607062?source=rss",
       "pubDate": "2026-12-21T05:50:11.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "民主改革の会支持率0.0% FNN調査",
-      "link": "https://news.yahoo.co.jp/pickup/6607058?source=rss",
-      "pubDate": "2026-12-21T05:16:09.000Z"
     },
     {
       "category": "経済",
