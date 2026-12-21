@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-21T07:45:53.125Z",
+  "updatedAt": "2026-12-21T08:00:59.495Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "駐屯地の衛生隊員「訓練」を目撃",
+      "link": "https://news.yahoo.co.jp/pickup/6607070?source=rss",
+      "pubDate": "2026-12-21T07:46:56.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -24,6 +32,14 @@
       "title": "[ITmedia PC USER] ChatGPTのデスクトップ操作アプリ「Skydive」にWindows版が追加",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news074.html",
       "pubDate": "2026-12-21T06:25:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] セブン-イレブン、最大全額（10万円相当）ポイント還元の「PayPayジャンボ」実施　12月26日から",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/21/news072.html",
+      "pubDate": "2026-12-21T06:14:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -58,14 +74,6 @@
       "pubDate": "2026-12-21T05:50:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 買い物を「AIに丸投げ」する時代が来る？　VisaやGoogleが仕掛ける次世代ショッピングの現在地と課題",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/21/news069.html",
-      "pubDate": "2026-12-21T05:22:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -88,14 +96,6 @@
       "title": "「タコベル」が日本で増えぬ背景",
       "link": "https://news.yahoo.co.jp/pickup/6607050?source=rss",
       "pubDate": "2026-12-21T04:13:17.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "関東は気温上がらず 路面凍結注意",
-      "link": "https://news.yahoo.co.jp/pickup/6607048?source=rss",
-      "pubDate": "2026-12-21T03:37:01.000Z"
     },
     {
       "category": "IT",
@@ -194,6 +194,14 @@
       "pubDate": "2026-12-20T22:57:25.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-5.html",
+      "pubDate": "2026-12-20T14:44:20.000Z"
+    },
+    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -240,6 +248,38 @@
       "title": "プレート内部で起きた地震か 識者",
       "link": "https://news.yahoo.co.jp/pickup/6606798?source=rss",
       "pubDate": "2026-12-19T04:34:46.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1100-1.html",
+      "pubDate": "2026-12-19T02:33:01.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-2.html",
+      "pubDate": "2026-12-18T15:56:19.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
+      "pubDate": "2026-12-18T08:41:39.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「GFX180」を2027年前半に発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/gfx1802027.html",
+      "pubDate": "2026-12-18T07:35:17.000Z"
     }
   ]
 }
