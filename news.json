@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-21T09:30:59.674Z",
+  "updatedAt": "2026-12-21T09:45:43.020Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "マイナポータル障害 一部申請停止",
+      "link": "https://news.yahoo.co.jp/pickup/6607084?source=rss",
+      "pubDate": "2026-12-21T09:35:43.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -210,20 +218,20 @@
       "pubDate": "2026-12-20T22:57:25.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-5.html",
+      "pubDate": "2026-12-20T14:44:20.000Z"
+    },
+    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "バンス氏にやじ 保守層支持揺らぎ",
       "link": "https://news.yahoo.co.jp/pickup/6606992?source=rss",
       "pubDate": "2026-12-20T13:21:08.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "固定電話やめた 役場で試行錯誤",
-      "link": "https://news.yahoo.co.jp/pickup/6606942?source=rss",
-      "pubDate": "2026-12-20T06:38:16.000Z"
     },
     {
       "category": "科学",
@@ -240,6 +248,38 @@
       "title": "排泄物で発電 研究する大学院生",
       "link": "https://news.yahoo.co.jp/pickup/6606814?source=rss",
       "pubDate": "2026-12-19T07:16:40.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1100-1.html",
+      "pubDate": "2026-12-19T02:33:01.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-2.html",
+      "pubDate": "2026-12-18T15:56:19.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
+      "pubDate": "2026-12-18T08:41:39.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「GFX180」を2027年前半に発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/gfx1802027.html",
+      "pubDate": "2026-12-18T07:35:17.000Z"
     }
   ]
 }
