@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-21T23:01:05.664Z",
+  "updatedAt": "2026-12-21T23:15:45.692Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "陸尉死亡で実施 特別防衛監察とは",
+      "link": "https://news.yahoo.co.jp/pickup/6607133?source=rss",
+      "pubDate": "2026-12-21T23:12:08.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "安保理 暫定総長に事務次長推薦",
+      "link": "https://news.yahoo.co.jp/pickup/6607132?source=rss",
+      "pubDate": "2026-12-21T23:10:47.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "ゼレンスキー大統領に政治的脅威",
+      "link": "https://news.yahoo.co.jp/pickup/6607129?source=rss",
+      "pubDate": "2026-12-21T23:02:27.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -96,14 +120,6 @@
       "title": "内廷費と皇族費 30年ぶり増額へ",
       "link": "https://news.yahoo.co.jp/pickup/6607114?source=rss",
       "pubDate": "2026-12-21T14:06:16.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "性暴力などで公立教職員処分 最多",
-      "link": "https://news.yahoo.co.jp/pickup/6607113?source=rss",
-      "pubDate": "2026-12-21T13:34:06.000Z"
     },
     {
       "category": "国際",
@@ -210,28 +226,12 @@
       "pubDate": "2026-12-21T01:47:04.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ガザ7割テント生活 16万張り水没",
-      "link": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
-      "pubDate": "2026-12-21T00:52:37.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "約70年前に精子を提供 92歳の訴え",
       "link": "https://news.yahoo.co.jp/pickup/6607021?source=rss",
       "pubDate": "2026-12-20T23:34:13.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "中国のゴルフ場 急な閉鎖が相次ぐ",
-      "link": "https://news.yahoo.co.jp/pickup/6607020?source=rss",
-      "pubDate": "2026-12-20T23:26:00.000Z"
     },
     {
       "category": "科学",
