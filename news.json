@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-21T08:15:44.273Z",
+  "updatedAt": "2026-12-21T08:30:50.984Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "トラブル相次ぐ中古車IKKI 破産へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607073?source=rss",
+      "pubDate": "2026-12-21T08:23:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] コンビニで受け取る大学の証明書、12万人分が流出──NTT西日本「ほかの大学も狙われていた可能性」　9大学で被害",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004247/",
+      "pubDate": "2026-12-21T08:12:10.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -10,12 +26,28 @@
       "pubDate": "2026-12-21T08:04:45.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 自律運用を目指すのに、AI判断の66％は人が検証　日本のITリーダー63％が挙げた課題",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/20/news005.html",
+      "pubDate": "2026-12-21T08:00:00.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "駐屯地の衛生隊員「訓練」を目撃",
       "link": "https://news.yahoo.co.jp/pickup/6607070?source=rss",
       "pubDate": "2026-12-21T07:46:56.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] Mini LEDによる高輝度／高コントラストな75型TV「ハイセンス 75U9R」が23.5万円で買える",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news077.html",
+      "pubDate": "2026-12-21T07:42:00.000Z"
     },
     {
       "category": "IT",
@@ -50,36 +82,12 @@
       "pubDate": "2026-12-21T06:14:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] アイオー、WQXGA解像度に対応した16型モバイル液晶ディスプレイ",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news070.html",
-      "pubDate": "2026-12-21T06:01:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 売れるのは“小型安価”か“大型エンスー”か――二極化するPCケース売り場にNZXTの新「H7／H5」とAMGコラボモデルが登場",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news061.html",
-      "pubDate": "2026-12-21T06:00:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "NORTH FACE古着人気も新品課題",
       "link": "https://news.yahoo.co.jp/pickup/6607062?source=rss",
       "pubDate": "2026-12-21T05:50:11.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 日本IBM社長が語る、AI時代の「ITコスト」 ベンダーが狙う“新たな顧客”はどう変わる？",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news063.html",
-      "pubDate": "2026-12-21T05:50:00.000Z"
     },
     {
       "category": "国内",
@@ -136,14 +144,6 @@
       "title": "イランでもGTA6禁止 規制の動き",
       "link": "https://news.yahoo.co.jp/pickup/6607039?source=rss",
       "pubDate": "2026-12-21T01:47:04.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "事故物件でポケカ発見 1箱900万円",
-      "link": "https://news.yahoo.co.jp/pickup/6607037?source=rss",
-      "pubDate": "2026-12-21T01:30:40.000Z"
     },
     {
       "category": "国際",
