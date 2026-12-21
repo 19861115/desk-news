@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-21T04:30:50.531Z",
+  "updatedAt": "2026-12-21T04:45:44.460Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "憲法学者の樋口陽一さん死去 92歳",
+      "link": "https://news.yahoo.co.jp/pickup/6607054?source=rss",
+      "pubDate": "2026-12-21T04:43:18.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -104,14 +112,6 @@
       "title": "私的訓練 平然と仲間に向けた銃口",
       "link": "https://news.yahoo.co.jp/pickup/6607033?source=rss",
       "pubDate": "2026-12-21T01:07:50.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "中学部活の地域展開 休日実施1割",
-      "link": "https://news.yahoo.co.jp/pickup/6607032?source=rss",
-      "pubDate": "2026-12-21T01:06:09.000Z"
     },
     {
       "category": "国際",
