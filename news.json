@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-21T04:15:42.929Z",
+  "updatedAt": "2026-12-21T04:30:50.531Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] SBI系銀行アプリへの不正アクセス、全13行がアプリを停止　ソフトバンクが販売するインド系開発基盤に脆弱性",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004225/",
+      "pubDate": "2026-12-21T04:23:53.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +16,22 @@
       "title": "「タコベル」が日本で増えぬ背景",
       "link": "https://news.yahoo.co.jp/pickup/6607050?source=rss",
       "pubDate": "2026-12-21T04:13:17.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 01X、フィルムカメラ風の取り回しが楽しめる“ディスプレイ非搭載”のエントリーデジカメ　Makuakeで先行販売",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news065.html",
+      "pubDate": "2026-12-21T04:13:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 三井住友銀行アプリ、不具合修正と同日に不正出金報道でSNSざわつく……　同行に聞いた",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004227/",
+      "pubDate": "2026-12-21T04:11:25.000Z"
     },
     {
       "category": "国内",
@@ -56,30 +80,6 @@
       "title": "[ITmedia PC USER] AI向けSoC「RTX Spark」のゲーミング性能を検証！　Arm版Windowsのアンチチート対応から「DLSS 5」「RTX Remix」の進化まで一挙解説",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news059.html",
       "pubDate": "2026-12-21T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ロボットと人の恋愛を規制？　中国政府がガイドライン提案　「感情的な依存」を危惧",
-      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004085/",
-      "pubDate": "2026-12-21T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] PREDUCTS、VESAネジ穴を利用して手軽にサブディスプレイなどを増設できる固定用モジュールを発売",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news062.html",
-      "pubDate": "2026-12-21T02:56:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「AIの攻防も一句に」川柳が映す採用現場の本音、学生の待遇重視や無断欠席も課題　就活リサーチ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004220/",
-      "pubDate": "2026-12-21T02:54:40.000Z"
     },
     {
       "category": "国際",
