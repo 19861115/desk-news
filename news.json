@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-21T03:01:02.936Z",
+  "updatedAt": "2026-12-21T03:15:39.299Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "仮釈放中の選挙人登録 訴え却下",
+      "link": "https://news.yahoo.co.jp/pickup/6607043?source=rss",
+      "pubDate": "2026-12-21T03:01:52.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "首都圏の中古マンション価格下落",
+      "link": "https://news.yahoo.co.jp/pickup/6607042?source=rss",
+      "pubDate": "2026-12-21T03:01:02.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -160,22 +176,6 @@
       "title": "関東で雪 高速・物流などへの影響",
       "link": "https://news.yahoo.co.jp/pickup/6607014?source=rss",
       "pubDate": "2026-12-20T22:37:39.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "関東で積雪 21日朝は路面凍結注意",
-      "link": "https://news.yahoo.co.jp/pickup/6607008?source=rss",
-      "pubDate": "2026-12-20T21:32:36.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "MUFG 貯蓄預金の受け付け再開へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607007?source=rss",
-      "pubDate": "2026-12-20T21:17:04.000Z"
     },
     {
       "category": "デジカメinfo",
