@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-21T09:01:08.403Z",
+  "updatedAt": "2026-12-21T09:15:41.303Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "ハダカメヘビの逃走行動解明 研究",
+      "link": "https://news.yahoo.co.jp/pickup/6607081?source=rss",
+      "pubDate": "2026-12-21T09:05:21.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "高い性能 原潜導入の検討急ぐ政府",
+      "link": "https://news.yahoo.co.jp/pickup/6607075?source=rss",
+      "pubDate": "2026-12-21T09:03:14.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -130,14 +146,6 @@
       "pubDate": "2026-12-21T03:34:17.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "仮釈放中の選挙人登録 訴え却下",
-      "link": "https://news.yahoo.co.jp/pickup/6607043?source=rss",
-      "pubDate": "2026-12-21T03:01:52.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -202,6 +210,14 @@
       "pubDate": "2026-12-20T22:57:25.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-5.html",
+      "pubDate": "2026-12-20T14:44:20.000Z"
+    },
+    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -234,12 +250,36 @@
       "pubDate": "2026-12-19T07:16:40.000Z"
     },
     {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "プレート内部で起きた地震か 識者",
-      "link": "https://news.yahoo.co.jp/pickup/6606798?source=rss",
-      "pubDate": "2026-12-19T04:34:46.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1100-1.html",
+      "pubDate": "2026-12-19T02:33:01.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-2.html",
+      "pubDate": "2026-12-18T15:56:19.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
+      "pubDate": "2026-12-18T08:41:39.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「GFX180」を2027年前半に発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/gfx1802027.html",
+      "pubDate": "2026-12-18T07:35:17.000Z"
     }
   ]
 }
