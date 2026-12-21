@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-21T08:45:52.610Z",
+  "updatedAt": "2026-12-21T09:01:08.403Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "損保J 最大2757万件情報漏えいか",
+      "link": "https://news.yahoo.co.jp/pickup/6607080?source=rss",
+      "pubDate": "2026-12-21T08:49:27.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -32,6 +40,14 @@
       "title": "[ITmedia エンタープライズ] 自律運用を目指すのに、AI判断の66％は人が検証　日本のITリーダー63％が挙げた課題",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/20/news005.html",
       "pubDate": "2026-12-21T08:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Y!mobileの認定中古「iPhone 15（128GB）」、年末年始セールで半額の3万7800円【スマホお得情報】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/21/news078.html",
+      "pubDate": "2026-12-21T07:58:00.000Z"
     },
     {
       "category": "国内",
@@ -72,14 +88,6 @@
       "title": "[ITmedia PC USER] ChatGPTのデスクトップ操作アプリ「Skydive」にWindows版が追加",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news074.html",
       "pubDate": "2026-12-21T06:25:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] セブン-イレブン、最大全額（10万円相当）ポイント還元の「PayPayジャンボ」実施　12月26日から",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/21/news072.html",
-      "pubDate": "2026-12-21T06:14:00.000Z"
     },
     {
       "category": "経済",
@@ -208,14 +216,6 @@
       "title": "固定電話やめた 役場で試行錯誤",
       "link": "https://news.yahoo.co.jp/pickup/6606942?source=rss",
       "pubDate": "2026-12-20T06:38:16.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "MIXI復調 mixi・モンストの次の柱",
-      "link": "https://news.yahoo.co.jp/pickup/6606900?source=rss",
-      "pubDate": "2026-12-20T00:32:41.000Z"
     },
     {
       "category": "科学",
