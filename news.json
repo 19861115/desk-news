@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-21T01:45:44.275Z",
+  "updatedAt": "2026-12-21T02:01:02.225Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "イランでもGTA6禁止 規制の動き",
+      "link": "https://news.yahoo.co.jp/pickup/6607039?source=rss",
+      "pubDate": "2026-12-21T01:47:04.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] サーバ証明書の一斉失効、一部を22日に延期　「人命や重要インフラなどに重大な影響」の可能性　JPRS",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
+      "pubDate": "2026-12-21T01:34:12.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "事故物件でポケカ発見 1箱900万円",
       "link": "https://news.yahoo.co.jp/pickup/6607037?source=rss",
       "pubDate": "2026-12-21T01:30:40.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も　独自の目標を追求し、稼働停止に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
+      "pubDate": "2026-12-21T01:28:30.000Z"
     },
     {
       "category": "国内",
@@ -72,22 +96,6 @@
       "title": "[ITmedia エンタープライズ] イトーキ、AIヒアリングで業務棚卸しを3カ月から2週間に　手順書にない「現場の判断」をどう引き出した",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news019.html",
       "pubDate": "2026-12-21T00:25:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 変更作業20時間から8.3時間へ　大企業9社が「深夜のCLI手作業」から脱却できた理由",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news020.html",
-      "pubDate": "2026-12-21T00:25:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 生成AIの経営効果を阻む「3つの壁」　AIソリューションを外販する矢崎総業はどう挑む？",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news002.html",
-      "pubDate": "2026-12-21T00:00:00.000Z"
     },
     {
       "category": "科学",
@@ -184,14 +192,6 @@
       "title": "バンス氏にやじ 保守層支持揺らぎ",
       "link": "https://news.yahoo.co.jp/pickup/6606992?source=rss",
       "pubDate": "2026-12-20T13:21:08.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "安保3文書改定 米が「補足声明」",
-      "link": "https://news.yahoo.co.jp/pickup/6606980?source=rss",
-      "pubDate": "2026-12-20T11:23:41.000Z"
     },
     {
       "category": "IT",
