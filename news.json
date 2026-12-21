@@ -1,13 +1,21 @@
 {
-  "updatedAt": "2026-12-21T00:45:44.473Z",
+  "updatedAt": "2026-12-21T01:01:05.022Z",
   "items": [
     {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
-      "title": "ガザ7割テント生活 16万張が水没",
-      "link": "https://news.yahoo.co.jp/pickup/6607030?source=rss",
-      "pubDate": "2026-12-21T00:36:15.000Z"
+      "title": "ガザ7割テント生活 16万張り水没",
+      "link": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
+      "pubDate": "2026-12-21T00:52:37.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "小沢一郎氏系の新党 他党冷ややか",
+      "link": "https://news.yahoo.co.jp/pickup/6607031?source=rss",
+      "pubDate": "2026-12-21T00:49:19.000Z"
     },
     {
       "category": "経済",
@@ -16,6 +24,22 @@
       "title": "貸金業者 20年前の10分の1に減少",
       "link": "https://news.yahoo.co.jp/pickup/6607028?source=rss",
       "pubDate": "2026-12-21T00:34:02.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] イトーキ、AIヒアリングで業務棚卸しを3カ月から2週間に　手順書にない「現場の判断」をどう引き出した",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news019.html",
+      "pubDate": "2026-12-21T00:25:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 変更作業20時間から8.3時間へ　大企業9社が「深夜のCLI手作業」から脱却できた理由",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news020.html",
+      "pubDate": "2026-12-21T00:25:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -82,22 +106,6 @@
       "pubDate": "2026-12-20T23:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] 「結局、何が言いたいの？」と言われないための、伝わる話の組み立て方",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/21/2000004147/",
-      "pubDate": "2026-12-20T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 2027年、総務は「つくって終わり」を卒業する　職場を育てる“ぶらぶら総務”のススメ",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/21/news003.html",
-      "pubDate": "2026-12-20T23:00:00.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -138,6 +146,14 @@
       "pubDate": "2026-12-20T21:17:04.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-5.html",
+      "pubDate": "2026-12-20T14:44:20.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -160,14 +176,6 @@
       "title": "雪予想の関東 現地からのSNS投稿",
       "link": "https://news.yahoo.co.jp/pickup/6606989?source=rss",
       "pubDate": "2026-12-20T12:37:50.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "キラキラネームで破局 当事者本音",
-      "link": "https://news.yahoo.co.jp/pickup/6606984?source=rss",
-      "pubDate": "2026-12-20T11:39:49.000Z"
     },
     {
       "category": "国際",
@@ -240,6 +248,38 @@
       "title": "プレート内部で起きた地震か 識者",
       "link": "https://news.yahoo.co.jp/pickup/6606798?source=rss",
       "pubDate": "2026-12-19T04:34:46.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1100-1.html",
+      "pubDate": "2026-12-19T02:33:01.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-2.html",
+      "pubDate": "2026-12-18T15:56:19.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
+      "pubDate": "2026-12-18T08:41:39.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが「GFX180」を2027年前半に発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/gfx1802027.html",
+      "pubDate": "2026-12-18T07:35:17.000Z"
     }
   ]
 }
