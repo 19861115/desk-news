@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-21T00:15:41.562Z",
+  "updatedAt": "2026-12-21T00:30:53.947Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 生成AIの経営効果を阻む「3つの壁」　AIソリューションを外販する矢崎総業はどう挑む？",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/08/news002.html",
+      "pubDate": "2026-12-21T00:00:00.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -71,14 +79,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia ビジネスオンライン] 2027年、総務は「つくって終わり」を卒業する　職場を育てる“ぶらぶら総務”のススメ",
       "link": "https://www.itmedia.co.jp/business/articles/2612/21/news003.html",
-      "pubDate": "2026-12-20T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 「AIツールを足しただけ」からどう脱却する？　PoC止まりを越えた企業の共通点",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
       "pubDate": "2026-12-20T23:00:00.000Z"
     },
     {
