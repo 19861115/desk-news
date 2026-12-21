@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-21T08:00:59.495Z",
+  "updatedAt": "2026-12-21T08:15:44.273Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "年末は日本海側で広く大雪の恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6607072?source=rss",
+      "pubDate": "2026-12-21T08:04:45.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -136,14 +144,6 @@
       "title": "事故物件でポケカ発見 1箱900万円",
       "link": "https://news.yahoo.co.jp/pickup/6607037?source=rss",
       "pubDate": "2026-12-21T01:30:40.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "私的訓練 平然と仲間に向けた銃口",
-      "link": "https://news.yahoo.co.jp/pickup/6607033?source=rss",
-      "pubDate": "2026-12-21T01:07:50.000Z"
     },
     {
       "category": "国際",
