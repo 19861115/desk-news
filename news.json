@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-21T05:15:43.076Z",
+  "updatedAt": "2026-12-21T05:30:50.622Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "民主改革の会支持率0.0% FNN調査",
+      "link": "https://news.yahoo.co.jp/pickup/6607058?source=rss",
+      "pubDate": "2026-12-21T05:16:09.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] Vecow、産業用となる10GBASE-T接続対応のPCIe拡張カード",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news067.html",
+      "pubDate": "2026-12-21T05:04:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -42,20 +58,20 @@
       "pubDate": "2026-12-21T04:11:25.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] iPadをノートPCのように使えるタッチパッド付きキーボード、USBで簡単接続　サンワから",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/21/news064.html",
+      "pubDate": "2026-12-21T03:55:00.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "関東は気温上がらず 路面凍結注意",
       "link": "https://news.yahoo.co.jp/pickup/6607048?source=rss",
       "pubDate": "2026-12-21T03:37:01.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] AI起業家の支援組織設立　前LINEヤフー会長の川辺氏、「『バカ者の革命』ポイント」",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/21/2000004224/",
-      "pubDate": "2026-12-21T03:36:52.000Z"
     },
     {
       "category": "IT",
@@ -80,14 +96,6 @@
       "title": "首都圏の中古マンション価格下落",
       "link": "https://news.yahoo.co.jp/pickup/6607042?source=rss",
       "pubDate": "2026-12-21T03:01:02.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] AI向けSoC「RTX Spark」のゲーミング性能を検証！　Arm版Windowsのアンチチート対応から「DLSS 5」「RTX Remix」の進化まで一挙解説",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news059.html",
-      "pubDate": "2026-12-21T03:00:00.000Z"
     },
     {
       "category": "国際",
@@ -120,14 +128,6 @@
       "title": "ガザ7割テント生活 16万張り水没",
       "link": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
       "pubDate": "2026-12-21T00:52:37.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "小沢一郎氏系の新党 他党冷ややか",
-      "link": "https://news.yahoo.co.jp/pickup/6607031?source=rss",
-      "pubDate": "2026-12-21T00:49:19.000Z"
     },
     {
       "category": "経済",
