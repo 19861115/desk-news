@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-21T01:30:56.894Z",
+  "updatedAt": "2026-12-21T01:45:44.275Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "事故物件でポケカ発見 1箱900万円",
+      "link": "https://news.yahoo.co.jp/pickup/6607037?source=rss",
+      "pubDate": "2026-12-21T01:30:40.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -184,14 +192,6 @@
       "title": "安保3文書改定 米が「補足声明」",
       "link": "https://news.yahoo.co.jp/pickup/6606980?source=rss",
       "pubDate": "2026-12-20T11:23:41.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "帰省時の費用負担 親側のモヤモヤ",
-      "link": "https://news.yahoo.co.jp/pickup/6606975?source=rss",
-      "pubDate": "2026-12-20T10:43:19.000Z"
     },
     {
       "category": "IT",
