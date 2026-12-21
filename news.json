@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-21T06:45:36.809Z",
+  "updatedAt": "2026-12-21T07:01:11.460Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "パスワード管理文具 売り切れ続出",
+      "link": "https://news.yahoo.co.jp/pickup/6607065?source=rss",
+      "pubDate": "2026-12-21T06:46:37.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ChatGPTのデスクトップ操作アプリ「Skydive」にWindows版が追加",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news074.html",
+      "pubDate": "2026-12-21T06:25:00.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -48,14 +64,6 @@
       "title": "民主改革の会支持率0.0% FNN調査",
       "link": "https://news.yahoo.co.jp/pickup/6607058?source=rss",
       "pubDate": "2026-12-21T05:16:09.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] Vecow、産業用となる10GBASE-T接続対応のPCIe拡張カード",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news067.html",
-      "pubDate": "2026-12-21T05:04:00.000Z"
     },
     {
       "category": "国内",
@@ -138,14 +146,6 @@
       "pubDate": "2026-12-21T00:52:37.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "貸金業者 20年前の10分の1に減少",
-      "link": "https://news.yahoo.co.jp/pickup/6607028?source=rss",
-      "pubDate": "2026-12-21T00:34:02.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -184,14 +184,6 @@
       "title": "米の移民「流出超過」懸念の声",
       "link": "https://news.yahoo.co.jp/pickup/6607016?source=rss",
       "pubDate": "2026-12-20T22:57:25.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-5.html",
-      "pubDate": "2026-12-20T14:44:20.000Z"
     },
     {
       "category": "国際",
@@ -248,38 +240,6 @@
       "title": "プレート内部で起きた地震か 識者",
       "link": "https://news.yahoo.co.jp/pickup/6606798?source=rss",
       "pubDate": "2026-12-19T04:34:46.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1100-1.html",
-      "pubDate": "2026-12-19T02:33:01.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7siv-2.html",
-      "pubDate": "2026-12-18T15:56:19.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
-      "pubDate": "2026-12-18T08:41:39.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが「GFX180」を2027年前半に発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/gfx1802027.html",
-      "pubDate": "2026-12-18T07:35:17.000Z"
     }
   ]
 }
