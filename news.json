@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-21T03:30:52.288Z",
+  "updatedAt": "2026-12-21T03:45:45.269Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "関東は気温上がらず 路面凍結注意",
+      "link": "https://news.yahoo.co.jp/pickup/6607048?source=rss",
+      "pubDate": "2026-12-21T03:37:01.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "縦型ショートドラマ 解約の相談増",
+      "link": "https://news.yahoo.co.jp/pickup/6607044?source=rss",
+      "pubDate": "2026-12-21T03:34:17.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -130,14 +146,6 @@
       "pubDate": "2026-12-20T23:26:00.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "地下水大量採取 届け出義務づけへ",
-      "link": "https://news.yahoo.co.jp/pickup/6607019?source=rss",
-      "pubDate": "2026-12-20T23:13:37.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -232,14 +240,6 @@
       "title": "排泄物で発電 研究する大学院生",
       "link": "https://news.yahoo.co.jp/pickup/6606814?source=rss",
       "pubDate": "2026-12-19T07:16:40.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "シュレッダー細断文をAI復元 話題",
-      "link": "https://news.yahoo.co.jp/pickup/6606810?source=rss",
-      "pubDate": "2026-12-19T06:32:26.000Z"
     },
     {
       "category": "科学",
