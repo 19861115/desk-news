@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-22T07:01:02.355Z",
+  "updatedAt": "2026-12-22T07:15:42.403Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "20代の4割超は湯船つからず 調査",
+      "link": "https://news.yahoo.co.jp/pickup/6607192?source=rss",
+      "pubDate": "2026-12-22T07:10:00.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "今年も雨のクリスマスか 東京など",
+      "link": "https://news.yahoo.co.jp/pickup/6607190?source=rss",
+      "pubDate": "2026-12-22T07:02:45.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -146,14 +162,6 @@
       "pubDate": "2026-12-22T02:46:26.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "今週末は本格的な寒さに注意",
-      "link": "https://news.yahoo.co.jp/pickup/6607161?source=rss",
-      "pubDate": "2026-12-22T02:40:58.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -168,14 +176,6 @@
       "title": "防衛相「あざと暴行結び付かず」",
       "link": "https://news.yahoo.co.jp/pickup/6607156?source=rss",
       "pubDate": "2026-12-22T02:19:49.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "全ての地上波番組同時配信 方針案",
-      "link": "https://news.yahoo.co.jp/pickup/6607154?source=rss",
-      "pubDate": "2026-12-22T02:04:14.000Z"
     },
     {
       "category": "科学",
