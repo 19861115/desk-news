@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-22T03:45:41.618Z",
+  "updatedAt": "2026-12-22T04:01:00.528Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] “顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出　クリスマス前にサービス停止",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/",
+      "pubDate": "2026-12-22T03:53:48.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] NTT、次世代暗号への移行を支援　高性能AIでセキュリティーに懸念広がる",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/22/2000004283/",
+      "pubDate": "2026-12-22T03:53:10.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "タムロン ソニーが買収撤回と発表",
+      "link": "https://news.yahoo.co.jp/pickup/6607173?source=rss",
+      "pubDate": "2026-12-22T03:51:40.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -42,14 +66,6 @@
       "pubDate": "2026-12-22T03:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
-      "pubDate": "2026-12-22T03:00:00.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -72,14 +88,6 @@
       "title": "厚労省 血管炎治療薬承認取り消し",
       "link": "https://news.yahoo.co.jp/pickup/6607160?source=rss",
       "pubDate": "2026-12-22T02:39:39.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 三井住友銀行アプリ、12月23日から「iOS 18」未満のサポートを順次終了　セーフティパス登録者は要注意",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news074.html",
-      "pubDate": "2026-12-22T02:32:00.000Z"
     },
     {
       "category": "国内",
@@ -168,14 +176,6 @@
       "title": "ゼレンスキー大統領に政治的脅威",
       "link": "https://news.yahoo.co.jp/pickup/6607129?source=rss",
       "pubDate": "2026-12-21T23:02:27.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "スーパー玉出運営に39億円を追徴",
-      "link": "https://news.yahoo.co.jp/pickup/6607123?source=rss",
-      "pubDate": "2026-12-21T22:17:19.000Z"
     },
     {
       "category": "科学",
