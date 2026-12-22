@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T04:30:59.712Z",
+  "updatedAt": "2026-12-22T04:45:38.951Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "やりがい搾取? 静かな昇進の問題",
+      "link": "https://news.yahoo.co.jp/pickup/6607180?source=rss",
+      "pubDate": "2026-12-22T04:32:49.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -72,14 +80,6 @@
       "title": "タムロン ソニーが買収撤回と発表",
       "link": "https://news.yahoo.co.jp/pickup/6607173?source=rss",
       "pubDate": "2026-12-22T03:51:40.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "責任だけ増える 静かな昇進の実態",
-      "link": "https://news.yahoo.co.jp/pickup/6607165?source=rss",
-      "pubDate": "2026-12-22T03:18:21.000Z"
     },
     {
       "category": "IT",
