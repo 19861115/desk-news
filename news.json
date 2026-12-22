@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-22T23:16:00.342Z",
+  "updatedAt": "2026-12-22T23:31:09.953Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ”こっそり持ち込みAI”のリスク　漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004309/",
+      "pubDate": "2026-12-22T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 成果の出ないAIは「クビ」にする。ツールを“戦力”に変える採用・育成・評価の設計図",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/23/2000004212/",
+      "pubDate": "2026-12-22T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 大和総研、課長も課員もAIの「Quality-AI課」創設　品質管理部門でAIをどう生かす？",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
+      "pubDate": "2026-12-22T23:00:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +32,14 @@
       "title": "衆院の定数削減法案 熟議に乏しく",
       "link": "https://news.yahoo.co.jp/pickup/6607266?source=rss",
       "pubDate": "2026-12-22T22:59:03.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] NHK ONEに不正アクセス、個人情報1871件流出　パスワードが不正に再設定される",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/",
+      "pubDate": "2026-12-22T22:58:03.000Z"
     },
     {
       "category": "経済",
@@ -40,38 +72,6 @@
       "title": "[ITmedia News] Anthropic、AIの自己改善への“速度制限”を試行　新モデルを14日間、能力向上研究に使わず",
       "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
       "pubDate": "2026-12-22T22:01:37.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] PHP2Shell騒動から考えるAI内製サービスのリスク　認証と権限の設計をどう見直す",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news012.html",
-      "pubDate": "2026-12-22T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AI利用料を削るだけでは、総コストは減らない？　CIOが見るべき「成果1件当たり総原価」",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news070.html",
-      "pubDate": "2026-12-22T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] トレーラーハウスのスナック4軒が集う「渋谷 スナック横丁」がオープン",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/23/2000004296/",
-      "pubDate": "2026-12-22T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 明暗分かれた「牛丼3社」決算　「吉野家は3割増」「松屋は3割減」――上期利益に差、なぜ？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news032.html",
-      "pubDate": "2026-12-22T22:00:00.000Z"
     },
     {
       "category": "国際",
