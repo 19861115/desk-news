@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-21T23:45:40.411Z",
+  "updatedAt": "2026-12-22T00:01:07.210Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動　第1弾は「GPT-Ada」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
+      "pubDate": "2026-12-21T23:50:14.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
+      "pubDate": "2026-12-21T23:48:55.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -64,22 +80,6 @@
       "title": "スーパー玉出運営に39億円を追徴",
       "link": "https://news.yahoo.co.jp/pickup/6607123?source=rss",
       "pubDate": "2026-12-21T22:17:19.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
-      "pubDate": "2026-12-21T22:16:42.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] テナント満室、なぜ？　セガサミー本社内の「コワーキングスペース」が引く手あまたなワケ",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/22/news055.html",
-      "pubDate": "2026-12-21T22:00:00.000Z"
     },
     {
       "category": "国内",
