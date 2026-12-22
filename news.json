@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-22T06:45:44.378Z",
+  "updatedAt": "2026-12-22T07:01:02.355Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "バス内で回転ずし なぜ予約殺到",
+      "link": "https://news.yahoo.co.jp/pickup/6607191?source=rss",
+      "pubDate": "2026-12-22T06:56:56.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「e-Tax」26日に一時停止　セコムトラストのサーバ証明書更新　失効ギリギリで",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
+      "pubDate": "2026-12-22T06:41:02.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -90,14 +106,6 @@
       "pubDate": "2026-12-22T04:22:32.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] マイナポータルに不正アクセス　自治体への電子申請など一部停止　デジタル相が明らかに",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004286/",
-      "pubDate": "2026-12-22T04:21:24.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -160,14 +168,6 @@
       "title": "防衛相「あざと暴行結び付かず」",
       "link": "https://news.yahoo.co.jp/pickup/6607156?source=rss",
       "pubDate": "2026-12-22T02:19:49.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "「痛バ」で8万円 推し活費用調査",
-      "link": "https://news.yahoo.co.jp/pickup/6607152?source=rss",
-      "pubDate": "2026-12-22T02:08:57.000Z"
     },
     {
       "category": "国内",
