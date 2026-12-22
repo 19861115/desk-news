@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T00:45:51.153Z",
+  "updatedAt": "2026-12-22T01:01:00.743Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "ラムセス2世の一族の棺を発見",
+      "link": "https://news.yahoo.co.jp/pickup/6607146?source=rss",
+      "pubDate": "2026-12-22T00:55:20.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -202,6 +210,14 @@
       "pubDate": "2026-12-21T08:23:00.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/m43-34.html",
+      "pubDate": "2026-12-21T07:43:28.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -234,12 +250,36 @@
       "pubDate": "2026-12-20T23:08:59.000Z"
     },
     {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "26歳で全身性脱毛症に 描いた理想",
-      "link": "https://news.yahoo.co.jp/pickup/6606857?source=rss",
-      "pubDate": "2026-12-19T11:17:47.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-5.html",
+      "pubDate": "2026-12-20T14:44:20.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1100-1.html",
+      "pubDate": "2026-12-19T02:33:01.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-2.html",
+      "pubDate": "2026-12-18T15:56:19.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
+      "pubDate": "2026-12-18T08:41:39.000Z"
     }
   ]
 }
