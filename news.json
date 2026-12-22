@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T00:01:07.210Z",
+  "updatedAt": "2026-12-22T00:15:40.478Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ランチ代「300円未満」最多 調査",
+      "link": "https://news.yahoo.co.jp/pickup/6607138?source=rss",
+      "pubDate": "2026-12-22T00:05:19.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -200,14 +208,6 @@
       "title": "Museとの会話を広告活用へ Meta",
       "link": "https://news.yahoo.co.jp/pickup/6607069?source=rss",
       "pubDate": "2026-12-21T07:35:13.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "パスワード管理文具 売り切れ続出",
-      "link": "https://news.yahoo.co.jp/pickup/6607065?source=rss",
-      "pubDate": "2026-12-21T06:46:37.000Z"
     },
     {
       "category": "経済",
