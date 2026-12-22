@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T11:15:49.515Z",
+  "updatedAt": "2026-12-22T11:30:58.836Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "置き配指針巡り波紋 国交省が説明",
+      "link": "https://news.yahoo.co.jp/pickup/6607231?source=rss",
+      "pubDate": "2026-12-22T11:24:23.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -128,14 +136,6 @@
       "title": "今年も雨のクリスマスか 東京など",
       "link": "https://news.yahoo.co.jp/pickup/6607190?source=rss",
       "pubDate": "2026-12-22T07:02:45.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "バス内で回転ずし なぜ予約殺到",
-      "link": "https://news.yahoo.co.jp/pickup/6607191?source=rss",
-      "pubDate": "2026-12-22T06:56:56.000Z"
     },
     {
       "category": "国内",
