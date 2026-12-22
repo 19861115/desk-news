@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-22T04:45:38.951Z",
+  "updatedAt": "2026-12-22T05:01:04.685Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "1/3新横浜行き最終のぞみ追加運転",
+      "link": "https://news.yahoo.co.jp/pickup/6607179?source=rss",
+      "pubDate": "2026-12-22T04:50:41.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 出光興産、“男性前提“だった石油精製現場で広がる改善　背景に女性エンジニア",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/22/news079.html",
+      "pubDate": "2026-12-22T04:45:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] PayPay、推奨iOSを「16以上」から「18以上の最新版」に引き上げ　安全対策で",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004288/",
+      "pubDate": "2026-12-22T04:36:40.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +32,22 @@
       "title": "やりがい搾取? 静かな昇進の問題",
       "link": "https://news.yahoo.co.jp/pickup/6607180?source=rss",
       "pubDate": "2026-12-22T04:32:49.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「iOS 27.3.1」配信開始　ネットワーク傍受や任意のコード実行などの問題を修正",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news084.html",
+      "pubDate": "2026-12-22T04:32:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 長野県のJR線における「Suica対応駅」が2027年秋に拡大　気になることをJR東日本に聞いた",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news083.html",
+      "pubDate": "2026-12-22T04:30:00.000Z"
     },
     {
       "category": "科学",
@@ -34,44 +74,12 @@
       "pubDate": "2026-12-22T04:21:24.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] NHK受信料収入「厳しい状況が続いている」と会長　訪問活動の外部委託は「存廃含め判断」",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news081.html",
-      "pubDate": "2026-12-22T04:16:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "冬の海釣り中の事故 命失う要因は",
       "link": "https://news.yahoo.co.jp/pickup/6607164?source=rss",
       "pubDate": "2026-12-22T04:15:19.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 日本エイサー、クリエイター向け27型5Kディスプレイ「ProDesigner PE270Xsmipruzx」を発売　モード切り替えでゲーム用途にも",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/22/news078.html",
-      "pubDate": "2026-12-22T03:58:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] “顔出しナシのライブ配信”「REALITY」に不正アクセス、ユーザーID最大700万件など閲覧・流出　クリスマス前にサービス停止",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/",
-      "pubDate": "2026-12-22T03:53:48.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] NTT、次世代暗号への移行を支援　高性能AIでセキュリティーに懸念広がる",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/22/2000004283/",
-      "pubDate": "2026-12-22T03:53:10.000Z"
     },
     {
       "category": "経済",
@@ -168,14 +176,6 @@
       "title": "Claude新モデルに利用制限 批判",
       "link": "https://news.yahoo.co.jp/pickup/6607141?source=rss",
       "pubDate": "2026-12-22T00:26:24.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ランチ代「300円未満」最多 調査",
-      "link": "https://news.yahoo.co.jp/pickup/6607138?source=rss",
-      "pubDate": "2026-12-22T00:05:19.000Z"
     },
     {
       "category": "国際",
