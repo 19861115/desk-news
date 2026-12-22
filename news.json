@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-22T00:15:40.478Z",
+  "updatedAt": "2026-12-22T00:30:53.058Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "Claude新モデルに利用制限 批判",
+      "link": "https://news.yahoo.co.jp/pickup/6607141?source=rss",
+      "pubDate": "2026-12-22T00:26:24.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 【ITmedia Mobile25周年祝辞】ソニー：ジョグダイヤルからpremini、そしてXperiaまで「好き」を追求した製品の数々",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news065.html",
+      "pubDate": "2026-12-22T00:07:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "ランチ代「300円未満」最多 調査",
       "link": "https://news.yahoo.co.jp/pickup/6607138?source=rss",
       "pubDate": "2026-12-22T00:05:19.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 人を雇う代わりに“知能”を買う時代へ　AIがもたらす「ノウハウの商品化」は日本企業の追い風になるか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000003975/",
+      "pubDate": "2026-12-22T00:00:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -56,22 +80,6 @@
       "title": "[ITmedia エグゼクティブ] 摩擦を下げる――経営層、CIO・CISO、現場の月曜日から始めること",
       "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/22/2000003840/",
       "pubDate": "2026-12-21T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] ユニクロの「自動化倉庫」がスゴイ　「人員9割減」「0歩でピッキング」──中では何が起きているのか？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/22/news015.html",
-      "pubDate": "2026-12-21T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ファンケルのECサイトにまた不正アクセス　67万人の個人情報閲覧される",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004266/",
-      "pubDate": "2026-12-21T22:51:03.000Z"
     },
     {
       "category": "国内",
@@ -200,14 +208,6 @@
       "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/m43-34.html",
       "pubDate": "2026-12-21T07:43:28.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "Museとの会話を広告活用へ Meta",
-      "link": "https://news.yahoo.co.jp/pickup/6607069?source=rss",
-      "pubDate": "2026-12-21T07:35:13.000Z"
     },
     {
       "category": "経済",
