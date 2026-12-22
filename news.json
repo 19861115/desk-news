@@ -1,13 +1,29 @@
 {
-  "updatedAt": "2026-12-22T03:15:45.721Z",
+  "updatedAt": "2026-12-22T03:30:54.566Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "責任だけ増える 静かな昇進の実態",
+      "link": "https://news.yahoo.co.jp/pickup/6607165?source=rss",
+      "pubDate": "2026-12-22T03:18:21.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
-      "title": "マイナポータルに不正アクセス",
-      "link": "https://news.yahoo.co.jp/pickup/6607163?source=rss",
-      "pubDate": "2026-12-22T02:46:26.000Z"
+      "title": "Meta「Muse」同士連携する新機能",
+      "link": "https://news.yahoo.co.jp/pickup/6607168?source=rss",
+      "pubDate": "2026-12-22T03:16:27.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Epic Games、ゲーム素材のAI学習禁止を巡り物議　「AIに全面注力」のCEOが理由を説明",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004279/",
+      "pubDate": "2026-12-22T03:05:18.000Z"
     },
     {
       "category": "ITmedia",
@@ -15,7 +31,31 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia News] ソニー、タムロンの完全子会社化提案を撤回　タムロンが「検討終了」発表",
       "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004277/",
-      "pubDate": "2026-12-22T02:45:36.000Z"
+      "pubDate": "2026-12-22T03:02:31.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「全エンジニアにDGX Spark配布」から1年……費用対効果は？　数千万投資の不動産テック企業に聞いた",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
+      "pubDate": "2026-12-22T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+      "pubDate": "2026-12-22T03:00:00.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "マイナポータルに不正アクセス",
+      "link": "https://news.yahoo.co.jp/pickup/6607163?source=rss",
+      "pubDate": "2026-12-22T02:46:26.000Z"
     },
     {
       "category": "国内",
@@ -40,30 +80,6 @@
       "title": "[ITmedia Mobile] 三井住友銀行アプリ、12月23日から「iOS 18」未満のサポートを順次終了　セーフティパス登録者は要注意",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news074.html",
       "pubDate": "2026-12-22T02:32:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
-      "pubDate": "2026-12-22T02:28:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 大塚商会が「AI社員」にAIエージェントを組み込み　メール処理1日100件超、通話分析も自動化",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
-      "pubDate": "2026-12-22T02:25:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Metaの「Muse」同士が連携、買い物リストから旅行計画まで共同編集可に　「Museネットワーク」開始",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news072.html",
-      "pubDate": "2026-12-22T02:20:00.000Z"
     },
     {
       "category": "国内",
@@ -186,14 +202,6 @@
       "pubDate": "2026-12-21T12:45:16.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "宿泊予約サイト使い到着「閉館」",
-      "link": "https://news.yahoo.co.jp/pickup/6607100?source=rss",
-      "pubDate": "2026-12-21T12:04:39.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -208,14 +216,6 @@
       "title": "三井住友信託銀377万人分漏えいか",
       "link": "https://news.yahoo.co.jp/pickup/6607090?source=rss",
       "pubDate": "2026-12-21T09:56:25.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "マイナポータル障害 一部申請停止",
-      "link": "https://news.yahoo.co.jp/pickup/6607084?source=rss",
-      "pubDate": "2026-12-21T09:35:43.000Z"
     },
     {
       "category": "科学",
