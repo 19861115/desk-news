@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T08:15:41.050Z",
+  "updatedAt": "2026-12-22T08:30:53.309Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] NTT、次世代暗号への移行を支援　高性能AIでセキュリティーに懸念広がる",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004299/",
+      "pubDate": "2026-12-22T08:20:19.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +16,30 @@
       "title": "ダイハツ 軽初の本格HVを投入へ",
       "link": "https://news.yahoo.co.jp/pickup/6607205?source=rss",
       "pubDate": "2026-12-22T08:13:35.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 全地上波テレビ局のネット同時配信、2040年までに　NHK受信料にも言及――総務省会合",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news094.html",
+      "pubDate": "2026-12-22T08:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] なぜ、JR東や東京メトロは「新しい改札システム」を導入するのか　キャッシュレス時代に何を狙う？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/22/news054.html",
+      "pubDate": "2026-12-22T08:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 品川区が「ごみ収集DX」　市民は「ごみ収集車もう来た？」をスマホで確認、行政のメリットは？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/22/news095.html",
+      "pubDate": "2026-12-22T08:00:00.000Z"
     },
     {
       "category": "国際",
@@ -90,44 +122,12 @@
       "pubDate": "2026-12-22T04:50:41.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 出光興産、“男性前提“だった石油精製現場で広がる改善　背景に女性エンジニア",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/22/news079.html",
-      "pubDate": "2026-12-22T04:45:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] PayPay、推奨iOSを「16以上」から「18以上の最新版」に引き上げ　安全対策で",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004288/",
-      "pubDate": "2026-12-22T04:36:40.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "やりがい搾取? 静かな昇進の問題",
       "link": "https://news.yahoo.co.jp/pickup/6607180?source=rss",
       "pubDate": "2026-12-22T04:32:49.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「iOS 27.3.1」配信開始　ネットワーク傍受や任意のコード実行などの問題を修正",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news084.html",
-      "pubDate": "2026-12-22T04:32:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 長野県のJR線における「Suica対応駅」が2027年秋に拡大　気になることをJR東日本に聞いた",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news083.html",
-      "pubDate": "2026-12-22T04:30:00.000Z"
     },
     {
       "category": "科学",
