@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-22T01:15:43.621Z",
+  "updatedAt": "2026-12-22T01:31:00.447Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "マックポークなど3品 販売終了へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607147?source=rss",
+      "pubDate": "2026-12-22T01:20:38.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 会社で使っていいAI、ダメなAI　漫画「1週間後に生成AIで恥をかく新入社員」【残り6日】",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004264/",
+      "pubDate": "2026-12-22T01:08:29.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 延期とサービス停止を経て、ようやく始動　ドコモ・バイクシェア改め「NOLL」が新料金と新型車両を急いだワケ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004161/",
+      "pubDate": "2026-12-22T01:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 【ワークマン】2500円の「薬屋のひとりごと」ウォレットショルダー」　お薬手帳やペットボトルを収納可能",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news057.html",
+      "pubDate": "2026-12-22T01:00:00.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -42,22 +74,6 @@
       "pubDate": "2026-12-22T00:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動　第1弾は「GPT-Ada」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
-      "pubDate": "2026-12-21T23:50:14.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
-      "pubDate": "2026-12-21T23:48:55.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -80,14 +96,6 @@
       "title": "ゼレンスキー大統領に政治的脅威",
       "link": "https://news.yahoo.co.jp/pickup/6607129?source=rss",
       "pubDate": "2026-12-21T23:02:27.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] 摩擦を下げる――経営層、CIO・CISO、現場の月曜日から始めること",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/22/2000003840/",
-      "pubDate": "2026-12-21T23:00:00.000Z"
     },
     {
       "category": "国内",
@@ -210,22 +218,6 @@
       "pubDate": "2026-12-21T08:23:00.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/m43-34.html",
-      "pubDate": "2026-12-21T07:43:28.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "NORTH FACE古着人気も新品課題",
-      "link": "https://news.yahoo.co.jp/pickup/6607062?source=rss",
-      "pubDate": "2026-12-21T05:50:11.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -248,38 +240,6 @@
       "title": "20代に広がる体の「虚弱」実態",
       "link": "https://news.yahoo.co.jp/pickup/6607017?source=rss",
       "pubDate": "2026-12-20T23:08:59.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-5.html",
-      "pubDate": "2026-12-20T14:44:20.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1100-1.html",
-      "pubDate": "2026-12-19T02:33:01.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7siv-2.html",
-      "pubDate": "2026-12-18T15:56:19.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
-      "pubDate": "2026-12-18T08:41:39.000Z"
     }
   ]
 }
