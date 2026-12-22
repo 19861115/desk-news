@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T10:01:02.640Z",
+  "updatedAt": "2026-12-22T10:15:43.304Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "全番組ネット配信案 地方局の困惑",
+      "link": "https://news.yahoo.co.jp/pickup/6607216?source=rss",
+      "pubDate": "2026-12-22T10:13:08.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -170,6 +178,14 @@
       "pubDate": "2026-12-22T04:22:32.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが3月に1インチセンサーのコンパクトカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/3-84.html",
+      "pubDate": "2026-12-22T04:12:28.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -234,12 +250,36 @@
       "pubDate": "2026-12-21T10:15:20.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "三井住友信託銀377万人分漏えいか",
-      "link": "https://news.yahoo.co.jp/pickup/6607090?source=rss",
-      "pubDate": "2026-12-21T09:56:25.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/m43-34.html",
+      "pubDate": "2026-12-21T07:43:28.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-5.html",
+      "pubDate": "2026-12-20T14:44:20.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1100-1.html",
+      "pubDate": "2026-12-19T02:33:01.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-2.html",
+      "pubDate": "2026-12-18T15:56:19.000Z"
     }
   ]
 }
