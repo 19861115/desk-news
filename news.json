@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T08:00:58.621Z",
+  "updatedAt": "2026-12-22T08:15:41.050Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ダイハツ 軽初の本格HVを投入へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607205?source=rss",
+      "pubDate": "2026-12-22T08:13:35.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -152,14 +160,6 @@
       "title": "富士フイルムが3月に1インチセンサーのコンパクトカメラを発表？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/3-84.html",
       "pubDate": "2026-12-22T04:12:28.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "タムロン ソニーが買収撤回と発表",
-      "link": "https://news.yahoo.co.jp/pickup/6607173?source=rss",
-      "pubDate": "2026-12-22T03:51:40.000Z"
     },
     {
       "category": "IT",
