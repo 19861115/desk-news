@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-22T02:45:43.052Z",
+  "updatedAt": "2026-12-22T03:01:08.121Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "マイナポータルに不正アクセス",
+      "link": "https://news.yahoo.co.jp/pickup/6607163?source=rss",
+      "pubDate": "2026-12-22T02:46:26.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ソニー、タムロンの完全子会社化提案を撤回　タムロンが「検討終了」発表",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004277/",
+      "pubDate": "2026-12-22T02:45:36.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -21,6 +37,30 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 三井住友銀行アプリ、12月23日から「iOS 18」未満のサポートを順次終了　セーフティパス登録者は要注意",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news074.html",
+      "pubDate": "2026-12-22T02:32:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+      "pubDate": "2026-12-22T02:28:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 大塚商会が「AI社員」にAIエージェントを組み込み　メール処理1日100件超、通話分析も自動化",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+      "pubDate": "2026-12-22T02:25:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
       "title": "[ITmedia Mobile] Metaの「Muse」同士が連携、買い物リストから旅行計画まで共同編集可に　「Museネットワーク」開始",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news072.html",
       "pubDate": "2026-12-22T02:20:00.000Z"
@@ -32,22 +72,6 @@
       "title": "防衛相「あざと暴行結び付かず」",
       "link": "https://news.yahoo.co.jp/pickup/6607156?source=rss",
       "pubDate": "2026-12-22T02:19:49.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Amazon、AIアシスタント「Instinct」と買い物で提携　決済はAmazonで",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
-      "pubDate": "2026-12-22T02:14:07.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] メルカリ、MetaのAIエージェント「Muse」に対応　会話で商品検索から出品・管理まで完結",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news071.html",
-      "pubDate": "2026-12-22T02:12:00.000Z"
     },
     {
       "category": "経済",
@@ -66,14 +90,6 @@
       "pubDate": "2026-12-22T02:04:14.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 14型と12.4型の“いいとこ取り”　約1kgの13.3型「Let&apos;s note NC7」は最新のビジネスAI PCとして買いか？",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/22/news063.html",
-      "pubDate": "2026-12-22T02:00:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -88,14 +104,6 @@
       "title": "防衛相 隊員遺族と2回目の面会",
       "link": "https://news.yahoo.co.jp/pickup/6607150?source=rss",
       "pubDate": "2026-12-22T01:42:11.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 三菱UFJ銀も「iOS更新」呼び掛け　広告見ただけで不正プログラム感染のおそれも",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004274/",
-      "pubDate": "2026-12-22T01:39:31.000Z"
     },
     {
       "category": "科学",
@@ -218,22 +226,6 @@
       "pubDate": "2026-12-21T09:05:21.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "損保J 最大2757万件情報漏えいか",
-      "link": "https://news.yahoo.co.jp/pickup/6607080?source=rss",
-      "pubDate": "2026-12-21T08:49:27.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/m43-34.html",
-      "pubDate": "2026-12-21T07:43:28.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -248,38 +240,6 @@
       "title": "約70年前に精子を提供 92歳の訴え",
       "link": "https://news.yahoo.co.jp/pickup/6607021?source=rss",
       "pubDate": "2026-12-20T23:34:13.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-5.html",
-      "pubDate": "2026-12-20T14:44:20.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1100-1.html",
-      "pubDate": "2026-12-19T02:33:01.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7siv-2.html",
-      "pubDate": "2026-12-18T15:56:19.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
-      "pubDate": "2026-12-18T08:41:39.000Z"
     }
   ]
 }
