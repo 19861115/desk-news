@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T09:15:43.901Z",
+  "updatedAt": "2026-12-22T09:31:05.782Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] Steamで2026年最後の「ウィンターセール」開催中 90％超オフの名作や今年の新作が特価に――10周年のSteamアワードも投票受付中",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/22/news093.html",
+      "pubDate": "2026-12-22T09:00:00.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -24,6 +32,14 @@
       "title": "渡辺明九段が藤井棋王に挑戦へ 涙",
       "link": "https://news.yahoo.co.jp/pickup/6607215?source=rss",
       "pubDate": "2026-12-22T08:48:19.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 片手で持てるミニPCにRyzen AI Max+ 395＆128GBメモリを凝縮！　「GEEKOM AI PC A9 Mega」でゲームとローカルAIを回して分かった実力",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/22/news092.html",
+      "pubDate": "2026-12-22T08:45:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -55,14 +71,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia ビジネスオンライン] なぜ、JR東や東京メトロは「新しい改札システム」を導入するのか　キャッシュレス時代に何を狙う？",
       "link": "https://www.itmedia.co.jp/business/articles/2612/22/news054.html",
-      "pubDate": "2026-12-22T08:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 品川区が「ごみ収集DX」　市民は「ごみ収集車もう来た？」をスマホで確認、行政のメリットは？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/22/news095.html",
       "pubDate": "2026-12-22T08:00:00.000Z"
     },
     {
@@ -104,14 +112,6 @@
       "title": "バス内で回転ずし なぜ予約殺到",
       "link": "https://news.yahoo.co.jp/pickup/6607191?source=rss",
       "pubDate": "2026-12-22T06:56:56.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「e-Tax」26日に一時停止　セコムトラストのサーバ証明書更新　失効ギリギリで",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004294/",
-      "pubDate": "2026-12-22T06:41:02.000Z"
     },
     {
       "category": "経済",
@@ -168,14 +168,6 @@
       "title": "冬至に入る柚子湯 どんな効能?",
       "link": "https://news.yahoo.co.jp/pickup/6607167?source=rss",
       "pubDate": "2026-12-22T04:22:32.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが3月に1インチセンサーのコンパクトカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/3-84.html",
-      "pubDate": "2026-12-22T04:12:28.000Z"
     },
     {
       "category": "IT",
@@ -248,38 +240,6 @@
       "title": "三井住友信託銀377万人分漏えいか",
       "link": "https://news.yahoo.co.jp/pickup/6607090?source=rss",
       "pubDate": "2026-12-21T09:56:25.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/m43-34.html",
-      "pubDate": "2026-12-21T07:43:28.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-5.html",
-      "pubDate": "2026-12-20T14:44:20.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1100-1.html",
-      "pubDate": "2026-12-19T02:33:01.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7siv-2.html",
-      "pubDate": "2026-12-18T15:56:19.000Z"
     }
   ]
 }
