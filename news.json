@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T11:30:58.836Z",
+  "updatedAt": "2026-12-22T11:45:44.577Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "隊員死亡 なぜ大臣に重大性届かず",
+      "link": "https://news.yahoo.co.jp/pickup/6607220?source=rss",
+      "pubDate": "2026-12-22T11:42:23.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -133,14 +141,6 @@
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
-      "title": "今年も雨のクリスマスか 東京など",
-      "link": "https://news.yahoo.co.jp/pickup/6607190?source=rss",
-      "pubDate": "2026-12-22T07:02:45.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
       "title": "防衛相「3通で想像つきますか」",
       "link": "https://news.yahoo.co.jp/pickup/6607183?source=rss",
       "pubDate": "2026-12-22T05:29:48.000Z"
@@ -184,6 +184,14 @@
       "title": "冬至に入る柚子湯 どんな効能?",
       "link": "https://news.yahoo.co.jp/pickup/6607167?source=rss",
       "pubDate": "2026-12-22T04:22:32.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが3月に1インチセンサーのコンパクトカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/3-84.html",
+      "pubDate": "2026-12-22T04:12:28.000Z"
     },
     {
       "category": "IT",
@@ -240,6 +248,38 @@
       "title": "三井住友銀 古いiOSのアプリ停止",
       "link": "https://news.yahoo.co.jp/pickup/6607091?source=rss",
       "pubDate": "2026-12-21T10:15:20.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/m43-34.html",
+      "pubDate": "2026-12-21T07:43:28.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-5.html",
+      "pubDate": "2026-12-20T14:44:20.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1100-1.html",
+      "pubDate": "2026-12-19T02:33:01.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-2.html",
+      "pubDate": "2026-12-18T15:56:19.000Z"
     }
   ]
 }
