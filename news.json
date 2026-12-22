@@ -1,21 +1,29 @@
 {
-  "updatedAt": "2026-12-22T08:45:41.408Z",
+  "updatedAt": "2026-12-22T09:01:00.952Z",
   "items": [
     {
-      "category": "国内",
+      "category": "科学",
       "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "渡辺明九段 挑戦権獲得し1分半涙",
-      "link": "https://news.yahoo.co.jp/pickup/6607202?source=rss",
-      "pubDate": "2026-12-22T08:38:08.000Z"
+      "badgeClass": "badge-science",
+      "title": "特許夢見た発明家 没後17日の吉報",
+      "link": "https://news.yahoo.co.jp/pickup/6607219?source=rss",
+      "pubDate": "2026-12-22T08:56:44.000Z"
     },
     {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
-      "title": "闘病の発明家 死去翌月に特許認証",
-      "link": "https://news.yahoo.co.jp/pickup/6607209?source=rss",
-      "pubDate": "2026-12-22T08:30:24.000Z"
+      "title": "Nature論文撤回 研究で6歳死亡か",
+      "link": "https://news.yahoo.co.jp/pickup/6607211?source=rss",
+      "pubDate": "2026-12-22T08:50:00.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "渡辺明九段が藤井棋王に挑戦へ 涙",
+      "link": "https://news.yahoo.co.jp/pickup/6607215?source=rss",
+      "pubDate": "2026-12-22T08:48:19.000Z"
     },
     {
       "category": "ITmedia",
@@ -184,14 +192,6 @@
       "title": "マイナポータルに不正アクセス",
       "link": "https://news.yahoo.co.jp/pickup/6607163?source=rss",
       "pubDate": "2026-12-22T02:46:26.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "厚労省 血管炎治療薬承認取り消し",
-      "link": "https://news.yahoo.co.jp/pickup/6607160?source=rss",
-      "pubDate": "2026-12-22T02:39:39.000Z"
     },
     {
       "category": "国内",
