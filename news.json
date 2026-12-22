@@ -1,37 +1,149 @@
 {
-  "updatedAt": "2026-12-22T11:45:44.577Z",
+  "updatedAt": "2026-12-22T23:01:22.149Z",
   "items": [
     {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
-      "title": "隊員死亡 なぜ大臣に重大性届かず",
-      "link": "https://news.yahoo.co.jp/pickup/6607220?source=rss",
-      "pubDate": "2026-12-22T11:42:23.000Z"
+      "title": "衆院の定数削減法案 熟議に乏しく",
+      "link": "https://news.yahoo.co.jp/pickup/6607266?source=rss",
+      "pubDate": "2026-12-22T22:59:03.000Z"
     },
     {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
-      "title": "置き配指針巡り波紋 国交省が説明",
-      "link": "https://news.yahoo.co.jp/pickup/6607231?source=rss",
-      "pubDate": "2026-12-22T11:24:23.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ソニーグループの本社ビル 売却へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607229?source=rss",
-      "pubDate": "2026-12-22T10:46:53.000Z"
+      "title": "万博跡地にミャクミャク像設置案",
+      "link": "https://news.yahoo.co.jp/pickup/6607265?source=rss",
+      "pubDate": "2026-12-22T22:52:17.000Z"
     },
     {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
-      "title": "ホームドア整備加速 国交相が表明",
-      "link": "https://news.yahoo.co.jp/pickup/6607228?source=rss",
-      "pubDate": "2026-12-22T10:34:16.000Z"
+      "title": "上皇さま93歳に 被災者らを案ずる",
+      "link": "https://news.yahoo.co.jp/pickup/6607263?source=rss",
+      "pubDate": "2026-12-22T22:28:10.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "SpaceX 宇宙船完全回収に初成功",
+      "link": "https://news.yahoo.co.jp/pickup/6607261?source=rss",
+      "pubDate": "2026-12-22T22:27:40.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Anthropic、AIの自己改善への“速度制限”を試行　新モデルを14日間、能力向上研究に使わず",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+      "pubDate": "2026-12-22T22:01:37.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] PHP2Shell騒動から考えるAI内製サービスのリスク　認証と権限の設計をどう見直す",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news012.html",
+      "pubDate": "2026-12-22T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] AI利用料を削るだけでは、総コストは減らない？　CIOが見るべき「成果1件当たり総原価」",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news070.html",
+      "pubDate": "2026-12-22T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] トレーラーハウスのスナック4軒が集う「渋谷 スナック横丁」がオープン",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/23/2000004296/",
+      "pubDate": "2026-12-22T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 明暗分かれた「牛丼3社」決算　「吉野家は3割増」「松屋は3割減」――上期利益に差、なぜ？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news032.html",
+      "pubDate": "2026-12-22T22:00:00.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "マラドーナ氏死亡 主治医らに有罪",
+      "link": "https://news.yahoo.co.jp/pickup/6607259?source=rss",
+      "pubDate": "2026-12-22T21:43:00.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "S&amp;P エヌビディアを1段階格下げ",
+      "link": "https://news.yahoo.co.jp/pickup/6607258?source=rss",
+      "pubDate": "2026-12-22T21:30:50.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "野村不動産が所得隠し 追徴課税",
+      "link": "https://news.yahoo.co.jp/pickup/6607255?source=rss",
+      "pubDate": "2026-12-22T21:10:41.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "都市部の「出社回帰」進む 調査",
+      "link": "https://news.yahoo.co.jp/pickup/6607254?source=rss",
+      "pubDate": "2026-12-22T14:42:16.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "生活扶助基準額 11.1%引き上げへ",
+      "link": "https://news.yahoo.co.jp/pickup/6607253?source=rss",
+      "pubDate": "2026-12-22T14:24:53.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "スーパームーン 24日に今年最大",
+      "link": "https://news.yahoo.co.jp/pickup/6607243?source=rss",
+      "pubDate": "2026-12-22T14:10:52.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "岩手の日テレ系フジ系 経営統合へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607251?source=rss",
+      "pubDate": "2026-12-22T13:57:35.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "関文科相の交代論 政権内で再浮上",
+      "link": "https://news.yahoo.co.jp/pickup/6607238?source=rss",
+      "pubDate": "2026-12-22T12:42:34.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "26日～27日 西日本で警報級大雪か",
+      "link": "https://news.yahoo.co.jp/pickup/6607234?source=rss",
+      "pubDate": "2026-12-22T11:59:46.000Z"
     },
     {
       "category": "IT",
@@ -40,38 +152,6 @@
       "title": "全番組ネット配信案 地方局の困惑",
       "link": "https://news.yahoo.co.jp/pickup/6607216?source=rss",
       "pubDate": "2026-12-22T10:13:08.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AIに買い物を頼む人、何を買っている？　最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
-      "pubDate": "2026-12-22T10:02:39.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] Windows 11のタスクマネージャーで「CPU速度」が正しく表示されない恐れ　最近の更新プログラムが原因か",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/22/news099.html",
-      "pubDate": "2026-12-22T10:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ビックカメラが「2027年新春福箱」販売、最大20％＆3万ポイント還元特典も　1月1日から",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news097.html",
-      "pubDate": "2026-12-22T09:28:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] Steamで2026年最後の「ウィンターセール」開催中 90％超オフの名作や今年の新作が特価に――10周年のSteamアワードも投票受付中",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/22/news093.html",
-      "pubDate": "2026-12-22T09:00:00.000Z"
     },
     {
       "category": "科学",
@@ -90,30 +170,6 @@
       "pubDate": "2026-12-22T08:50:00.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "渡辺明九段が藤井棋王に挑戦へ 涙",
-      "link": "https://news.yahoo.co.jp/pickup/6607215?source=rss",
-      "pubDate": "2026-12-22T08:48:19.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 片手で持てるミニPCにRyzen AI Max+ 395＆128GBメモリを凝縮！　「GEEKOM AI PC A9 Mega」でゲームとローカルAIを回して分かった実力",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/22/news092.html",
-      "pubDate": "2026-12-22T08:45:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ダイハツ 軽初の本格HVを投入へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607205?source=rss",
-      "pubDate": "2026-12-22T08:13:35.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -130,68 +186,12 @@
       "pubDate": "2026-12-22T07:32:20.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "20代の4割超は湯船つからず 調査",
-      "link": "https://news.yahoo.co.jp/pickup/6607192?source=rss",
-      "pubDate": "2026-12-22T07:10:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "防衛相「3通で想像つきますか」",
-      "link": "https://news.yahoo.co.jp/pickup/6607183?source=rss",
-      "pubDate": "2026-12-22T05:29:48.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "防衛省SDA衛星 来年2月打ち上げ",
       "link": "https://news.yahoo.co.jp/pickup/6607182?source=rss",
       "pubDate": "2026-12-22T05:15:48.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "1/3新横浜行き最終のぞみ追加運転",
-      "link": "https://news.yahoo.co.jp/pickup/6607179?source=rss",
-      "pubDate": "2026-12-22T04:50:41.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "やりがい搾取? 静かな昇進の問題",
-      "link": "https://news.yahoo.co.jp/pickup/6607180?source=rss",
-      "pubDate": "2026-12-22T04:32:49.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "23日 こぐま座流星群の活動極大",
-      "link": "https://news.yahoo.co.jp/pickup/6607177?source=rss",
-      "pubDate": "2026-12-22T04:27:05.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "冬至に入る柚子湯 どんな効能?",
-      "link": "https://news.yahoo.co.jp/pickup/6607167?source=rss",
-      "pubDate": "2026-12-22T04:22:32.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが3月に1インチセンサーのコンパクトカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/3-84.html",
-      "pubDate": "2026-12-22T04:12:28.000Z"
     },
     {
       "category": "IT",
@@ -234,52 +234,12 @@
       "pubDate": "2026-12-21T23:02:27.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ガザに仏のバロ外相 制限解除要求",
-      "link": "https://news.yahoo.co.jp/pickup/6607117?source=rss",
-      "pubDate": "2026-12-21T14:08:36.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "三井住友銀 古いiOSのアプリ停止",
       "link": "https://news.yahoo.co.jp/pickup/6607091?source=rss",
       "pubDate": "2026-12-21T10:15:20.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/m43-34.html",
-      "pubDate": "2026-12-21T07:43:28.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-5.html",
-      "pubDate": "2026-12-20T14:44:20.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1100-1.html",
-      "pubDate": "2026-12-19T02:33:01.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7siv-2.html",
-      "pubDate": "2026-12-18T15:56:19.000Z"
     }
   ]
 }
