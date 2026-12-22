@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T01:31:00.447Z",
+  "updatedAt": "2026-12-22T01:45:53.543Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "防衛相 隊員遺族と2回目の面会",
+      "link": "https://news.yahoo.co.jp/pickup/6607150?source=rss",
+      "pubDate": "2026-12-22T01:42:11.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -96,14 +104,6 @@
       "title": "ゼレンスキー大統領に政治的脅威",
       "link": "https://news.yahoo.co.jp/pickup/6607129?source=rss",
       "pubDate": "2026-12-21T23:02:27.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "朝冷え込み強まる 路面状況確認を",
-      "link": "https://news.yahoo.co.jp/pickup/6607125?source=rss",
-      "pubDate": "2026-12-21T22:34:04.000Z"
     },
     {
       "category": "経済",
