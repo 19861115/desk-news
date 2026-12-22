@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T01:45:53.543Z",
+  "updatedAt": "2026-12-22T02:01:06.877Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "マック サイドサラダなど終了へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607153?source=rss",
+      "pubDate": "2026-12-22T01:48:19.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -10,12 +18,28 @@
       "pubDate": "2026-12-22T01:42:11.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "マックポークなど3品 販売終了へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607147?source=rss",
-      "pubDate": "2026-12-22T01:20:38.000Z"
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 三菱UFJ銀も「iOS更新」呼び掛け　広告見ただけで不正プログラム感染のおそれも",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004274/",
+      "pubDate": "2026-12-22T01:39:31.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Meta、「Muse Network」発表　パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+      "pubDate": "2026-12-22T01:31:26.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 11型「iPad Air（M4、128GB）」が8％オフの11万9800円に",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news070.html",
+      "pubDate": "2026-12-22T01:28:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -31,14 +55,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia News] 延期とサービス停止を経て、ようやく始動　ドコモ・バイクシェア改め「NOLL」が新料金と新型車両を急いだワケ",
       "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004161/",
-      "pubDate": "2026-12-22T01:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 【ワークマン】2500円の「薬屋のひとりごと」ウォレットショルダー」　お薬手帳やペットボトルを収納可能",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news057.html",
       "pubDate": "2026-12-22T01:00:00.000Z"
     },
     {
@@ -58,28 +74,12 @@
       "pubDate": "2026-12-22T00:26:24.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 【ITmedia Mobile25周年祝辞】ソニー：ジョグダイヤルからpremini、そしてXperiaまで「好き」を追求した製品の数々",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news065.html",
-      "pubDate": "2026-12-22T00:07:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "ランチ代「300円未満」最多 調査",
       "link": "https://news.yahoo.co.jp/pickup/6607138?source=rss",
       "pubDate": "2026-12-22T00:05:19.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 人を雇う代わりに“知能”を買う時代へ　AIがもたらす「ノウハウの商品化」は日本企業の追い風になるか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000003975/",
-      "pubDate": "2026-12-22T00:00:00.000Z"
     },
     {
       "category": "国内",
@@ -218,6 +218,14 @@
       "pubDate": "2026-12-21T08:23:00.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/m43-34.html",
+      "pubDate": "2026-12-21T07:43:28.000Z"
+    },
+    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -240,6 +248,38 @@
       "title": "20代に広がる体の「虚弱」実態",
       "link": "https://news.yahoo.co.jp/pickup/6607017?source=rss",
       "pubDate": "2026-12-20T23:08:59.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/2027-5.html",
+      "pubDate": "2026-12-20T14:44:20.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/1100-1.html",
+      "pubDate": "2026-12-19T02:33:01.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」が近日中に発表されるのは確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-2.html",
+      "pubDate": "2026-12-18T15:56:19.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーの新型カメラはエントリーレベルのAPS-C機？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/aps-c-49.html",
+      "pubDate": "2026-12-18T08:41:39.000Z"
     }
   ]
 }
