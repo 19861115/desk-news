@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:15:43.304Z",
+  "updatedAt": "2026-12-22T10:30:54.550Z",
   "items": [
     {
       "category": "IT",
@@ -8,6 +8,22 @@
       "title": "全番組ネット配信案 地方局の困惑",
       "link": "https://news.yahoo.co.jp/pickup/6607216?source=rss",
       "pubDate": "2026-12-22T10:13:08.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AIに買い物を頼む人、何を買っている？　最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
+      "pubDate": "2026-12-22T10:02:39.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] Windows 11のタスクマネージャーで「CPU速度」が正しく表示されない恐れ　最近の更新プログラムが原因か",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/22/news099.html",
+      "pubDate": "2026-12-22T10:00:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -58,28 +74,12 @@
       "pubDate": "2026-12-22T08:45:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] NTT、次世代暗号への移行を支援　高性能AIでセキュリティーに懸念広がる",
-      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004299/",
-      "pubDate": "2026-12-22T08:20:19.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "ダイハツ 軽初の本格HVを投入へ",
       "link": "https://news.yahoo.co.jp/pickup/6607205?source=rss",
       "pubDate": "2026-12-22T08:13:35.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 全地上波テレビ局のネット同時配信、2040年までに　NHK受信料にも言及――総務省会合",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/22/news094.html",
-      "pubDate": "2026-12-22T08:00:00.000Z"
     },
     {
       "category": "国際",
