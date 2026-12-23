@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-23T07:30:59.380Z",
+  "updatedAt": "2026-12-23T07:45:44.689Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ガソリン価格 4週連続の値上がり",
+      "link": "https://news.yahoo.co.jp/pickup/6607333?source=rss",
+      "pubDate": "2026-12-23T07:41:40.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -64,14 +72,6 @@
       "title": "[ITmedia ビジネスオンライン] 誤配・遅納で店舗が“あたふた”　カインズ、5年の物流改革でどれだけ変わった？",
       "link": "https://www.itmedia.co.jp/business/articles/2612/23/news043.html",
       "pubDate": "2026-12-23T06:15:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "アパレルが飲食事業を展開 背景は",
-      "link": "https://news.yahoo.co.jp/pickup/6607306?source=rss",
-      "pubDate": "2026-12-23T06:08:36.000Z"
     },
     {
       "category": "国内",
