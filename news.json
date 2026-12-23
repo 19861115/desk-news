@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T08:30:56.963Z",
+  "updatedAt": "2026-12-23T08:45:40.339Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "立憲 羽田氏ら5議員を除籍処分",
+      "link": "https://news.yahoo.co.jp/pickup/6607343?source=rss",
+      "pubDate": "2026-12-23T08:44:48.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "岩手のテレビ2局 経営統合を発表",
+      "link": "https://news.yahoo.co.jp/pickup/6607340?source=rss",
+      "pubDate": "2026-12-23T08:29:23.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -80,14 +96,6 @@
       "title": "[ITmedia ビジネスオンライン] 地方テレビ局の再編、狙いは？　フジ系「岩手めんこい」・日テレ系「テレビ岩手」が初の「同一地域・異系列」統合へ",
       "link": "https://www.itmedia.co.jp/business/articles/2612/23/news069.html",
       "pubDate": "2026-12-23T06:30:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "勤務間インターバル義務化へ 課題",
-      "link": "https://news.yahoo.co.jp/pickup/6607316?source=rss",
-      "pubDate": "2026-12-23T06:21:56.000Z"
     },
     {
       "category": "ITmedia",
@@ -184,14 +192,6 @@
       "title": "ISS冷却設備故障 修復で船外へ",
       "link": "https://news.yahoo.co.jp/pickup/6607291?source=rss",
       "pubDate": "2026-12-23T02:59:55.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "地方交付税24.7兆円 過去最大",
-      "link": "https://news.yahoo.co.jp/pickup/6607289?source=rss",
-      "pubDate": "2026-12-23T02:54:57.000Z"
     },
     {
       "category": "国際",
