@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-23T00:30:56.194Z",
+  "updatedAt": "2026-12-23T00:45:43.702Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "京成押上線で脱線事故 3人けが",
+      "link": "https://news.yahoo.co.jp/pickup/6607277?source=rss",
+      "pubDate": "2026-12-23T00:33:52.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -120,14 +128,6 @@
       "title": "野村不動産が所得隠し 追徴課税",
       "link": "https://news.yahoo.co.jp/pickup/6607255?source=rss",
       "pubDate": "2026-12-22T21:10:41.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "都市部の「出社回帰」進む 調査",
-      "link": "https://news.yahoo.co.jp/pickup/6607254?source=rss",
-      "pubDate": "2026-12-22T14:42:16.000Z"
     },
     {
       "category": "国内",
