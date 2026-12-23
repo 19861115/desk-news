@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-23T03:01:03.858Z",
+  "updatedAt": "2026-12-23T03:15:46.446Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "ISS冷却設備故障 修復で船外へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607291?source=rss",
+      "pubDate": "2026-12-23T02:59:55.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -192,14 +200,6 @@
       "title": "米が米赤十字本部ビル売却へ 報道",
       "link": "https://news.yahoo.co.jp/pickup/6607198?source=rss",
       "pubDate": "2026-12-22T07:32:20.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "防衛省SDA衛星 来年2月打ち上げ",
-      "link": "https://news.yahoo.co.jp/pickup/6607182?source=rss",
-      "pubDate": "2026-12-22T05:15:48.000Z"
     },
     {
       "category": "デジカメinfo",
