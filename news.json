@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:15:46.078Z",
+  "updatedAt": "2026-12-23T01:30:55.809Z",
   "items": [
     {
       "category": "経済",
@@ -8,6 +8,22 @@
       "title": "京成押上線で脱線事故 けが人複数",
       "link": "https://news.yahoo.co.jp/pickup/6607278?source=rss",
       "pubDate": "2026-12-23T01:00:29.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 約29.6万円のフォルダブルスマホ「Galaxy Z Fold7（512GB）」がAmazonで最大11％オフ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news052.html",
+      "pubDate": "2026-12-23T01:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 楽天モバイルが一部ユーザーに「バックアップSIM」貸与　ローミング縮小の陰で見えた“もう1つの備え”か",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news025.html",
+      "pubDate": "2026-12-23T01:00:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -56,22 +72,6 @@
       "title": "[ITmedia News] OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
       "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
       "pubDate": "2026-12-22T23:39:45.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ”こっそり持ち込みAI”のリスク　漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004309/",
-      "pubDate": "2026-12-22T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] 成果の出ないAIは「クビ」にする。ツールを“戦力”に変える採用・育成・評価の設計図",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/23/2000004212/",
-      "pubDate": "2026-12-22T23:00:00.000Z"
     },
     {
       "category": "国内",
