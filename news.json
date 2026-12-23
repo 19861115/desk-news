@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T05:30:55.553Z",
+  "updatedAt": "2026-12-23T05:45:43.779Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ランチ代「300円未満最多」内実は",
+      "link": "https://news.yahoo.co.jp/pickup/6607304?source=rss",
+      "pubDate": "2026-12-23T05:40:26.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "年末年始手土産どう選ぶ? 街の声",
+      "link": "https://news.yahoo.co.jp/pickup/6607313?source=rss",
+      "pubDate": "2026-12-23T05:37:59.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -130,14 +146,6 @@
       "pubDate": "2026-12-23T02:30:00.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "京成押上線で脱線事故 けが人複数",
-      "link": "https://news.yahoo.co.jp/pickup/6607278?source=rss",
-      "pubDate": "2026-12-23T01:00:29.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -152,14 +160,6 @@
       "title": "訪問看護で心のケア受ける子急増",
       "link": "https://news.yahoo.co.jp/pickup/6607272?source=rss",
       "pubDate": "2026-12-22T23:53:15.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "塩野義製薬「定年」実質廃止 なぜ",
-      "link": "https://news.yahoo.co.jp/pickup/6607270?source=rss",
-      "pubDate": "2026-12-22T23:51:54.000Z"
     },
     {
       "category": "国内",
