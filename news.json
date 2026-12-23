@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T11:15:44.118Z",
+  "updatedAt": "2026-12-23T11:30:59.071Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] ケンタッキー、最大1745万人分の情報流出か？　「SaaSリスク」が浮き彫りに",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news082.html",
+      "pubDate": "2026-12-23T11:21:00.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "定数削減 各地の有権者期待と懸念",
+      "link": "https://news.yahoo.co.jp/pickup/6607365?source=rss",
+      "pubDate": "2026-12-23T11:16:52.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -32,6 +48,14 @@
       "title": "[ITmedia Mobile] ヨドバシカメラから届くメールに「公式ロゴマーク」表示　“本物”か“偽物”か判別",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news083.html",
       "pubDate": "2026-12-23T10:35:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 突如登場した「iPhone 17e」　廉価iPhoneは「e」で確定――2026年を振り返る（3月編）",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news084.html",
+      "pubDate": "2026-12-23T10:14:00.000Z"
     },
     {
       "category": "経済",
@@ -66,28 +90,12 @@
       "pubDate": "2026-12-23T09:27:04.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 古いiPhoneで銀行アプリが使えなくなる――三井住友、みずほ、三菱UFJなどが相次いで“iOS 18未満”を切り捨てる理由",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news072.html",
-      "pubDate": "2026-12-23T09:22:00.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "中国の日本人学校 一部で存続危機",
       "link": "https://news.yahoo.co.jp/pickup/6607346?source=rss",
       "pubDate": "2026-12-23T09:13:58.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] SMS付きデータSIMの本人確認義務化　6回線目以降の契約は拒否――携帯不正利用防止の省令案",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news080.html",
-      "pubDate": "2026-12-23T09:05:00.000Z"
     },
     {
       "category": "経済",
@@ -152,14 +160,6 @@
       "title": "出産無償化 妊婦全員に2万円給付",
       "link": "https://news.yahoo.co.jp/pickup/6607314?source=rss",
       "pubDate": "2026-12-23T06:07:49.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "26日 関東の平地でも雪の可能性",
-      "link": "https://news.yahoo.co.jp/pickup/6607311?source=rss",
-      "pubDate": "2026-12-23T05:11:12.000Z"
     },
     {
       "category": "デジカメinfo",
