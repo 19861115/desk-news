@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T05:01:06.452Z",
+  "updatedAt": "2026-12-23T05:15:42.784Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "26日 関東の平地でも雪の可能性",
+      "link": "https://news.yahoo.co.jp/pickup/6607311?source=rss",
+      "pubDate": "2026-12-23T05:11:12.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "トヨタ 27年世界生産1000万台計画",
+      "link": "https://news.yahoo.co.jp/pickup/6607309?source=rss",
+      "pubDate": "2026-12-23T05:05:39.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -144,22 +160,6 @@
       "title": "衆院の定数削減法案 熟議に乏しく",
       "link": "https://news.yahoo.co.jp/pickup/6607266?source=rss",
       "pubDate": "2026-12-22T22:59:03.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "万博跡地にミャクミャク像設置案",
-      "link": "https://news.yahoo.co.jp/pickup/6607265?source=rss",
-      "pubDate": "2026-12-22T22:52:17.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "上皇さま93歳に 被災者らを案ずる",
-      "link": "https://news.yahoo.co.jp/pickup/6607263?source=rss",
-      "pubDate": "2026-12-22T22:28:10.000Z"
     },
     {
       "category": "科学",
