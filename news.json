@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-23T04:15:41.007Z",
+  "updatedAt": "2026-12-23T04:30:57.469Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "浜岡原発審査見送り 停止長期化へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607301?source=rss",
+      "pubDate": "2026-12-23T04:23:07.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -160,14 +168,6 @@
       "title": "S&amp;P エヌビディアを1段階格下げ",
       "link": "https://news.yahoo.co.jp/pickup/6607258?source=rss",
       "pubDate": "2026-12-22T21:30:50.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "野村不動産が所得隠し 追徴課税",
-      "link": "https://news.yahoo.co.jp/pickup/6607255?source=rss",
-      "pubDate": "2026-12-22T21:10:41.000Z"
     },
     {
       "category": "国内",
