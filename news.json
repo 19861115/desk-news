@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-23T02:15:46.516Z",
+  "updatedAt": "2026-12-23T02:30:54.749Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+      "pubDate": "2026-12-23T02:16:25.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -40,14 +48,6 @@
       "title": "[ITmedia Mobile] 楽天モバイルが一部ユーザーに「バックアップSIM」貸与　ローミング縮小の陰で見えた“もう1つの備え”か",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news025.html",
       "pubDate": "2026-12-23T01:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 富士通の「脱人月」宣言が示す未来　2027年に向けたIT調達の現実解は？",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
-      "pubDate": "2026-12-23T00:00:00.000Z"
     },
     {
       "category": "国際",
