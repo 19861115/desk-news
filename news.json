@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-23T09:01:01.453Z",
+  "updatedAt": "2026-12-23T09:15:43.477Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "中国の日本人学校 一部で存続危機",
+      "link": "https://news.yahoo.co.jp/pickup/6607346?source=rss",
+      "pubDate": "2026-12-23T09:13:58.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -208,14 +216,6 @@
       "title": "SpaceX 宇宙船完全回収に初成功",
       "link": "https://news.yahoo.co.jp/pickup/6607261?source=rss",
       "pubDate": "2026-12-22T22:27:40.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "マラドーナ氏死亡 主治医らに有罪",
-      "link": "https://news.yahoo.co.jp/pickup/6607259?source=rss",
-      "pubDate": "2026-12-22T21:43:00.000Z"
     },
     {
       "category": "科学",
