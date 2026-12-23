@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-23T06:45:52.846Z",
+  "updatedAt": "2026-12-23T07:01:04.107Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "AIが自発的に「娘」作成 記者解説",
+      "link": "https://news.yahoo.co.jp/pickup/6607320?source=rss",
+      "pubDate": "2026-12-23T06:52:43.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "OECD加盟国労働生産性 日本31位",
       "link": "https://news.yahoo.co.jp/pickup/6607317?source=rss",
       "pubDate": "2026-12-23T06:38:23.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 地方テレビ局の再編、狙いは？　フジ系「岩手めんこい」・日テレ系「テレビ岩手」が初の「同一地域・異系列」統合へ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news069.html",
+      "pubDate": "2026-12-23T06:30:00.000Z"
     },
     {
       "category": "経済",
@@ -24,6 +40,14 @@
       "title": "コミケ109 荷物確認など警備強化",
       "link": "https://news.yahoo.co.jp/pickup/6607315?source=rss",
       "pubDate": "2026-12-23T06:15:02.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 誤配・遅納で店舗が“あたふた”　カインズ、5年の物流改革でどれだけ変わった？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news043.html",
+      "pubDate": "2026-12-23T06:15:00.000Z"
     },
     {
       "category": "経済",
@@ -82,6 +106,14 @@
       "pubDate": "2026-12-23T05:11:12.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンがクラシックデザインの非常に小さいフルサイズカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1978.html",
+      "pubDate": "2026-12-23T04:56:10.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -90,12 +122,12 @@
       "pubDate": "2026-12-23T04:52:17.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] イヤーカフ型イヤフォン「HUAWEI FreeClip 2」、三原色を取り入れた新色「カラープレイ」発売",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news067.html",
-      "pubDate": "2026-12-23T04:24:00.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/20273.html",
+      "pubDate": "2026-12-23T04:12:14.000Z"
     },
     {
       "category": "国際",
@@ -120,14 +152,6 @@
       "title": "イラン初の女性二輪免許 歓迎の声",
       "link": "https://news.yahoo.co.jp/pickup/6607294?source=rss",
       "pubDate": "2026-12-23T03:34:50.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 「Windows 12」は2027年も来ない？　PC市場冷え込みの裏で加速するWindows 11の“レガシー排除”",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/23/news057.html",
-      "pubDate": "2026-12-23T03:00:00.000Z"
     },
     {
       "category": "科学",
@@ -186,6 +210,14 @@
       "pubDate": "2026-12-22T14:10:52.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーがタムロンに対する買収提案を撤回（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1977.html",
+      "pubDate": "2026-12-22T12:47:25.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -218,6 +250,14 @@
       "pubDate": "2026-12-22T07:32:20.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが3月に1インチセンサーのコンパクトカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/3-84.html",
+      "pubDate": "2026-12-22T04:12:28.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -234,12 +274,12 @@
       "pubDate": "2026-12-22T02:46:26.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "Claude新モデルに利用制限 批判",
-      "link": "https://news.yahoo.co.jp/pickup/6607141?source=rss",
-      "pubDate": "2026-12-22T00:26:24.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/m43-34.html",
+      "pubDate": "2026-12-21T07:43:28.000Z"
     }
   ]
 }
