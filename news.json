@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T05:15:42.784Z",
+  "updatedAt": "2026-12-23T05:30:55.553Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "冬コミ 手荷物確認など警備強化へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607312?source=rss",
+      "pubDate": "2026-12-23T05:26:25.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] みずほも「iOS 18未満」の対応終了へ　不正送金対策、3メガそろって「iOS更新」求める",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004331/",
+      "pubDate": "2026-12-23T05:16:15.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -24,6 +40,14 @@
       "title": "来年度予算案過去最大に 首相表明",
       "link": "https://news.yahoo.co.jp/pickup/6607310?source=rss",
       "pubDate": "2026-12-23T04:52:17.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] イヤーカフ型イヤフォン「HUAWEI FreeClip 2」、三原色を取り入れた新色「カラープレイ」発売",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news067.html",
+      "pubDate": "2026-12-23T04:24:00.000Z"
     },
     {
       "category": "経済",
@@ -106,22 +130,6 @@
       "pubDate": "2026-12-23T02:30:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AIが脆弱性を掘り起こす？　CVE年10万件超、即日対応が必要なのは何件だったか",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news036.html",
-      "pubDate": "2026-12-23T02:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
-      "pubDate": "2026-12-23T02:16:25.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -176,14 +184,6 @@
       "title": "マラドーナ氏死亡 主治医らに有罪",
       "link": "https://news.yahoo.co.jp/pickup/6607259?source=rss",
       "pubDate": "2026-12-22T21:43:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "S&amp;P エヌビディアを1段階格下げ",
-      "link": "https://news.yahoo.co.jp/pickup/6607258?source=rss",
-      "pubDate": "2026-12-22T21:30:50.000Z"
     },
     {
       "category": "科学",
