@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-23T09:45:42.085Z",
+  "updatedAt": "2026-12-23T10:01:01.161Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "年末年始 一人暮らしの帰省事情",
+      "link": "https://news.yahoo.co.jp/pickup/6607350?source=rss",
+      "pubDate": "2026-12-23T09:52:58.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -42,6 +50,14 @@
       "pubDate": "2026-12-23T09:00:00.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Metaの「Muse」が日本で急成長　App Store首位維持、マネーフォワードやメルカリ連携の成果は？",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news074.html",
+      "pubDate": "2026-12-23T09:00:00.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -72,14 +88,6 @@
       "title": "立憲 羽田氏ら5議員を除籍処分",
       "link": "https://news.yahoo.co.jp/pickup/6607343?source=rss",
       "pubDate": "2026-12-23T08:44:48.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Y!mobileのSIMフリー「arrows Alpha2」、回線セットで約5.8万円に割引【スマホお得情報】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news078.html",
-      "pubDate": "2026-12-23T08:33:00.000Z"
     },
     {
       "category": "経済",
@@ -160,14 +168,6 @@
       "title": "ニコンがクラシックデザインの非常に小さいフルサイズカメラを発表？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/post-1978.html",
       "pubDate": "2026-12-23T04:56:10.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "来年度予算案過去最大に 首相表明",
-      "link": "https://news.yahoo.co.jp/pickup/6607310?source=rss",
-      "pubDate": "2026-12-23T04:52:17.000Z"
     },
     {
       "category": "デジカメinfo",
