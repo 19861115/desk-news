@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T06:01:07.993Z",
+  "updatedAt": "2026-12-23T06:15:41.058Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "アパレルが飲食事業を展開 背景は",
+      "link": "https://news.yahoo.co.jp/pickup/6607306?source=rss",
+      "pubDate": "2026-12-23T06:08:36.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "出産無償化 妊婦全員に2万円給付",
+      "link": "https://news.yahoo.co.jp/pickup/6607314?source=rss",
+      "pubDate": "2026-12-23T06:07:49.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -66,6 +82,14 @@
       "pubDate": "2026-12-23T05:05:39.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンがクラシックデザインの非常に小さいフルサイズカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1978.html",
+      "pubDate": "2026-12-23T04:56:10.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -82,12 +106,12 @@
       "pubDate": "2026-12-23T04:24:00.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "浜岡原発審査見送り 停止長期化へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607301?source=rss",
-      "pubDate": "2026-12-23T04:23:07.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/20273.html",
+      "pubDate": "2026-12-23T04:12:14.000Z"
     },
     {
       "category": "国際",
@@ -154,14 +178,6 @@
       "pubDate": "2026-12-22T23:53:15.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "衆院の定数削減法案 熟議に乏しく",
-      "link": "https://news.yahoo.co.jp/pickup/6607266?source=rss",
-      "pubDate": "2026-12-22T22:59:03.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -184,6 +200,14 @@
       "title": "スーパームーン 24日に今年最大",
       "link": "https://news.yahoo.co.jp/pickup/6607243?source=rss",
       "pubDate": "2026-12-22T14:10:52.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーがタムロンに対する買収提案を撤回（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1977.html",
+      "pubDate": "2026-12-22T12:47:25.000Z"
     },
     {
       "category": "IT",
@@ -218,6 +242,14 @@
       "pubDate": "2026-12-22T07:32:20.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが3月に1インチセンサーのコンパクトカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/3-84.html",
+      "pubDate": "2026-12-22T04:12:28.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -240,6 +272,14 @@
       "title": "Claude新モデルに利用制限 批判",
       "link": "https://news.yahoo.co.jp/pickup/6607141?source=rss",
       "pubDate": "2026-12-22T00:26:24.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/m43-34.html",
+      "pubDate": "2026-12-21T07:43:28.000Z"
     }
   ]
 }
