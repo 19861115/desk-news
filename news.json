@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T01:45:39.975Z",
+  "updatedAt": "2026-12-23T02:01:08.985Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「不正アクセス受けた」企業13.2％　2年で4ポイントの急増　対策は「ソフト導入」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004322/",
+      "pubDate": "2026-12-23T01:55:26.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] なぜ、そのAIは「戦力」にならないのか？ 失敗しない採用・育成・評価の設計図",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/23/2000004212/",
+      "pubDate": "2026-12-23T01:45:05.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -56,22 +72,6 @@
       "title": "塩野義製薬「定年」実質廃止 なぜ",
       "link": "https://news.yahoo.co.jp/pickup/6607270?source=rss",
       "pubDate": "2026-12-22T23:51:54.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ユナイテッドアローズ、約542万人の個人情報漏えい　クレカ情報の一部も　EC管理・分析システムに不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
-      "pubDate": "2026-12-22T23:42:04.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
-      "pubDate": "2026-12-22T23:39:45.000Z"
     },
     {
       "category": "国内",
