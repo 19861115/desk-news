@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-23T23:15:44.461Z",
+  "updatedAt": "2026-12-23T23:30:51.629Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "露とウでXマス一時停戦が始まる",
+      "link": "https://news.yahoo.co.jp/pickup/6607394?source=rss",
+      "pubDate": "2026-12-23T23:24:24.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] “生成AIで資料作成”……で大失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004310/",
+      "pubDate": "2026-12-23T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 手作り感満載の「除草ロボ」に、なぜ熱視線？　きっかけは田んぼのストレス　発案者に聞いた苦悩の道のり",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
+      "pubDate": "2026-12-23T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 中国銀行、行内アプリを16本内製　厳格な統制を保ちつつ開発期間をどう半減した？",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news030.html",
+      "pubDate": "2026-12-23T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 有線イヤフォンを飾る「#イヤホンデコ」が広がる理由　“推し色”の編み込みやチャームで、まるで令和の「デコ電」",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news049.html",
+      "pubDate": "2026-12-23T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] フィジカルAIが「どうせPoCだけ」と言われる理由　成否を分けるのはロボットだけではなかった",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+      "pubDate": "2026-12-23T23:00:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -13,33 +61,9 @@
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
-      "title": "ウクライナでXmas一時停戦始まる",
-      "link": "https://news.yahoo.co.jp/pickup/6607387?source=rss",
-      "pubDate": "2026-12-23T22:44:36.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ケンタッキー、最大1745万人分の会員情報流出か　外部データ分析サービスに不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
-      "pubDate": "2026-12-23T22:43:19.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
       "title": "国連総会 暫定事務総長を任命",
       "link": "https://news.yahoo.co.jp/pickup/6607389?source=rss",
       "pubDate": "2026-12-23T22:35:33.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい　課金履歴など",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004359/",
-      "pubDate": "2026-12-23T22:26:15.000Z"
     },
     {
       "category": "国内",
@@ -56,30 +80,6 @@
       "title": "米中 貿易休戦6カ月延長で合意",
       "link": "https://news.yahoo.co.jp/pickup/6607385?source=rss",
       "pubDate": "2026-12-23T22:19:33.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] SpaceX、ウクライナでのStarlink利用制限を認める　契約外の軍事利用が理由",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004358/",
-      "pubDate": "2026-12-23T22:18:36.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 重大障害が起きるまで予算は付かない？　AI予算「開発偏重」と運用改善の壁",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news075.html",
-      "pubDate": "2026-12-23T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 「遮断したから大丈夫」が危ない　数分で別経路を作る攻撃の手口をMicrosoftが解説",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news028.html",
-      "pubDate": "2026-12-23T22:00:00.000Z"
     },
     {
       "category": "国内",
