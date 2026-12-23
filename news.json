@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-23T23:30:51.629Z",
+  "updatedAt": "2026-12-23T23:45:40.703Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "ミヤマクワガタ352日生存 日本新",
+      "link": "https://news.yahoo.co.jp/pickup/6607396?source=rss",
+      "pubDate": "2026-12-23T23:35:13.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -248,14 +256,6 @@
       "title": "SpaceX 宇宙船完全回収に初成功",
       "link": "https://news.yahoo.co.jp/pickup/6607261?source=rss",
       "pubDate": "2026-12-22T22:27:40.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "スーパームーン 24日に今年最大",
-      "link": "https://news.yahoo.co.jp/pickup/6607243?source=rss",
-      "pubDate": "2026-12-22T14:10:52.000Z"
     },
     {
       "category": "デジカメinfo",
