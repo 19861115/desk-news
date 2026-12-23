@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-22T23:45:45.174Z",
+  "updatedAt": "2026-12-23T00:01:08.988Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米大統領 イスラエル新首相と会談",
+      "link": "https://news.yahoo.co.jp/pickup/6607273?source=rss",
+      "pubDate": "2026-12-22T23:53:28.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "訪問看護で心のケア受ける子急増",
+      "link": "https://news.yahoo.co.jp/pickup/6607272?source=rss",
+      "pubDate": "2026-12-22T23:53:15.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "塩野義製薬「定年」実質廃止 なぜ",
+      "link": "https://news.yahoo.co.jp/pickup/6607270?source=rss",
+      "pubDate": "2026-12-22T23:51:54.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ユナイテッドアローズ、約542万人の個人情報漏えい　クレカ情報の一部も　EC管理・分析システムに不正アクセス",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004320/",
+      "pubDate": "2026-12-22T23:42:04.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] OpenAI、AIの推論を伴う全社内研究に安全性審査を義務化　運用実態を公開",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+      "pubDate": "2026-12-22T23:39:45.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -34,14 +74,6 @@
       "pubDate": "2026-12-22T22:59:03.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] NHK ONEに不正アクセス、個人情報1871件流出　パスワードが不正に再設定される",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/",
-      "pubDate": "2026-12-22T22:58:03.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -64,14 +96,6 @@
       "title": "SpaceX 宇宙船完全回収に初成功",
       "link": "https://news.yahoo.co.jp/pickup/6607261?source=rss",
       "pubDate": "2026-12-22T22:27:40.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Anthropic、AIの自己改善への“速度制限”を試行　新モデルを14日間、能力向上研究に使わず",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
-      "pubDate": "2026-12-22T22:01:37.000Z"
     },
     {
       "category": "国際",
@@ -122,14 +146,6 @@
       "pubDate": "2026-12-22T14:10:52.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "岩手の日テレ系フジ系 経営統合へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607251?source=rss",
-      "pubDate": "2026-12-22T13:57:35.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
@@ -144,14 +160,6 @@
       "title": "関文科相の交代論 政権内で再浮上",
       "link": "https://news.yahoo.co.jp/pickup/6607238?source=rss",
       "pubDate": "2026-12-22T12:42:34.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "26日～27日 西日本で警報級大雪か",
-      "link": "https://news.yahoo.co.jp/pickup/6607234?source=rss",
-      "pubDate": "2026-12-22T11:59:46.000Z"
     },
     {
       "category": "IT",
@@ -176,14 +184,6 @@
       "title": "Nature論文撤回 研究で6歳死亡か",
       "link": "https://news.yahoo.co.jp/pickup/6607211?source=rss",
       "pubDate": "2026-12-22T08:50:00.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "イスラエル首相 米大統領と会談へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607199?source=rss",
-      "pubDate": "2026-12-22T07:52:14.000Z"
     },
     {
       "category": "国際",
