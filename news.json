@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:45:43.779Z",
+  "updatedAt": "2026-12-23T06:01:07.993Z",
   "items": [
     {
       "category": "経済",
@@ -16,6 +16,22 @@
       "title": "年末年始手土産どう選ぶ? 街の声",
       "link": "https://news.yahoo.co.jp/pickup/6607313?source=rss",
       "pubDate": "2026-12-23T05:37:59.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「ウマ娘」サービス再開　予告通り2週間でAWSに移行",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004332/",
+      "pubDate": "2026-12-23T05:33:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 医師の個人情報が漏えい　日本専門医機構の委託先にサイバー攻撃　氏名や住所、パスワードなど流出の可能性",
+      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004333/",
+      "pubDate": "2026-12-23T05:26:44.000Z"
     },
     {
       "category": "経済",
@@ -74,14 +90,6 @@
       "pubDate": "2026-12-23T04:23:07.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/20273.html",
-      "pubDate": "2026-12-23T04:12:14.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -128,22 +136,6 @@
       "title": "地方交付税24.7兆円 過去最大",
       "link": "https://news.yahoo.co.jp/pickup/6607289?source=rss",
       "pubDate": "2026-12-23T02:54:57.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] iPhone Duoを覆わずに守る、ミニマルバンパー型ケース「Arc Pulse」発売　1万9900円から",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news065.html",
-      "pubDate": "2026-12-23T02:44:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] “任意”のはずが取引条件に？　SCS評価制度、求められても動けない層の6割が挙げた課題",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news035.html",
-      "pubDate": "2026-12-23T02:30:00.000Z"
     },
     {
       "category": "国際",
@@ -194,14 +186,6 @@
       "pubDate": "2026-12-22T14:10:52.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーがタムロンに対する買収提案を撤回（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1977.html",
-      "pubDate": "2026-12-22T12:47:25.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -234,14 +218,6 @@
       "pubDate": "2026-12-22T07:32:20.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが3月に1インチセンサーのコンパクトカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/3-84.html",
-      "pubDate": "2026-12-22T04:12:28.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -264,22 +240,6 @@
       "title": "Claude新モデルに利用制限 批判",
       "link": "https://news.yahoo.co.jp/pickup/6607141?source=rss",
       "pubDate": "2026-12-22T00:26:24.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/m43-34.html",
-      "pubDate": "2026-12-21T07:43:28.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/2027-5.html",
-      "pubDate": "2026-12-20T14:44:20.000Z"
     }
   ]
 }
