@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-23T10:45:44.525Z",
+  "updatedAt": "2026-12-23T11:01:03.900Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "定数削減法案 参院で可決し成立",
+      "link": "https://news.yahoo.co.jp/pickup/6607363?source=rss",
+      "pubDate": "2026-12-23T10:56:31.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] なぜダイハツは「軽自動車初の本格HV」を発売できるのか？　井上社長が明かした展望",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news071.html",
+      "pubDate": "2026-12-23T10:45:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ヨドバシカメラから届くメールに「公式ロゴマーク」表示　“本物”か“偽物”か判別",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news083.html",
+      "pubDate": "2026-12-23T10:35:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +32,14 @@
       "title": "楽天証券の漏えい 顧客5人が提訴",
       "link": "https://news.yahoo.co.jp/pickup/6607358?source=rss",
       "pubDate": "2026-12-23T10:08:54.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] PayPay、iOSの推奨環境をiOS 18以上に　より安全に利用するため",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news081.html",
+      "pubDate": "2026-12-23T10:02:00.000Z"
     },
     {
       "category": "国内",
@@ -50,36 +82,12 @@
       "pubDate": "2026-12-23T09:05:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] MetaのAIエージェント「Muse」は何ができる？　12月27日まで「六本木ヒルズ」で体験イベントを開催中",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/23/news077.html",
-      "pubDate": "2026-12-23T09:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Metaの「Muse」が日本で急成長　App Store首位維持、マネーフォワードやメルカリ連携の成果は？",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news074.html",
-      "pubDate": "2026-12-23T09:00:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "セブン社長 地域別価格の導入検討",
       "link": "https://news.yahoo.co.jp/pickup/6607341?source=rss",
       "pubDate": "2026-12-23T08:53:55.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 人型ロボ「時計は8階にあるで」――エディオンはなぜ、“売り物ではないロボット”を置くのか【実物を見てきた】",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html",
-      "pubDate": "2026-12-23T08:50:00.000Z"
     },
     {
       "category": "経済",
@@ -120,14 +128,6 @@
       "title": "エルニーニョ現象のピーク迫る",
       "link": "https://news.yahoo.co.jp/pickup/6607328?source=rss",
       "pubDate": "2026-12-23T07:52:43.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "定数削減法案 参院特別委で可決",
-      "link": "https://news.yahoo.co.jp/pickup/6607329?source=rss",
-      "pubDate": "2026-12-23T07:50:51.000Z"
     },
     {
       "category": "国際",
