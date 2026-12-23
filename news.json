@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:45:44.725Z",
+  "updatedAt": "2026-12-23T04:01:00.828Z",
   "items": [
     {
       "category": "IT",
@@ -45,6 +45,14 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] iPhone Duoを覆わずに守る、ミニマルバンパー型ケース「Arc Pulse」発売　1万9900円から",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news065.html",
+      "pubDate": "2026-12-23T02:44:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] “任意”のはずが取引条件に？　SCS評価制度、求められても動けない層の6割が挙げた課題",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news035.html",
       "pubDate": "2026-12-23T02:30:00.000Z"
@@ -64,14 +72,6 @@
       "title": "[ITmedia News] METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
       "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
       "pubDate": "2026-12-23T02:16:25.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「不正アクセス受けた」企業13.2％　2年で4ポイントの急増　対策は「ソフト導入」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004322/",
-      "pubDate": "2026-12-23T01:55:26.000Z"
     },
     {
       "category": "経済",
