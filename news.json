@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-23T04:45:44.988Z",
+  "updatedAt": "2026-12-23T05:01:06.452Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "来年度予算案過去最大に 首相表明",
+      "link": "https://news.yahoo.co.jp/pickup/6607310?source=rss",
+      "pubDate": "2026-12-23T04:52:17.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "浜岡原発審査見送り 停止長期化へ",
       "link": "https://news.yahoo.co.jp/pickup/6607301?source=rss",
       "pubDate": "2026-12-23T04:23:07.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/20273.html",
+      "pubDate": "2026-12-23T04:12:14.000Z"
     },
     {
       "category": "国際",
@@ -170,14 +186,6 @@
       "pubDate": "2026-12-22T21:30:50.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "生活扶助基準額 11.1%引き上げへ",
-      "link": "https://news.yahoo.co.jp/pickup/6607253?source=rss",
-      "pubDate": "2026-12-22T14:24:53.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -272,14 +280,6 @@
       "title": "2027年のメーカー各社の新製品を予想する（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/2027-5.html",
       "pubDate": "2026-12-20T14:44:20.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンが1月に新型カメラを発表するのは100%確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/1100-1.html",
-      "pubDate": "2026-12-19T02:33:01.000Z"
     }
   ]
 }
