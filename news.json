@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T06:15:41.058Z",
+  "updatedAt": "2026-12-23T06:30:57.256Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "勤務間インターバル義務化へ 課題",
+      "link": "https://news.yahoo.co.jp/pickup/6607316?source=rss",
+      "pubDate": "2026-12-23T06:21:56.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "コミケ109 荷物確認など警備強化",
+      "link": "https://news.yahoo.co.jp/pickup/6607315?source=rss",
+      "pubDate": "2026-12-23T06:15:02.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -50,14 +66,6 @@
       "pubDate": "2026-12-23T05:26:44.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "冬コミ 手荷物確認など警備強化へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607312?source=rss",
-      "pubDate": "2026-12-23T05:26:25.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -72,14 +80,6 @@
       "title": "26日 関東の平地でも雪の可能性",
       "link": "https://news.yahoo.co.jp/pickup/6607311?source=rss",
       "pubDate": "2026-12-23T05:11:12.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "トヨタ 27年世界生産1000万台計画",
-      "link": "https://news.yahoo.co.jp/pickup/6607309?source=rss",
-      "pubDate": "2026-12-23T05:05:39.000Z"
     },
     {
       "category": "デジカメinfo",
