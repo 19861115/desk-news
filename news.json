@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-23T11:01:03.900Z",
+  "updatedAt": "2026-12-23T11:15:44.118Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "トヨタと日産 提携交渉を開始へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607362?source=rss",
+      "pubDate": "2026-12-23T11:02:25.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -112,14 +120,6 @@
       "title": "岩手のテレビ2局 経営統合を発表",
       "link": "https://news.yahoo.co.jp/pickup/6607340?source=rss",
       "pubDate": "2026-12-23T08:29:23.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ジープ約2万台リコール 発火恐れ",
-      "link": "https://news.yahoo.co.jp/pickup/6607335?source=rss",
-      "pubDate": "2026-12-23T08:22:52.000Z"
     },
     {
       "category": "科学",
