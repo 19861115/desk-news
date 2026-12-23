@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T08:15:55.140Z",
+  "updatedAt": "2026-12-23T08:30:56.963Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ジープ約2万台リコール 発火恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6607335?source=rss",
+      "pubDate": "2026-12-23T08:22:52.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「東京ポイントが不正に取得されました」――都が発表　手口など詳細調査",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/23/news076.html",
+      "pubDate": "2026-12-23T08:12:00.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -74,14 +90,6 @@
       "pubDate": "2026-12-23T06:21:56.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "コミケ109 荷物確認など警備強化",
-      "link": "https://news.yahoo.co.jp/pickup/6607315?source=rss",
-      "pubDate": "2026-12-23T06:15:02.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -112,14 +120,6 @@
       "title": "[ITmedia News] 医師の個人情報が漏えい　日本専門医機構の委託先にサイバー攻撃　氏名や住所、パスワードなど流出の可能性",
       "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004333/",
       "pubDate": "2026-12-23T05:26:44.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] みずほも「iOS 18未満」の対応終了へ　不正送金対策、3メガそろって「iOS更新」求める",
-      "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004331/",
-      "pubDate": "2026-12-23T05:16:15.000Z"
     },
     {
       "category": "国内",
