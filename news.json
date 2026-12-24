@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T07:45:44.714Z",
+  "updatedAt": "2026-12-24T08:01:02.350Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "テスラ 個人にサイバーキャブ納車",
+      "link": "https://news.yahoo.co.jp/pickup/6607445?source=rss",
+      "pubDate": "2026-12-24T07:56:59.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -16,6 +24,14 @@
       "title": "ジブリパーク新施設 イメージ公開",
       "link": "https://news.yahoo.co.jp/pickup/6607442?source=rss",
       "pubDate": "2026-12-24T07:35:24.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] メルカリモバイルが2027年6月末でサービス終了　「市場環境の変化や利用状況を踏まえて」判断、約2年3カ月で幕",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news081.html",
+      "pubDate": "2026-12-24T07:32:00.000Z"
     },
     {
       "category": "科学",
@@ -122,14 +138,6 @@
       "pubDate": "2026-12-24T05:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] ソフトバンク、聴覚障害のある社員に「スマートグラス」配布　“わずか2カ月”で実装できたワケ",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news053.html",
-      "pubDate": "2026-12-24T04:50:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -216,14 +224,6 @@
       "title": "Apple天気予報は無許可か 気象庁",
       "link": "https://news.yahoo.co.jp/pickup/6607379?source=rss",
       "pubDate": "2026-12-23T14:17:38.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "KFC 最大1745万人分の情報流出か",
-      "link": "https://news.yahoo.co.jp/pickup/6607376?source=rss",
-      "pubDate": "2026-12-23T14:00:13.000Z"
     },
     {
       "category": "科学",
