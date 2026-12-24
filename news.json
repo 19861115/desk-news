@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-24T10:15:47.450Z",
+  "updatedAt": "2026-12-24T10:30:55.258Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "天気予報巡る制度 米と日本で違い",
+      "link": "https://news.yahoo.co.jp/pickup/6607456?source=rss",
+      "pubDate": "2026-12-24T10:19:55.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] dカードの還元率が2027年1月から0.5％に半減　これまで通り1％還元を維持する方法は？",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news088.html",
+      "pubDate": "2026-12-24T10:00:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -120,14 +136,6 @@
       "title": "ジブリパーク新施設 イメージ公開",
       "link": "https://news.yahoo.co.jp/pickup/6607442?source=rss",
       "pubDate": "2026-12-24T07:35:24.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] メルカリモバイルが2027年6月末でサービス終了　「市場環境の変化や利用状況を踏まえて」判断、約2年3カ月で幕",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news081.html",
-      "pubDate": "2026-12-24T07:32:00.000Z"
     },
     {
       "category": "科学",
@@ -256,14 +264,6 @@
       "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/20273.html",
       "pubDate": "2026-12-23T04:12:14.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "ISS冷却設備故障 修復で船外へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607291?source=rss",
-      "pubDate": "2026-12-23T02:59:55.000Z"
     },
     {
       "category": "デジカメinfo",
