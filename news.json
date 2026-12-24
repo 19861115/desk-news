@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:15:42.379Z",
+  "updatedAt": "2026-12-24T08:31:05.984Z",
   "items": [
     {
       "category": "経済",
@@ -8,6 +8,14 @@
       "title": "イタリアンなど専門店苦境 3要因",
       "link": "https://news.yahoo.co.jp/pickup/6607448?source=rss",
       "pubDate": "2026-12-24T08:02:57.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] povoのノウハウを海外へ輸出、ベトナムで新ブランド「dayup」登場　povo先行の新機能「グループプラン」も",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news015.html",
+      "pubDate": "2026-12-24T08:00:00.000Z"
     },
     {
       "category": "IT",
@@ -130,22 +138,6 @@
       "pubDate": "2026-12-24T05:20:00.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニック、富士フイルム、キヤノンが認証機関に未発表カメラを登録（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1979.html",
-      "pubDate": "2026-12-24T05:04:54.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 18.5型の大画面で実売3万円切り！　縦置きにも対応するユニークのモバイルディスプレイ「UQ-PM185Q」を試す",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news022.html",
-      "pubDate": "2026-12-24T05:00:00.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -242,44 +234,12 @@
       "pubDate": "2026-12-23T07:52:43.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンがクラシックデザインの非常に小さいフルサイズカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1978.html",
-      "pubDate": "2026-12-23T04:56:10.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/20273.html",
-      "pubDate": "2026-12-23T04:12:14.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "ISS冷却設備故障 修復で船外へ",
       "link": "https://news.yahoo.co.jp/pickup/6607291?source=rss",
       "pubDate": "2026-12-23T02:59:55.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーがタムロンに対する買収提案を撤回（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1977.html",
-      "pubDate": "2026-12-22T12:47:25.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが3月に1インチセンサーのコンパクトカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/3-84.html",
-      "pubDate": "2026-12-22T04:12:28.000Z"
     }
   ]
 }
