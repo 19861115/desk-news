@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T05:30:56.445Z",
+  "updatedAt": "2026-12-24T05:45:42.034Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "京成押上線 運行再開のめど立たず",
+      "link": "https://news.yahoo.co.jp/pickup/6607430?source=rss",
+      "pubDate": "2026-12-24T05:41:44.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -192,14 +200,6 @@
       "title": "福島廃炉 カギはAIロボットの開発",
       "link": "https://news.yahoo.co.jp/pickup/6607353?source=rss",
       "pubDate": "2026-12-23T13:09:21.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "トヨタと日産 提携交渉を開始へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607362?source=rss",
-      "pubDate": "2026-12-23T11:02:25.000Z"
     },
     {
       "category": "IT",
