@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T02:30:52.174Z",
+  "updatedAt": "2026-12-24T02:45:42.996Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "社員ほぼ男性 跡取り娘浴びた言葉",
+      "link": "https://news.yahoo.co.jp/pickup/6607419?source=rss",
+      "pubDate": "2026-12-24T02:41:58.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -192,14 +200,6 @@
       "title": "半年で10kg減に成功 AI活用のコツ",
       "link": "https://news.yahoo.co.jp/pickup/6607348?source=rss",
       "pubDate": "2026-12-23T09:27:04.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "セブン社長 地域別価格の導入検討",
-      "link": "https://news.yahoo.co.jp/pickup/6607341?source=rss",
-      "pubDate": "2026-12-23T08:53:55.000Z"
     },
     {
       "category": "科学",
