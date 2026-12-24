@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-24T05:15:46.117Z",
+  "updatedAt": "2026-12-24T05:30:56.445Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 日本エイサーから14型ビジネス向けCopilot+ PC「TravelMate P4 14 AI」「TravelMate P2 14 AI」登場",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news068.html",
+      "pubDate": "2026-12-24T05:20:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 18.5型の大画面で実売3万円切り！　縦置きにも対応するユニークのモバイルディスプレイ「UQ-PM185Q」を試す",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news022.html",
+      "pubDate": "2026-12-24T05:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] ソフトバンク、聴覚障害のある社員に「スマートグラス」配布　“わずか2カ月”で実装できたワケ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news053.html",
+      "pubDate": "2026-12-24T04:50:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -32,30 +56,6 @@
       "title": "[ITmedia Mobile] 合計9ポートに拡張できるカーチャージャー発売　後部座席まで届く巻き取り式ケーブルを2本内蔵",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news067.html",
       "pubDate": "2026-12-24T03:51:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] じゃんぱら、約78万件の個人情報漏えい　一部は口座番号も　委託先の開発環境経由で不正アクセス",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
-      "pubDate": "2026-12-24T03:47:28.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] ホンダ、AI人材に「最大月15万円」の手当、1000人育成へ　担当者「仕事は半減するくらい効率化している」",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news016.html",
-      "pubDate": "2026-12-24T03:33:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 日本語配列一筋のライターが磁気式ゲーミングキーボード「MelGeek VIVA63」を試した",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news065.html",
-      "pubDate": "2026-12-24T03:15:00.000Z"
     },
     {
       "category": "国内",
