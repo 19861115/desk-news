@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T06:45:40.496Z",
+  "updatedAt": "2026-12-24T07:01:00.072Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "MSも無許可で天気予報業務 是正",
+      "link": "https://news.yahoo.co.jp/pickup/6607437?source=rss",
+      "pubDate": "2026-12-24T06:47:13.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -224,14 +232,6 @@
       "title": "エルニーニョ現象のピーク迫る",
       "link": "https://news.yahoo.co.jp/pickup/6607328?source=rss",
       "pubDate": "2026-12-23T07:52:43.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "AIが自発的に「娘」作成 記者解説",
-      "link": "https://news.yahoo.co.jp/pickup/6607320?source=rss",
-      "pubDate": "2026-12-23T06:52:43.000Z"
     },
     {
       "category": "デジカメinfo",
