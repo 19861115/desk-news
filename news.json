@@ -1,6 +1,142 @@
 {
-  "updatedAt": "2026-12-24T11:45:43.234Z",
+  "updatedAt": "2026-12-24T23:01:01.905Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "pubDate": "2026-12-24T22:42:53.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "米軍司令部 厚木基地に移転で調整",
+      "link": "https://news.yahoo.co.jp/pickup/6607503?source=rss",
+      "pubDate": "2026-12-24T22:38:12.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "広く雨や雪 寒いクリスマスに",
+      "link": "https://news.yahoo.co.jp/pickup/6607501?source=rss",
+      "pubDate": "2026-12-24T22:29:32.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "建設労働者の「退職金」転売横行",
+      "link": "https://news.yahoo.co.jp/pickup/6607500?source=rss",
+      "pubDate": "2026-12-24T22:15:57.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 1リクエストでアプリ停止の恐れ　Node.js 26脆弱性、更新後も再起動しないと残る　Microsoftが注意喚起",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news037.html",
+      "pubDate": "2026-12-24T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] データセンター特需で「空調の会社」はもうかる？　ダイキンと高砂熱学、冷却技術を生かせるか",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
+      "pubDate": "2026-12-24T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 明治安田生命、“たらい回し”地獄から脱却　年間25万件の問い合わせを「30％削減」した3つの打ち手",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news016.html",
+      "pubDate": "2026-12-24T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 【DXヒット記事10連発】ラーメン山岡家、ソニー、すかいらーく、長谷工――なぜ、現場を変革できた？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news055.html",
+      "pubDate": "2026-12-24T22:00:00.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "紹興酒 本場の中国で復権の兆し",
+      "link": "https://news.yahoo.co.jp/pickup/6607498?source=rss",
+      "pubDate": "2026-12-24T21:56:38.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "きょうから日本版DBS 当面書類で",
+      "link": "https://news.yahoo.co.jp/pickup/6607497?source=rss",
+      "pubDate": "2026-12-24T21:47:07.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "特別防衛監察 犯罪性の矮小化指摘",
+      "link": "https://news.yahoo.co.jp/pickup/6607496?source=rss",
+      "pubDate": "2026-12-24T21:34:36.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "電通過労自殺11年 問題の風化懸念",
+      "link": "https://news.yahoo.co.jp/pickup/6607494?source=rss",
+      "pubDate": "2026-12-24T21:16:41.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "民主改革の会解党へ 離党者相次ぎ",
+      "link": "https://news.yahoo.co.jp/pickup/6607490?source=rss",
+      "pubDate": "2026-12-24T14:37:22.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "「Qilin」ハッカー逮捕の舞台裏",
+      "link": "https://news.yahoo.co.jp/pickup/6607485?source=rss",
+      "pubDate": "2026-12-24T14:04:03.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "もやもや病 解明の手がかり発見",
+      "link": "https://news.yahoo.co.jp/pickup/6607479?source=rss",
+      "pubDate": "2026-12-24T12:21:55.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "京成押上線 25日か26日再開目指す",
+      "link": "https://news.yahoo.co.jp/pickup/6607478?source=rss",
+      "pubDate": "2026-12-24T12:04:51.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "GMO 停止のFX関連サービス終了",
+      "link": "https://news.yahoo.co.jp/pickup/6607477?source=rss",
+      "pubDate": "2026-12-24T12:02:37.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -8,22 +144,6 @@
       "title": "米IT2社 無許可天気予報を是正",
       "link": "https://news.yahoo.co.jp/pickup/6607472?source=rss",
       "pubDate": "2026-12-24T11:35:28.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-      "pubDate": "2026-12-24T11:25:45.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Wi-Fiは人感にも使えるんです／スマホのスペックアップが鈍化している？――2026年を振り返る（4月編）",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news089.html",
-      "pubDate": "2026-12-24T11:00:00.000Z"
     },
     {
       "category": "経済",
@@ -42,14 +162,6 @@
       "pubDate": "2026-12-24T10:52:19.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 遊舎工房×Keychronの分割キーボード「Keychron Valkey Orb」、ギズマートで2027年1月27日にクラウドファンディング開始",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news077.html",
-      "pubDate": "2026-12-24T10:40:00.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
@@ -66,68 +178,12 @@
       "pubDate": "2026-12-24T10:19:55.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] dカードの還元率が2027年1月から0.5％に半減　これまで通り1％還元を維持する方法は？",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news088.html",
-      "pubDate": "2026-12-24T10:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] OCNがサービス開始30周年　ドコモが記念キャンペーン、3000ポイント当たるチャンス",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news087.html",
-      "pubDate": "2026-12-24T09:40:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "クリスマスイブ みんなの過ごし方",
-      "link": "https://news.yahoo.co.jp/pickup/6607463?source=rss",
-      "pubDate": "2026-12-24T09:37:03.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "海保 不正受給疑いで152人告発",
-      "link": "https://news.yahoo.co.jp/pickup/6607462?source=rss",
-      "pubDate": "2026-12-24T09:35:57.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "普天間返還 期日明確化へ協議開始",
-      "link": "https://news.yahoo.co.jp/pickup/6607453?source=rss",
-      "pubDate": "2026-12-24T09:29:52.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "高齢者の医療費負担 どう考える",
-      "link": "https://news.yahoo.co.jp/pickup/6607461?source=rss",
-      "pubDate": "2026-12-24T09:23:52.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "NTTドコモ障害 総務省が厳重注意",
       "link": "https://news.yahoo.co.jp/pickup/6607459?source=rss",
       "pubDate": "2026-12-24T09:20:33.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "民主改革の会 事実上解党へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607454?source=rss",
-      "pubDate": "2026-12-24T08:47:50.000Z"
     },
     {
       "category": "経済",
@@ -138,44 +194,12 @@
       "pubDate": "2026-12-24T08:44:48.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "イタリアンなど専門店苦境 3要因",
-      "link": "https://news.yahoo.co.jp/pickup/6607448?source=rss",
-      "pubDate": "2026-12-24T08:02:57.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "テスラ 個人にサイバーキャブ納車",
       "link": "https://news.yahoo.co.jp/pickup/6607445?source=rss",
       "pubDate": "2026-12-24T07:56:59.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "メルカリモバイル終了へ 格安SIM",
-      "link": "https://news.yahoo.co.jp/pickup/6607444?source=rss",
-      "pubDate": "2026-12-24T07:42:13.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ジブリパーク新施設 イメージ公開",
-      "link": "https://news.yahoo.co.jp/pickup/6607442?source=rss",
-      "pubDate": "2026-12-24T07:35:24.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "京成押上線 運行再開のめど立たず",
-      "link": "https://news.yahoo.co.jp/pickup/6607430?source=rss",
-      "pubDate": "2026-12-24T05:41:44.000Z"
     },
     {
       "category": "デジカメinfo",
@@ -192,14 +216,6 @@
       "title": "拘束記者と日本大使館3回目の面会",
       "link": "https://news.yahoo.co.jp/pickup/6607422?source=rss",
       "pubDate": "2026-12-24T04:17:54.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "DAZN 事業‌売却や合併など模索",
-      "link": "https://news.yahoo.co.jp/pickup/6607415?source=rss",
-      "pubDate": "2026-12-24T02:54:21.000Z"
     },
     {
       "category": "国際",
@@ -234,28 +250,12 @@
       "pubDate": "2026-12-23T23:24:24.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "露軍への偽装勧誘 タイ人救出要請",
-      "link": "https://news.yahoo.co.jp/pickup/6607391?source=rss",
-      "pubDate": "2026-12-23T22:59:49.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "福島廃炉 カギはAIロボットの開発",
       "link": "https://news.yahoo.co.jp/pickup/6607353?source=rss",
       "pubDate": "2026-12-23T13:09:21.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "エルニーニョ現象のピーク迫る",
-      "link": "https://news.yahoo.co.jp/pickup/6607328?source=rss",
-      "pubDate": "2026-12-23T07:52:43.000Z"
     },
     {
       "category": "デジカメinfo",
