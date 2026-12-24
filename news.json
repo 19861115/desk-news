@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-24T11:15:39.208Z",
+  "updatedAt": "2026-12-24T11:30:53.001Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+      "pubDate": "2026-12-24T11:25:45.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Wi-Fiは人感にも使えるんです／スマホのスペックアップが鈍化している？――2026年を振り返る（4月編）",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news089.html",
+      "pubDate": "2026-12-24T11:00:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -40,6 +56,14 @@
       "title": "[ITmedia Mobile] dカードの還元率が2027年1月から0.5％に半減　これまで通り1％還元を維持する方法は？",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news088.html",
       "pubDate": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] OCNがサービス開始30周年　ドコモが記念キャンペーン、3000ポイント当たるチャンス",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news087.html",
+      "pubDate": "2026-12-24T09:40:00.000Z"
     },
     {
       "category": "国内",
@@ -82,14 +106,6 @@
       "pubDate": "2026-12-24T09:20:33.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] LG、Thunderbolt 5対応の39.7型5K2K曲面ウルトラワイド液晶「40U990C-W」を発表",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news080.html",
-      "pubDate": "2026-12-24T09:00:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -104,22 +120,6 @@
       "title": "ホンダ 日産に資本提携含め打診",
       "link": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
       "pubDate": "2026-12-24T08:44:48.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 自分の“直感”を信じろ！　レノボが「IdeaPad Vibe Gen 12」のポップアップイベントをJR新宿駅南口前で開催　12月28日まで",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news084.html",
-      "pubDate": "2026-12-24T08:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Y!mobileのSIMフリー「REDMI Note 17 Pro Max 5G」、期間限定で約5万円に【スマホお得情報】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news083.html",
-      "pubDate": "2026-12-24T08:13:00.000Z"
     },
     {
       "category": "経済",
