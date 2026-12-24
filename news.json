@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-23T23:45:40.703Z",
+  "updatedAt": "2026-12-24T00:01:00.580Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "岩手の民放2社が経営統合 狙いは",
+      "link": "https://news.yahoo.co.jp/pickup/6607399?source=rss",
+      "pubDate": "2026-12-23T23:58:37.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "サンタクロース 世界一周へ出発",
+      "link": "https://news.yahoo.co.jp/pickup/6607398?source=rss",
+      "pubDate": "2026-12-23T23:58:16.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「お名前.com」サーバにまた不正アクセス、顧客の認証情報取得されたおそれ　一部サービス停止中",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004361/",
+      "pubDate": "2026-12-23T23:49:52.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -47,14 +71,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia Mobile] 有線イヤフォンを飾る「#イヤホンデコ」が広がる理由　“推し色”の編み込みやチャームで、まるで令和の「デコ電」",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news049.html",
-      "pubDate": "2026-12-23T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] フィジカルAIが「どうせPoCだけ」と言われる理由　成否を分けるのはロボットだけではなかった",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
       "pubDate": "2026-12-23T23:00:00.000Z"
     },
     {
@@ -178,28 +194,12 @@
       "pubDate": "2026-12-23T09:27:04.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "中国の日本人学校 一部で存続危機",
-      "link": "https://news.yahoo.co.jp/pickup/6607346?source=rss",
-      "pubDate": "2026-12-23T09:13:58.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "セブン社長 地域別価格の導入検討",
       "link": "https://news.yahoo.co.jp/pickup/6607341?source=rss",
       "pubDate": "2026-12-23T08:53:55.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "「資さん」味ばらつき? 社長言及",
-      "link": "https://news.yahoo.co.jp/pickup/6607345?source=rss",
-      "pubDate": "2026-12-23T08:46:44.000Z"
     },
     {
       "category": "科学",
