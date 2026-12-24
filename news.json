@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-24T03:16:02.005Z",
+  "updatedAt": "2026-12-24T03:30:51.957Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 日本語配列一筋のライターが磁気式ゲーミングキーボード「MelGeek VIVA63」を試した",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news065.html",
+      "pubDate": "2026-12-24T03:15:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 競輪の基幹システムに不正アクセス、24日の全レース中止　「競輪公式投票CTC」会員情報流出か",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004368/",
+      "pubDate": "2026-12-24T03:05:07.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
+      "pubDate": "2026-12-24T03:04:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -50,36 +74,12 @@
       "pubDate": "2026-12-24T02:11:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
-      "pubDate": "2026-12-24T01:51:08.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "失効免許の流用 33道府県警で確認",
       "link": "https://news.yahoo.co.jp/pickup/6607410?source=rss",
       "pubDate": "2026-12-24T01:36:53.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] iPhone Duoでマクドナルド公式アプリにUI崩れや機能制限が多発　折りたたみ時代のアプリ最適化が突きつける課題",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news014.html",
-      "pubDate": "2026-12-24T01:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 【3COINS】3850円の「スマホ用サブモニター」　自撮りや動画撮影時も確認しやすい",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news054.html",
-      "pubDate": "2026-12-24T01:00:00.000Z"
     },
     {
       "category": "国内",
@@ -226,6 +226,22 @@
       "pubDate": "2026-12-23T06:52:43.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンがクラシックデザインの非常に小さいフルサイズカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1978.html",
+      "pubDate": "2026-12-23T04:56:10.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/20273.html",
+      "pubDate": "2026-12-23T04:12:14.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +256,30 @@
       "title": "SpaceX 宇宙船完全回収に初成功",
       "link": "https://news.yahoo.co.jp/pickup/6607261?source=rss",
       "pubDate": "2026-12-22T22:27:40.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーがタムロンに対する買収提案を撤回（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1977.html",
+      "pubDate": "2026-12-22T12:47:25.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが3月に1インチセンサーのコンパクトカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/3-84.html",
+      "pubDate": "2026-12-22T04:12:28.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/m43-34.html",
+      "pubDate": "2026-12-21T07:43:28.000Z"
     }
   ]
 }
