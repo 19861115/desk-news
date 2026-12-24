@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T06:15:46.950Z",
+  "updatedAt": "2026-12-24T06:30:53.072Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "Xマスは雨予想 その後は最強寒波",
+      "link": "https://news.yahoo.co.jp/pickup/6607434?source=rss",
+      "pubDate": "2026-12-24T06:21:27.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -56,6 +64,14 @@
       "title": "[ITmedia PC USER] 日本エイサーから14型ビジネス向けCopilot+ PC「TravelMate P4 14 AI」「TravelMate P2 14 AI」登場",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news068.html",
       "pubDate": "2026-12-24T05:20:00.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニック、富士フイルム、キヤノンが認証機関に未発表カメラを登録（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1979.html",
+      "pubDate": "2026-12-24T05:04:54.000Z"
     },
     {
       "category": "ITmedia",
@@ -120,14 +136,6 @@
       "title": "社員ほぼ男性 跡取り娘浴びた言葉",
       "link": "https://news.yahoo.co.jp/pickup/6607419?source=rss",
       "pubDate": "2026-12-24T02:41:58.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "失効免許の流用 33道府県警で確認",
-      "link": "https://news.yahoo.co.jp/pickup/6607410?source=rss",
-      "pubDate": "2026-12-24T01:36:53.000Z"
     },
     {
       "category": "国際",
@@ -226,6 +234,22 @@
       "pubDate": "2026-12-23T06:52:43.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンがクラシックデザインの非常に小さいフルサイズカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1978.html",
+      "pubDate": "2026-12-23T04:56:10.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/20273.html",
+      "pubDate": "2026-12-23T04:12:14.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +264,22 @@
       "title": "SpaceX 宇宙船完全回収に初成功",
       "link": "https://news.yahoo.co.jp/pickup/6607261?source=rss",
       "pubDate": "2026-12-22T22:27:40.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーがタムロンに対する買収提案を撤回（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1977.html",
+      "pubDate": "2026-12-22T12:47:25.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが3月に1インチセンサーのコンパクトカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/3-84.html",
+      "pubDate": "2026-12-22T04:12:28.000Z"
     }
   ]
 }
