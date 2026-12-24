@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T04:15:48.917Z",
+  "updatedAt": "2026-12-24T04:30:56.095Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "拘束記者と日本大使館3回目の面会",
+      "link": "https://news.yahoo.co.jp/pickup/6607422?source=rss",
+      "pubDate": "2026-12-24T04:17:54.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -136,14 +144,6 @@
       "title": "露軍への偽装勧誘 タイ人救出要請",
       "link": "https://news.yahoo.co.jp/pickup/6607391?source=rss",
       "pubDate": "2026-12-23T22:59:49.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "国連総会 暫定事務総長を任命",
-      "link": "https://news.yahoo.co.jp/pickup/6607389?source=rss",
-      "pubDate": "2026-12-23T22:35:33.000Z"
     },
     {
       "category": "国内",
