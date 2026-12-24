@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:45:41.892Z",
+  "updatedAt": "2026-12-24T05:01:02.807Z",
   "items": [
     {
       "category": "経済",
@@ -10,12 +10,28 @@
       "pubDate": "2026-12-24T04:43:13.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ソフトバンク、スペースXと「Starlink Mobile V2」活用で契約　2027年末に商用展開へ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news071.html",
+      "pubDate": "2026-12-24T04:26:00.000Z"
+    },
+    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "拘束記者と日本大使館3回目の面会",
       "link": "https://news.yahoo.co.jp/pickup/6607422?source=rss",
       "pubDate": "2026-12-24T04:17:54.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 合計9ポートに拡張できるカーチャージャー発売　後部座席まで届く巻き取り式ケーブルを2本内蔵",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news067.html",
+      "pubDate": "2026-12-24T03:51:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -40,22 +56,6 @@
       "title": "[ITmedia PC USER] 日本語配列一筋のライターが磁気式ゲーミングキーボード「MelGeek VIVA63」を試した",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news065.html",
       "pubDate": "2026-12-24T03:15:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 競輪の基幹システムに不正アクセス、24日の全レース中止　「競輪公式投票CTC」会員情報流出か",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004368/",
-      "pubDate": "2026-12-24T03:05:07.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
-      "pubDate": "2026-12-24T03:04:00.000Z"
     },
     {
       "category": "国内",
