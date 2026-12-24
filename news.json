@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T01:45:39.779Z",
+  "updatedAt": "2026-12-24T02:01:02.193Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+      "pubDate": "2026-12-24T01:51:08.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -56,14 +64,6 @@
       "title": "[ITmedia エンタープライズ] 「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
       "pubDate": "2026-12-24T00:30:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
-      "pubDate": "2026-12-24T00:23:21.000Z"
     },
     {
       "category": "国際",
