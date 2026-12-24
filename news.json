@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T04:30:56.095Z",
+  "updatedAt": "2026-12-24T04:45:41.892Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "専門料理店の倒産が過去最多 背景",
+      "link": "https://news.yahoo.co.jp/pickup/6607417?source=rss",
+      "pubDate": "2026-12-24T04:43:13.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -192,14 +200,6 @@
       "title": "トヨタと日産 提携交渉を開始へ",
       "link": "https://news.yahoo.co.jp/pickup/6607362?source=rss",
       "pubDate": "2026-12-23T11:02:25.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "楽天証券の漏えい 顧客5人が提訴",
-      "link": "https://news.yahoo.co.jp/pickup/6607358?source=rss",
-      "pubDate": "2026-12-23T10:08:54.000Z"
     },
     {
       "category": "IT",
