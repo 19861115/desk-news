@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T08:01:02.350Z",
+  "updatedAt": "2026-12-24T08:15:42.379Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "イタリアンなど専門店苦境 3要因",
+      "link": "https://news.yahoo.co.jp/pickup/6607448?source=rss",
+      "pubDate": "2026-12-24T08:02:57.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -136,14 +144,6 @@
       "title": "[ITmedia PC USER] 18.5型の大画面で実売3万円切り！　縦置きにも対応するユニークのモバイルディスプレイ「UQ-PM185Q」を試す",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news022.html",
       "pubDate": "2026-12-24T05:00:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "専門料理店の倒産が過去最多 背景",
-      "link": "https://news.yahoo.co.jp/pickup/6607417?source=rss",
-      "pubDate": "2026-12-24T04:43:13.000Z"
     },
     {
       "category": "国際",
