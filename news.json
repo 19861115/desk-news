@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-24T08:45:39.502Z",
+  "updatedAt": "2026-12-24T09:01:06.339Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "民主改革の会 事実上解党へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607454?source=rss",
+      "pubDate": "2026-12-24T08:47:50.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ホンダ 日産に資本提携含め打診",
+      "link": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
+      "pubDate": "2026-12-24T08:44:48.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 自分の“直感”を信じろ！　レノボが「IdeaPad Vibe Gen 12」のポップアップイベントをJR新宿駅南口前で開催　12月28日まで",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news084.html",
+      "pubDate": "2026-12-24T08:30:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -98,14 +122,6 @@
       "pubDate": "2026-12-24T05:49:35.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "築40年超の病院建て替え10%補助へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607429?source=rss",
-      "pubDate": "2026-12-24T05:45:08.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -128,14 +144,6 @@
       "title": "[ITmedia News] 「キムチ食べろ」に不満　AIの助言で母親を警察に通報　韓国の小学生、AI依存に懸念",
       "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
       "pubDate": "2026-12-24T05:40:13.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 日本エイサーから14型ビジネス向けCopilot+ PC「TravelMate P4 14 AI」「TravelMate P2 14 AI」登場",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news068.html",
-      "pubDate": "2026-12-24T05:20:00.000Z"
     },
     {
       "category": "デジカメinfo",
@@ -168,14 +176,6 @@
       "title": "ゆうちょ銀と信金がATM提携へ",
       "link": "https://news.yahoo.co.jp/pickup/6607414?source=rss",
       "pubDate": "2026-12-24T02:53:08.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "社員ほぼ男性 跡取り娘浴びた言葉",
-      "link": "https://news.yahoo.co.jp/pickup/6607419?source=rss",
-      "pubDate": "2026-12-24T02:41:58.000Z"
     },
     {
       "category": "国際",
