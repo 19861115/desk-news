@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T00:45:41.118Z",
+  "updatedAt": "2026-12-24T01:01:01.474Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "衆院定数削減 野党の懸念置き去り",
+      "link": "https://news.yahoo.co.jp/pickup/6607403?source=rss",
+      "pubDate": "2026-12-24T00:53:29.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +16,22 @@
       "title": "トランプ氏 イーストウッド氏追悼",
       "link": "https://news.yahoo.co.jp/pickup/6607402?source=rss",
       "pubDate": "2026-12-24T00:36:33.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 司馬作品生んだ「裸眼で」　AI時代も足と目が重要　書く書く鹿じか",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/24/2000004355/",
+      "pubDate": "2026-12-24T00:30:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
+      "pubDate": "2026-12-24T00:30:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -50,14 +74,6 @@
       "pubDate": "2026-12-23T23:58:37.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「お名前.com」サーバにまた不正アクセス、顧客の認証情報取得されたおそれ　一部サービス停止中",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004361/",
-      "pubDate": "2026-12-23T23:49:52.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -72,14 +88,6 @@
       "title": "露とウでXマス一時停戦が始まる",
       "link": "https://news.yahoo.co.jp/pickup/6607394?source=rss",
       "pubDate": "2026-12-23T23:24:24.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] “生成AIで資料作成”……で大失敗　漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004310/",
-      "pubDate": "2026-12-23T23:00:00.000Z"
     },
     {
       "category": "国際",
@@ -160,14 +168,6 @@
       "title": "3尉の「死亡通知」遅れて発出か",
       "link": "https://news.yahoo.co.jp/pickup/6607366?source=rss",
       "pubDate": "2026-12-23T12:25:21.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "定数削減 各地の有権者期待と懸念",
-      "link": "https://news.yahoo.co.jp/pickup/6607365?source=rss",
-      "pubDate": "2026-12-23T11:16:52.000Z"
     },
     {
       "category": "経済",
