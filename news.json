@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-24T02:45:42.996Z",
+  "updatedAt": "2026-12-24T03:01:03.322Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "高齢者医療3割負担 結論先送り",
+      "link": "https://news.yahoo.co.jp/pickup/6607420?source=rss",
+      "pubDate": "2026-12-24T02:57:21.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "DAZN 事業‌売却や合併など模索",
+      "link": "https://news.yahoo.co.jp/pickup/6607415?source=rss",
+      "pubDate": "2026-12-24T02:54:21.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ゆうちょ銀と信金がATM提携へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607414?source=rss",
+      "pubDate": "2026-12-24T02:53:08.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -146,28 +170,12 @@
       "pubDate": "2026-12-23T14:17:38.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "臨時国会 政府提出法案が全て成立",
-      "link": "https://news.yahoo.co.jp/pickup/6607378?source=rss",
-      "pubDate": "2026-12-23T14:12:55.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "KFC 最大1745万人分の情報流出か",
       "link": "https://news.yahoo.co.jp/pickup/6607376?source=rss",
       "pubDate": "2026-12-23T14:00:13.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "JR西 全エリアで運賃を値上げへ",
-      "link": "https://news.yahoo.co.jp/pickup/6607374?source=rss",
-      "pubDate": "2026-12-23T13:27:05.000Z"
     },
     {
       "category": "科学",
@@ -232,14 +240,6 @@
       "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/20273.html",
       "pubDate": "2026-12-23T04:12:14.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "AI玩具が危険回答 米で販売規制も",
-      "link": "https://news.yahoo.co.jp/pickup/6607296?source=rss",
-      "pubDate": "2026-12-23T03:36:34.000Z"
     },
     {
       "category": "科学",
