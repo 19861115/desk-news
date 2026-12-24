@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T23:31:08.894Z",
+  "updatedAt": "2026-12-24T23:45:43.041Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "歌会始の儀 入選者に13歳中学生",
+      "link": "https://news.yahoo.co.jp/pickup/6607509?source=rss",
+      "pubDate": "2026-12-24T23:43:33.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -114,14 +122,6 @@
       "pubDate": "2026-12-24T21:16:41.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "民主改革の会解党へ 離党者相次ぎ",
-      "link": "https://news.yahoo.co.jp/pickup/6607490?source=rss",
-      "pubDate": "2026-12-24T14:37:22.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -178,6 +178,14 @@
       "pubDate": "2026-12-24T10:52:19.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが2027年に発表する新製品は？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7ciii7crii2027.html",
+      "pubDate": "2026-12-24T10:27:22.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -200,6 +208,14 @@
       "title": "ホンダ 日産に資本提携含め打診",
       "link": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
       "pubDate": "2026-12-24T08:44:48.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニック、富士フイルム、キヤノンが認証機関に未発表カメラを登録（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1979.html",
+      "pubDate": "2026-12-24T05:04:54.000Z"
     },
     {
       "category": "国際",
@@ -240,6 +256,30 @@
       "title": "福島廃炉 カギはAIロボットの開発",
       "link": "https://news.yahoo.co.jp/pickup/6607353?source=rss",
       "pubDate": "2026-12-23T13:09:21.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンがクラシックデザインの非常に小さいフルサイズカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1978.html",
+      "pubDate": "2026-12-23T04:56:10.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/20273.html",
+      "pubDate": "2026-12-23T04:12:14.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーがタムロンに対する買収提案を撤回（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1977.html",
+      "pubDate": "2026-12-22T12:47:25.000Z"
     }
   ]
 }
