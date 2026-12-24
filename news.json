@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-24T09:30:59.682Z",
+  "updatedAt": "2026-12-24T09:45:42.807Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "クリスマスイブ みんなの過ごし方",
+      "link": "https://news.yahoo.co.jp/pickup/6607463?source=rss",
+      "pubDate": "2026-12-24T09:37:03.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "海保 不正受給疑いで152人告発",
+      "link": "https://news.yahoo.co.jp/pickup/6607462?source=rss",
+      "pubDate": "2026-12-24T09:35:57.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "普天間返還 期日明確化へ協議開始",
+      "link": "https://news.yahoo.co.jp/pickup/6607453?source=rss",
+      "pubDate": "2026-12-24T09:29:52.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -120,30 +144,6 @@
       "title": "MSも無許可で天気予報業務 是正",
       "link": "https://news.yahoo.co.jp/pickup/6607437?source=rss",
       "pubDate": "2026-12-24T06:47:13.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "Xマスは雨予想 その後は最強寒波",
-      "link": "https://news.yahoo.co.jp/pickup/6607434?source=rss",
-      "pubDate": "2026-12-24T06:21:27.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "校外活動は必ず下見 ガイド改定案",
-      "link": "https://news.yahoo.co.jp/pickup/6607433?source=rss",
-      "pubDate": "2026-12-24T06:11:04.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "サンタ追跡作戦 今年は空自不参加",
-      "link": "https://news.yahoo.co.jp/pickup/6607432?source=rss",
-      "pubDate": "2026-12-24T05:49:35.000Z"
     },
     {
       "category": "経済",
