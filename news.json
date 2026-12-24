@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T01:30:57.180Z",
+  "updatedAt": "2026-12-24T01:45:39.779Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "失効免許の流用 33道府県警で確認",
+      "link": "https://news.yahoo.co.jp/pickup/6607410?source=rss",
+      "pubDate": "2026-12-24T01:36:53.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -160,14 +168,6 @@
       "title": "福島廃炉 カギはAIロボットの開発",
       "link": "https://news.yahoo.co.jp/pickup/6607353?source=rss",
       "pubDate": "2026-12-23T13:09:21.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "3尉の「死亡通知」遅れて発出か",
-      "link": "https://news.yahoo.co.jp/pickup/6607366?source=rss",
-      "pubDate": "2026-12-23T12:25:21.000Z"
     },
     {
       "category": "経済",
