@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T00:31:03.816Z",
+  "updatedAt": "2026-12-24T00:45:41.118Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "トランプ氏 イーストウッド氏追悼",
+      "link": "https://news.yahoo.co.jp/pickup/6607402?source=rss",
+      "pubDate": "2026-12-24T00:36:33.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -96,14 +104,6 @@
       "title": "陸尉死亡 報告遅れに首相が苦言",
       "link": "https://news.yahoo.co.jp/pickup/6607386?source=rss",
       "pubDate": "2026-12-23T22:23:39.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米中 貿易休戦6カ月延長で合意",
-      "link": "https://news.yahoo.co.jp/pickup/6607385?source=rss",
-      "pubDate": "2026-12-23T22:19:33.000Z"
     },
     {
       "category": "国内",
@@ -218,6 +218,22 @@
       "pubDate": "2026-12-23T06:52:43.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンがクラシックデザインの非常に小さいフルサイズカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1978.html",
+      "pubDate": "2026-12-23T04:56:10.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/20273.html",
+      "pubDate": "2026-12-23T04:12:14.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -240,6 +256,30 @@
       "title": "SpaceX 宇宙船完全回収に初成功",
       "link": "https://news.yahoo.co.jp/pickup/6607261?source=rss",
       "pubDate": "2026-12-22T22:27:40.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーがタムロンに対する買収提案を撤回（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1977.html",
+      "pubDate": "2026-12-22T12:47:25.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "富士フイルムが3月に1インチセンサーのコンパクトカメラを発表？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/3-84.html",
+      "pubDate": "2026-12-22T04:12:28.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニックがm4/3事業から撤退しつつあるのは明らか？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/m43-34.html",
+      "pubDate": "2026-12-21T07:43:28.000Z"
     }
   ]
 }
