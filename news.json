@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T07:15:41.797Z",
+  "updatedAt": "2026-12-24T07:30:52.322Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "介護職員らの高齢者虐待 17%増加",
+      "link": "https://news.yahoo.co.jp/pickup/6607438?source=rss",
+      "pubDate": "2026-12-24T07:25:18.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -112,14 +120,6 @@
       "title": "拘束記者と日本大使館3回目の面会",
       "link": "https://news.yahoo.co.jp/pickup/6607422?source=rss",
       "pubDate": "2026-12-24T04:17:54.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "高齢者医療3割負担 結論先送り",
-      "link": "https://news.yahoo.co.jp/pickup/6607420?source=rss",
-      "pubDate": "2026-12-24T02:57:21.000Z"
     },
     {
       "category": "IT",
