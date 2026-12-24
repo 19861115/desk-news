@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T23:01:01.905Z",
+  "updatedAt": "2026-12-24T23:15:46.101Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "メタのAI眼鏡 オランダで販売禁止",
+      "link": "https://news.yahoo.co.jp/pickup/6607504?source=rss",
+      "pubDate": "2026-12-24T23:11:14.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -192,14 +200,6 @@
       "title": "ホンダ 日産に資本提携含め打診",
       "link": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
       "pubDate": "2026-12-24T08:44:48.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "テスラ 個人にサイバーキャブ納車",
-      "link": "https://news.yahoo.co.jp/pickup/6607445?source=rss",
-      "pubDate": "2026-12-24T07:56:59.000Z"
     },
     {
       "category": "デジカメinfo",
