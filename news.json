@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-24T07:30:52.322Z",
+  "updatedAt": "2026-12-24T07:45:44.714Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "メルカリモバイル終了へ 格安SIM",
+      "link": "https://news.yahoo.co.jp/pickup/6607444?source=rss",
+      "pubDate": "2026-12-24T07:42:13.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ジブリパーク新施設 イメージ公開",
+      "link": "https://news.yahoo.co.jp/pickup/6607442?source=rss",
+      "pubDate": "2026-12-24T07:35:24.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "372年ぶり イブにスーパームーン",
+      "link": "https://news.yahoo.co.jp/pickup/6607441?source=rss",
+      "pubDate": "2026-12-24T07:29:51.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -162,14 +186,6 @@
       "pubDate": "2026-12-24T00:18:53.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "岩手の民放2社が経営統合 狙いは",
-      "link": "https://news.yahoo.co.jp/pickup/6607399?source=rss",
-      "pubDate": "2026-12-23T23:58:37.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -218,14 +234,6 @@
       "pubDate": "2026-12-23T13:09:21.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "半年で10kg減に成功 AI活用のコツ",
-      "link": "https://news.yahoo.co.jp/pickup/6607348?source=rss",
-      "pubDate": "2026-12-23T09:27:04.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -256,14 +264,6 @@
       "title": "ISS冷却設備故障 修復で船外へ",
       "link": "https://news.yahoo.co.jp/pickup/6607291?source=rss",
       "pubDate": "2026-12-23T02:59:55.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "SpaceX 宇宙船完全回収に初成功",
-      "link": "https://news.yahoo.co.jp/pickup/6607261?source=rss",
-      "pubDate": "2026-12-22T22:27:40.000Z"
     },
     {
       "category": "デジカメinfo",
