@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-24T09:15:46.266Z",
+  "updatedAt": "2026-12-24T09:30:59.682Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "高齢者の医療費負担 どう考える",
+      "link": "https://news.yahoo.co.jp/pickup/6607461?source=rss",
+      "pubDate": "2026-12-24T09:23:52.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "NTTドコモ障害 総務省が厳重注意",
+      "link": "https://news.yahoo.co.jp/pickup/6607459?source=rss",
+      "pubDate": "2026-12-24T09:20:33.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] LG、Thunderbolt 5対応の39.7型5K2K曲面ウルトラワイド液晶「40U990C-W」を発表",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news080.html",
+      "pubDate": "2026-12-24T09:00:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -24,6 +48,14 @@
       "title": "[ITmedia PC USER] 自分の“直感”を信じろ！　レノボが「IdeaPad Vibe Gen 12」のポップアップイベントをJR新宿駅南口前で開催　12月28日まで",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news084.html",
       "pubDate": "2026-12-24T08:30:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Y!mobileのSIMフリー「REDMI Note 17 Pro Max 5G」、期間限定で約5万円に【スマホお得情報】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news083.html",
+      "pubDate": "2026-12-24T08:13:00.000Z"
     },
     {
       "category": "経済",
@@ -82,14 +114,6 @@
       "pubDate": "2026-12-24T07:29:51.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "介護職員らの高齢者虐待 17%増加",
-      "link": "https://news.yahoo.co.jp/pickup/6607438?source=rss",
-      "pubDate": "2026-12-24T07:25:18.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -122,28 +146,12 @@
       "pubDate": "2026-12-24T05:49:35.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ソースネクスト、重さ約24gの小型ワイヤレスマウス「DIGI+ワイヤレスミニマウス」を発売",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news069.html",
-      "pubDate": "2026-12-24T05:45:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "京成押上線 運行再開のめど立たず",
       "link": "https://news.yahoo.co.jp/pickup/6607430?source=rss",
       "pubDate": "2026-12-24T05:41:44.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「キムチ食べろ」に不満　AIの助言で母親を警察に通報　韓国の小学生、AI依存に懸念",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004376/",
-      "pubDate": "2026-12-24T05:40:13.000Z"
     },
     {
       "category": "デジカメinfo",
@@ -216,14 +224,6 @@
       "title": "露軍への偽装勧誘 タイ人救出要請",
       "link": "https://news.yahoo.co.jp/pickup/6607391?source=rss",
       "pubDate": "2026-12-23T22:59:49.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "Apple天気予報は無許可か 気象庁",
-      "link": "https://news.yahoo.co.jp/pickup/6607379?source=rss",
-      "pubDate": "2026-12-23T14:17:38.000Z"
     },
     {
       "category": "科学",
