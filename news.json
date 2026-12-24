@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-24T03:45:41.557Z",
+  "updatedAt": "2026-12-24T04:01:03.502Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] じゃんぱら、約78万件の個人情報漏えい　一部は口座番号も　委託先の開発環境経由で不正アクセス",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004373/",
+      "pubDate": "2026-12-24T03:47:28.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] ホンダ、AI人材に「最大月15万円」の手当、1000人育成へ　担当者「仕事は半減するくらい効率化している」",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news016.html",
+      "pubDate": "2026-12-24T03:33:00.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -56,22 +72,6 @@
       "title": "社員ほぼ男性 跡取り娘浴びた言葉",
       "link": "https://news.yahoo.co.jp/pickup/6607419?source=rss",
       "pubDate": "2026-12-24T02:41:58.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか　銀行口座情報も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004366/",
-      "pubDate": "2026-12-24T02:21:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「スマートフォン・オブ・ザ・イヤー2026」開催　ハイエンド／コスパ部門で10機種を選定",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news064.html",
-      "pubDate": "2026-12-24T02:11:00.000Z"
     },
     {
       "category": "国内",
