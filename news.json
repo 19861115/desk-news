@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-24T10:45:48.180Z",
+  "updatedAt": "2026-12-24T11:01:03.962Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ラジオ局に公取勧告 会長は堀江氏",
+      "link": "https://news.yahoo.co.jp/pickup/6607470?source=rss",
+      "pubDate": "2026-12-24T10:58:08.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "イブにスーパームーン SNS投稿",
+      "link": "https://news.yahoo.co.jp/pickup/6607468?source=rss",
+      "pubDate": "2026-12-24T10:52:19.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 遊舎工房×Keychronの分割キーボード「Keychron Valkey Orb」、ギズマートで2027年1月27日にクラウドファンディング開始",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news077.html",
+      "pubDate": "2026-12-24T10:40:00.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -106,14 +130,6 @@
       "pubDate": "2026-12-24T08:02:57.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] povoのノウハウを海外へ輸出、ベトナムで新ブランド「dayup」登場　povo先行の新機能「グループプラン」も",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/24/news015.html",
-      "pubDate": "2026-12-24T08:00:00.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -136,14 +152,6 @@
       "title": "ジブリパーク新施設 イメージ公開",
       "link": "https://news.yahoo.co.jp/pickup/6607442?source=rss",
       "pubDate": "2026-12-24T07:35:24.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "372年ぶり イブにスーパームーン",
-      "link": "https://news.yahoo.co.jp/pickup/6607441?source=rss",
-      "pubDate": "2026-12-24T07:29:51.000Z"
     },
     {
       "category": "IT",
@@ -184,14 +192,6 @@
       "title": "DAZN 事業‌売却や合併など模索",
       "link": "https://news.yahoo.co.jp/pickup/6607415?source=rss",
       "pubDate": "2026-12-24T02:54:21.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ゆうちょ銀と信金がATM提携へ",
-      "link": "https://news.yahoo.co.jp/pickup/6607414?source=rss",
-      "pubDate": "2026-12-24T02:53:08.000Z"
     },
     {
       "category": "国際",
