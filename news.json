@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-24T11:30:53.001Z",
+  "updatedAt": "2026-12-24T11:45:43.234Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "米IT2社 無許可天気予報を是正",
+      "link": "https://news.yahoo.co.jp/pickup/6607472?source=rss",
+      "pubDate": "2026-12-24T11:35:28.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -40,6 +48,14 @@
       "title": "[ITmedia PC USER] 遊舎工房×Keychronの分割キーボード「Keychron Valkey Orb」、ギズマートで2027年1月27日にクラウドファンディング開始",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/24/news077.html",
       "pubDate": "2026-12-24T10:40:00.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが2027年に発表する新製品は？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7ciii7crii2027.html",
+      "pubDate": "2026-12-24T10:27:22.000Z"
     },
     {
       "category": "科学",
@@ -154,14 +170,6 @@
       "pubDate": "2026-12-24T07:35:24.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "MSも無許可で天気予報業務 是正",
-      "link": "https://news.yahoo.co.jp/pickup/6607437?source=rss",
-      "pubDate": "2026-12-24T06:47:13.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -272,14 +280,6 @@
       "title": "ソニーがタムロンに対する買収提案を撤回（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/post-1977.html",
       "pubDate": "2026-12-22T12:47:25.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "富士フイルムが3月に1インチセンサーのコンパクトカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/3-84.html",
-      "pubDate": "2026-12-22T04:12:28.000Z"
     }
   ]
 }
