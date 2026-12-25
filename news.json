@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-25T09:01:04.936Z",
+  "updatedAt": "2026-12-25T09:15:50.334Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "自由党が発足 幹事長に小沢一郎氏",
+      "link": "https://news.yahoo.co.jp/pickup/6607586?source=rss",
+      "pubDate": "2026-12-25T09:00:29.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -96,14 +104,6 @@
       "title": "[ITmedia News] 千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
       "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
       "pubDate": "2026-12-25T07:24:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "「自由党」正式発足 党首に羽田氏",
-      "link": "https://news.yahoo.co.jp/pickup/6607567?source=rss",
-      "pubDate": "2026-12-25T07:13:51.000Z"
     },
     {
       "category": "ITmedia",
@@ -234,52 +234,12 @@
       "pubDate": "2026-12-24T10:52:19.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが2027年に発表する新製品は？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7ciii7crii2027.html",
-      "pubDate": "2026-12-24T10:27:22.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "天気予報巡る制度 米と日本で違い",
       "link": "https://news.yahoo.co.jp/pickup/6607456?source=rss",
       "pubDate": "2026-12-24T10:19:55.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニック、富士フイルム、キヤノンが認証機関に未発表カメラを登録（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1979.html",
-      "pubDate": "2026-12-24T05:04:54.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンがクラシックデザインの非常に小さいフルサイズカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1978.html",
-      "pubDate": "2026-12-23T04:56:10.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/20273.html",
-      "pubDate": "2026-12-23T04:12:14.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーがタムロンに対する買収提案を撤回（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1977.html",
-      "pubDate": "2026-12-22T12:47:25.000Z"
     }
   ]
 }
