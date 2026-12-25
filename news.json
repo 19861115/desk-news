@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-25T01:30:57.118Z",
+  "updatedAt": "2026-12-25T01:45:43.562Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "一般会計歳出151.6兆円 閣議決定",
+      "link": "https://news.yahoo.co.jp/pickup/6607529?source=rss",
+      "pubDate": "2026-12-25T01:31:49.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -16,14 +24,6 @@
       "title": "不適切行為どこから 迷う保育現場",
       "link": "https://news.yahoo.co.jp/pickup/6607526?source=rss",
       "pubDate": "2026-12-25T01:02:48.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "一般会計歳出151.7兆円 閣議決定",
-      "link": "https://news.yahoo.co.jp/pickup/6607527?source=rss",
-      "pubDate": "2026-12-25T01:02:23.000Z"
     },
     {
       "category": "ITmedia",
