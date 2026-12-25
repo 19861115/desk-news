@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-25T04:15:46.213Z",
+  "updatedAt": "2026-12-25T04:30:53.532Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "セカスト カード番号などが漏えい",
+      "link": "https://news.yahoo.co.jp/pickup/6607553?source=rss",
+      "pubDate": "2026-12-25T04:18:01.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] チューリッヒ生命、個人情報など最大150万件漏えい　解約済みや資料請求者も対象",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
+      "pubDate": "2026-12-25T04:15:28.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
+      "pubDate": "2026-12-25T04:05:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -58,36 +82,12 @@
       "pubDate": "2026-12-25T03:15:00.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "早稲田の町中華 常連客に託す味",
-      "link": "https://news.yahoo.co.jp/pickup/6607545?source=rss",
-      "pubDate": "2026-12-25T03:11:09.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "思いやり予算 負担額大幅増で合意",
       "link": "https://news.yahoo.co.jp/pickup/6607544?source=rss",
       "pubDate": "2026-12-25T03:09:39.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] LGの大画面／軽量ノートPC「LG gram Pro」に新モデル　Core Ultra 7 355H／Ryzen AI 7 450搭載でAI処理性能を向上",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news073.html",
-      "pubDate": "2026-12-25T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] 天使と悪魔が商談を議論、付箋紙の嘘を見抜く――AI活用を競うQlikデータソン受賞6作品",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/25/2000004392/",
-      "pubDate": "2026-12-25T03:00:00.000Z"
     },
     {
       "category": "科学",
