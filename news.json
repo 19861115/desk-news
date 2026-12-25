@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-25T06:15:40.981Z",
+  "updatedAt": "2026-12-25T06:30:56.779Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 「AIのPC操作は遅い」を覆す──OpenAI「Skydive」を試して分かった“人間以上の速さ”とコストの壁",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news084.html",
+      "pubDate": "2026-12-25T06:15:00.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -72,14 +80,6 @@
       "title": "週末ピークに冬の嵐 警戒を",
       "link": "https://news.yahoo.co.jp/pickup/6607556?source=rss",
       "pubDate": "2026-12-25T04:40:35.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
-      "pubDate": "2026-12-25T04:30:37.000Z"
     },
     {
       "category": "経済",
