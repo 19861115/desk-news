@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-25T11:15:44.799Z",
+  "updatedAt": "2026-12-25T11:30:52.597Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] マイナポータル関連システムに不正アクセス、約30万人分漏えいか　中断した申請データなど",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news090.html",
+      "pubDate": "2026-12-25T11:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 「じゃんぱら」のサーバに業務委託先を経由した不正アクセス　約78万人分の個人情報などが漏えい",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news101.html",
+      "pubDate": "2026-12-25T11:00:00.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -58,28 +74,12 @@
       "pubDate": "2026-12-25T09:00:29.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] “期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
-      "pubDate": "2026-12-25T09:00:00.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "マイナンバー 約9千人分漏えいか",
       "link": "https://news.yahoo.co.jp/pickup/6607582?source=rss",
       "pubDate": "2026-12-25T08:47:28.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] auの「iPhone 17e（512GB）」がMNPで2年間47円に　2027年1月11日まで",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news094.html",
-      "pubDate": "2026-12-25T08:47:00.000Z"
     },
     {
       "category": "デジカメinfo",
