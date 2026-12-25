@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-25T05:01:07.289Z",
+  "updatedAt": "2026-12-25T05:15:43.214Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "中国が小惑星試料採取 日米を追う",
+      "link": "https://news.yahoo.co.jp/pickup/6607558?source=rss",
+      "pubDate": "2026-12-25T05:09:14.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "マイナポータル 30万人分漏えいか",
+      "link": "https://news.yahoo.co.jp/pickup/6607560?source=rss",
+      "pubDate": "2026-12-25T05:00:45.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -210,14 +226,6 @@
       "pubDate": "2026-12-24T12:02:37.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "米IT2社 無許可天気予報を是正",
-      "link": "https://news.yahoo.co.jp/pickup/6607472?source=rss",
-      "pubDate": "2026-12-24T11:35:28.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -248,14 +256,6 @@
       "title": "パナソニック、富士フイルム、キヤノンが認証機関に未発表カメラを登録（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/post-1979.html",
       "pubDate": "2026-12-24T05:04:54.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "ミヤマクワガタ352日生存 日本新",
-      "link": "https://news.yahoo.co.jp/pickup/6607396?source=rss",
-      "pubDate": "2026-12-23T23:35:13.000Z"
     },
     {
       "category": "デジカメinfo",
