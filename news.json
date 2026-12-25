@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-25T11:30:52.597Z",
+  "updatedAt": "2026-12-25T11:45:42.149Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "中道 来年2月までに解散の予定",
+      "link": "https://news.yahoo.co.jp/pickup/6607604?source=rss",
+      "pubDate": "2026-12-25T11:37:30.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "太秦映画村 冬ねぶた祭り名称変更",
+      "link": "https://news.yahoo.co.jp/pickup/6607603?source=rss",
+      "pubDate": "2026-12-25T11:33:56.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -106,14 +122,6 @@
       "pubDate": "2026-12-25T08:28:29.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "エスカレーター 片側を空ける心理",
-      "link": "https://news.yahoo.co.jp/pickup/6607577?source=rss",
-      "pubDate": "2026-12-25T08:06:01.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -160,14 +168,6 @@
       "title": "崎陽軒 シウマイ弁当値上げへ",
       "link": "https://news.yahoo.co.jp/pickup/6607551?source=rss",
       "pubDate": "2026-12-25T03:55:53.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "大人用ランドセル なぜ注目集まる",
-      "link": "https://news.yahoo.co.jp/pickup/6607550?source=rss",
-      "pubDate": "2026-12-25T03:49:21.000Z"
     },
     {
       "category": "科学",
