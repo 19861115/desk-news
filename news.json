@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-25T09:15:50.334Z",
+  "updatedAt": "2026-12-25T09:31:00.601Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "京成押上線 25日は終日運休と発表",
+      "link": "https://news.yahoo.co.jp/pickup/6607591?source=rss",
+      "pubDate": "2026-12-25T09:19:59.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "小泉氏の情報収集積極性欠く 指摘",
+      "link": "https://news.yahoo.co.jp/pickup/6607587?source=rss",
+      "pubDate": "2026-12-25T09:17:08.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 視野角70度で“空中マルチ画面”を実現　約23万円の「XREAL AURA」を約2週間試して分かった開放感ともどかしさ",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news095.html",
+      "pubDate": "2026-12-25T09:10:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +32,14 @@
       "title": "自由党が発足 幹事長に小沢一郎氏",
       "link": "https://news.yahoo.co.jp/pickup/6607586?source=rss",
       "pubDate": "2026-12-25T09:00:29.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] “期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+      "pubDate": "2026-12-25T09:00:00.000Z"
     },
     {
       "category": "IT",
@@ -74,14 +106,6 @@
       "pubDate": "2026-12-25T07:40:00.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ANA国内線「翼の王国」搭載再開",
-      "link": "https://news.yahoo.co.jp/pickup/6607571?source=rss",
-      "pubDate": "2026-12-25T07:39:45.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -96,30 +120,6 @@
       "title": "「万博EVバス」190台を廃棄方針",
       "link": "https://news.yahoo.co.jp/pickup/6607573?source=rss",
       "pubDate": "2026-12-25T07:33:36.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 千葉・松戸市が総合案内用の「AI市長」実証へ　市役所庁舎移転に向け案内円滑化",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004411/",
-      "pubDate": "2026-12-25T07:24:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] 天使と悪魔が商談を議論、付箋紙の嘘を見抜く――AI活用を競うQlikデータソン受賞6作品",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/25/2000004392/",
-      "pubDate": "2026-12-25T06:52:50.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "上皇ご夫妻 新年一般参賀見合わせ",
-      "link": "https://news.yahoo.co.jp/pickup/6607565?source=rss",
-      "pubDate": "2026-12-25T06:45:32.000Z"
     },
     {
       "category": "科学",
