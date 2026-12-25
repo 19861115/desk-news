@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-25T07:01:05.683Z",
+  "updatedAt": "2026-12-25T07:15:42.951Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "「自由党」正式発足 党首に羽田氏",
+      "link": "https://news.yahoo.co.jp/pickup/6607567?source=rss",
+      "pubDate": "2026-12-25T07:13:51.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -152,14 +160,6 @@
       "title": "欧州27年は選挙イヤー 焦点は",
       "link": "https://news.yahoo.co.jp/pickup/6607533?source=rss",
       "pubDate": "2026-12-25T02:33:39.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "防衛費急増 過去最大13兆円超",
-      "link": "https://news.yahoo.co.jp/pickup/6607531?source=rss",
-      "pubDate": "2026-12-25T01:56:20.000Z"
     },
     {
       "category": "国際",
