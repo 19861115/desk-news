@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-25T08:15:45.558Z",
+  "updatedAt": "2026-12-25T08:30:54.763Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "大手冬ボーナス 平均104万9千円",
+      "link": "https://news.yahoo.co.jp/pickup/6607579?source=rss",
+      "pubDate": "2026-12-25T08:28:29.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -144,14 +152,6 @@
       "title": "大人用ランドセル なぜ注目集まる",
       "link": "https://news.yahoo.co.jp/pickup/6607550?source=rss",
       "pubDate": "2026-12-25T03:49:21.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "利上げ 若者の住宅ローン事情変化",
-      "link": "https://news.yahoo.co.jp/pickup/6607547?source=rss",
-      "pubDate": "2026-12-25T03:23:10.000Z"
     },
     {
       "category": "科学",
