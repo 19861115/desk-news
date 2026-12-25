@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-25T01:01:01.806Z",
+  "updatedAt": "2026-12-25T01:15:42.392Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "不適切行為どこから 迷う保育現場",
+      "link": "https://news.yahoo.co.jp/pickup/6607526?source=rss",
+      "pubDate": "2026-12-25T01:02:48.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "一般会計歳出151.7兆円 閣議決定",
+      "link": "https://news.yahoo.co.jp/pickup/6607527?source=rss",
+      "pubDate": "2026-12-25T01:02:23.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -114,14 +130,6 @@
       "pubDate": "2026-12-24T22:38:12.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "広く雨や雪 寒いクリスマスに",
-      "link": "https://news.yahoo.co.jp/pickup/6607501?source=rss",
-      "pubDate": "2026-12-24T22:29:32.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -136,14 +144,6 @@
       "title": "紹興酒 本場の中国で復権の兆し",
       "link": "https://news.yahoo.co.jp/pickup/6607498?source=rss",
       "pubDate": "2026-12-24T21:56:38.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "きょうから日本版DBS 当面書類で",
-      "link": "https://news.yahoo.co.jp/pickup/6607497?source=rss",
-      "pubDate": "2026-12-24T21:47:07.000Z"
     },
     {
       "category": "経済",
