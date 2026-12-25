@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-25T06:45:42.098Z",
+  "updatedAt": "2026-12-25T07:01:05.683Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 天使と悪魔が商談を議論、付箋紙の嘘を見抜く――AI活用を競うQlikデータソン受賞6作品",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/25/2000004392/",
+      "pubDate": "2026-12-25T06:52:50.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "上皇ご夫妻 新年一般参賀見合わせ",
+      "link": "https://news.yahoo.co.jp/pickup/6607565?source=rss",
+      "pubDate": "2026-12-25T06:45:32.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] マイナポータルの「電子申請システム」に不正アクセス　現時点で約30万人の情報漏えいの疑い",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news087.html",
+      "pubDate": "2026-12-25T06:45:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
+      "pubDate": "2026-12-25T06:35:00.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -18,14 +50,6 @@
       "pubDate": "2026-12-25T05:30:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] MapFan30周年の節目に新サイト誕生　街の新たな魅力やトレンドに出会える「Commu-city」とは",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news081.html",
-      "pubDate": "2026-12-25T05:16:00.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -34,28 +58,12 @@
       "pubDate": "2026-12-25T05:09:14.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 刑事手続きデジタル化の新システム　弁護士の利用開始を延期　最高裁が追加でサイバー対策",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
-      "pubDate": "2026-12-25T05:07:07.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "マイナポータル 30万人分漏えいか",
       "link": "https://news.yahoo.co.jp/pickup/6607560?source=rss",
       "pubDate": "2026-12-25T05:00:45.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 手のひらサイズのAIペット「ELFy（エルフィ）」がMakuakeで先行販売　月額費用なしで会話と育成を楽しめる",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news078.html",
-      "pubDate": "2026-12-25T05:00:00.000Z"
     },
     {
       "category": "国内",
@@ -152,14 +160,6 @@
       "title": "防衛費急増 過去最大13兆円超",
       "link": "https://news.yahoo.co.jp/pickup/6607531?source=rss",
       "pubDate": "2026-12-25T01:56:20.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "一般会計歳出151.6兆円 閣議決定",
-      "link": "https://news.yahoo.co.jp/pickup/6607529?source=rss",
-      "pubDate": "2026-12-25T01:31:49.000Z"
     },
     {
       "category": "国際",
