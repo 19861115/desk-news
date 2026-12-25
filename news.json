@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-25T03:15:39.843Z",
+  "updatedAt": "2026-12-25T03:30:54.887Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "利上げ 若者の住宅ローン事情変化",
+      "link": "https://news.yahoo.co.jp/pickup/6607547?source=rss",
+      "pubDate": "2026-12-25T03:23:10.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "深刻「見えないホームレス」問題",
+      "link": "https://news.yahoo.co.jp/pickup/6607546?source=rss",
+      "pubDate": "2026-12-25T03:21:36.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] メルカリが携帯事業から撤退　「ギガ個人間売買」は不発、今後どうなる？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news091.html",
+      "pubDate": "2026-12-25T03:15:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -21,17 +45,33 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「楽天ペイ」全iOSで一部機能停止　残高の銀行出金など　iOS 26未満はチャージも不可",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004403/",
-      "pubDate": "2026-12-25T02:56:02.000Z"
+      "title": "[ITmedia PC USER] LGの大画面／軽量ノートPC「LG gram Pro」に新モデル　Core Ultra 7 355H／Ryzen AI 7 450搭載でAI処理性能を向上",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news073.html",
+      "pubDate": "2026-12-25T03:00:00.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "利上げ 20-30代への影響識者指摘",
-      "link": "https://news.yahoo.co.jp/pickup/6607538?source=rss",
-      "pubDate": "2026-12-25T02:55:46.000Z"
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 天使と悪魔が商談を議論、付箋紙の嘘を見抜く――AI活用を競うQlikデータソン受賞6作品",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/25/2000004392/",
+      "pubDate": "2026-12-25T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 視度調整付きARグラス「Rokid Max 2」を試す　PCやスマホ、ゲーム機でどこまで使える？",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news065.html",
+      "pubDate": "2026-12-25T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+      "pubDate": "2026-12-25T03:00:00.000Z"
     },
     {
       "category": "科学",
@@ -58,14 +98,6 @@
       "pubDate": "2026-12-25T02:31:52.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ASUS JAPANが「株式会社」から「合同会社」に　事業内容などに変更はなし",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news070.html",
-      "pubDate": "2026-12-25T02:30:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -74,36 +106,12 @@
       "pubDate": "2026-12-25T01:56:20.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 老舗ISP「ベッコアメ」終了へ　32年の歴史に幕　「設備老朽化」で　GMOインターネットが発表",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004401/",
-      "pubDate": "2026-12-25T01:55:50.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
-      "pubDate": "2026-12-25T01:38:45.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "一般会計歳出151.6兆円 閣議決定",
       "link": "https://news.yahoo.co.jp/pickup/6607529?source=rss",
       "pubDate": "2026-12-25T01:31:49.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「GMOイエラエ」上場承認　「ネットのセキュリティもGMO」の中核、連結から外し「独立性尊重」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004398/",
-      "pubDate": "2026-12-25T01:29:51.000Z"
     },
     {
       "category": "国内",
@@ -168,14 +176,6 @@
       "title": "メタのAI眼鏡 オランダで販売禁止",
       "link": "https://news.yahoo.co.jp/pickup/6607504?source=rss",
       "pubDate": "2026-12-24T23:11:14.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "建設労働者の「退職金」転売横行",
-      "link": "https://news.yahoo.co.jp/pickup/6607500?source=rss",
-      "pubDate": "2026-12-24T22:15:57.000Z"
     },
     {
       "category": "IT",
