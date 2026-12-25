@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-25T07:45:41.431Z",
+  "updatedAt": "2026-12-25T08:01:08.863Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "中継 後発地震情報終了で記者会見",
+      "link": "https://news.yahoo.co.jp/pickup/6607574?source=rss",
+      "pubDate": "2026-12-25T07:56:59.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "セカスト通販漏えい クレカ全桁も",
+      "link": "https://news.yahoo.co.jp/pickup/6607576?source=rss",
+      "pubDate": "2026-12-25T07:52:39.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ASUSがROGブランド20周年記念のフルタワーゲーミングPC「ROG G1000 Edition 20」を発表　220万円を想定",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news085.html",
+      "pubDate": "2026-12-25T07:40:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -8,6 +32,14 @@
       "title": "ANA国内線「翼の王国」搭載再開",
       "link": "https://news.yahoo.co.jp/pickup/6607571?source=rss",
       "pubDate": "2026-12-25T07:39:45.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「iPad mini（A20 Pro）」の実力検証　有機EL採用でスマホ並みの軽さに、11万9800円～の価値はある？",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news092.html",
+      "pubDate": "2026-12-25T07:36:00.000Z"
     },
     {
       "category": "経済",
@@ -56,22 +88,6 @@
       "title": "[ITmedia Mobile] マイナポータルの「電子申請システム」に不正アクセス　現時点で約30万人の情報漏えいの疑い",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news087.html",
       "pubDate": "2026-12-25T06:45:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
-      "pubDate": "2026-12-25T06:35:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 「AIのPC操作は遅い」を覆す──OpenAI「Skydive」を試して分かった“人間以上の速さ”とコストの壁",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news084.html",
-      "pubDate": "2026-12-25T06:15:00.000Z"
     },
     {
       "category": "科学",
@@ -136,14 +152,6 @@
       "title": "利上げ 若者の住宅ローン事情変化",
       "link": "https://news.yahoo.co.jp/pickup/6607547?source=rss",
       "pubDate": "2026-12-25T03:23:10.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "思いやり予算 負担額大幅増で合意",
-      "link": "https://news.yahoo.co.jp/pickup/6607544?source=rss",
-      "pubDate": "2026-12-25T03:09:39.000Z"
     },
     {
       "category": "科学",
@@ -216,14 +224,6 @@
       "title": "もやもや病 解明の手がかり発見",
       "link": "https://news.yahoo.co.jp/pickup/6607479?source=rss",
       "pubDate": "2026-12-24T12:21:55.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "GMO 停止のFX関連サービス終了",
-      "link": "https://news.yahoo.co.jp/pickup/6607477?source=rss",
-      "pubDate": "2026-12-24T12:02:37.000Z"
     },
     {
       "category": "科学",
