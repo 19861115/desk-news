@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:45:40.447Z",
+  "updatedAt": "2026-12-25T05:01:07.289Z",
   "items": [
     {
       "category": "国内",
@@ -26,6 +26,14 @@
       "pubDate": "2026-12-25T04:40:35.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
+      "pubDate": "2026-12-25T04:30:37.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -45,9 +53,9 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
-      "pubDate": "2026-12-25T04:05:00.000Z"
+      "title": "[ITmedia PC USER] サンワサプライのICカードリーダーが「Arm版Windows 11」に対応　Snapdragon搭載PCで利用可能に",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news074.html",
+      "pubDate": "2026-12-25T04:15:00.000Z"
     },
     {
       "category": "経済",
@@ -96,14 +104,6 @@
       "title": "深刻「見えないホームレス」問題",
       "link": "https://news.yahoo.co.jp/pickup/6607546?source=rss",
       "pubDate": "2026-12-25T03:21:36.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] メルカリが携帯事業から撤退　「ギガ個人間売買」は不発、今後どうなる？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/24/news091.html",
-      "pubDate": "2026-12-25T03:15:00.000Z"
     },
     {
       "category": "国内",
