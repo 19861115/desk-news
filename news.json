@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:45:41.204Z",
+  "updatedAt": "2026-12-25T01:01:01.806Z",
   "items": [
     {
       "category": "国際",
@@ -8,6 +8,14 @@
       "title": "露 日本企業社長ら16人入国禁止に",
       "link": "https://news.yahoo.co.jp/pickup/6607519?source=rss",
       "pubDate": "2026-12-25T00:37:26.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] オランダ裁判所、MetaのAIグラスの販売を禁止　プライバシー侵害とGDPR違反で",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004397/",
+      "pubDate": "2026-12-25T00:35:14.000Z"
     },
     {
       "category": "経済",
@@ -29,7 +37,15 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] スーパーの惣菜売り場のライバルは牛丼チェーンに？　食品の消費税1％で変わる小売と外食",
+      "title": "[ITmedia ビジネスオンライン] 食品の消費税1％、小売はどう備える？　本当の山場は2029年4月「一斉値上げ」のタイミング",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news011.html",
+      "pubDate": "2026-12-25T00:15:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] スーパーの総菜売り場のライバルは牛丼チェーンに？　食品の消費税1％で変わる小売と外食",
       "link": "https://www.itmedia.co.jp/business/articles/2612/25/news010.html",
       "pubDate": "2026-12-25T00:15:00.000Z"
     },
@@ -66,28 +82,12 @@
       "pubDate": "2026-12-25T00:04:56.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] “ギガ売買”できる「メルカリモバイル」終了　わずか2年4カ月と短命に終わる",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004395/",
-      "pubDate": "2026-12-24T23:46:26.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "歌会始の儀 入選者に13歳中学生",
       "link": "https://news.yahoo.co.jp/pickup/6607509?source=rss",
       "pubDate": "2026-12-24T23:43:33.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] メタの最新AI「Muse」、予約や購入を代行　安全考慮し年齢確認「インスタより強化」",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/25/2000004394/",
-      "pubDate": "2026-12-24T23:34:27.000Z"
     },
     {
       "category": "国際",
