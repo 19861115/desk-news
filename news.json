@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-25T00:01:04.975Z",
+  "updatedAt": "2026-12-25T00:15:43.573Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "学校裁量で教育課程編成へ 答申",
+      "link": "https://news.yahoo.co.jp/pickup/6607518?source=rss",
+      "pubDate": "2026-12-25T00:11:33.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "コンゴ首都で洪水 100人超が死亡",
+      "link": "https://news.yahoo.co.jp/pickup/6607516?source=rss",
+      "pubDate": "2026-12-25T00:04:56.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -104,14 +120,6 @@
       "title": "きょうから日本版DBS 当面書類で",
       "link": "https://news.yahoo.co.jp/pickup/6607497?source=rss",
       "pubDate": "2026-12-24T21:47:07.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "特別防衛監察 犯罪性の矮小化指摘",
-      "link": "https://news.yahoo.co.jp/pickup/6607496?source=rss",
-      "pubDate": "2026-12-24T21:34:36.000Z"
     },
     {
       "category": "経済",
@@ -232,14 +240,6 @@
       "title": "トランプ氏 イーストウッド氏追悼",
       "link": "https://news.yahoo.co.jp/pickup/6607402?source=rss",
       "pubDate": "2026-12-24T00:36:33.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "サンタクロース 北欧から出発",
-      "link": "https://news.yahoo.co.jp/pickup/6607401?source=rss",
-      "pubDate": "2026-12-24T00:18:53.000Z"
     },
     {
       "category": "科学",
