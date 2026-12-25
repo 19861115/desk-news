@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-25T03:45:46.253Z",
+  "updatedAt": "2026-12-25T04:00:59.026Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "崎陽軒 シウマイ弁当値上げへ",
+      "link": "https://news.yahoo.co.jp/pickup/6607551?source=rss",
+      "pubDate": "2026-12-25T03:55:53.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "大人用ランドセル なぜ注目集まる",
+      "link": "https://news.yahoo.co.jp/pickup/6607550?source=rss",
+      "pubDate": "2026-12-25T03:49:21.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
+      "pubDate": "2026-12-25T03:49:11.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 通話／SMS特化の「INFOBAR ZERO」発売記念、セカンドナンバーを最大4カ月無料に　ローソンでも販売",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news075.html",
+      "pubDate": "2026-12-25T03:24:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -58,22 +90,6 @@
       "pubDate": "2026-12-25T03:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 視度調整付きARグラス「Rokid Max 2」を試す　PCやスマホ、ゲーム機でどこまで使える？",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news065.html",
-      "pubDate": "2026-12-25T03:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
-      "pubDate": "2026-12-25T03:00:00.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -88,14 +104,6 @@
       "title": "欧州27年は選挙イヤー 焦点は",
       "link": "https://news.yahoo.co.jp/pickup/6607533?source=rss",
       "pubDate": "2026-12-25T02:33:39.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "電車内「編み物」賛否 JR東回答",
-      "link": "https://news.yahoo.co.jp/pickup/6607535?source=rss",
-      "pubDate": "2026-12-25T02:31:52.000Z"
     },
     {
       "category": "国内",
@@ -128,14 +136,6 @@
       "title": "露 日本企業社長ら16人入国禁止に",
       "link": "https://news.yahoo.co.jp/pickup/6607519?source=rss",
       "pubDate": "2026-12-25T00:37:26.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ファストリ初任給40万円 27年入社",
-      "link": "https://news.yahoo.co.jp/pickup/6607522?source=rss",
-      "pubDate": "2026-12-25T00:32:40.000Z"
     },
     {
       "category": "国際",
