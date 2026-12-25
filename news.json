@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-25T09:45:44.700Z",
+  "updatedAt": "2026-12-25T10:01:05.127Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "ストーカーにGPS実証 予算案計上",
+      "link": "https://news.yahoo.co.jp/pickup/6607585?source=rss",
+      "pubDate": "2026-12-25T09:55:34.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -61,17 +69,17 @@
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
-      "title": "中継 私的訓練巡り防衛相が会見",
-      "link": "https://news.yahoo.co.jp/pickup/6607584?source=rss",
-      "pubDate": "2026-12-25T08:39:36.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
       "title": "医師の信念 社会に出すまでが治療",
       "link": "https://news.yahoo.co.jp/pickup/6607580?source=rss",
       "pubDate": "2026-12-25T08:31:37.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「OPPO Reno16 5G」がIIJmioにMNPで3万円割引、5万9800円に【スマホお得情報】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news072.html",
+      "pubDate": "2026-12-25T08:30:00.000Z"
     },
     {
       "category": "経済",
@@ -90,28 +98,20 @@
       "pubDate": "2026-12-25T08:06:01.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 10代は「PayPay経済圏」、20代以降は「楽天経済圏」を意識　きっかけは？　MMDが調査",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news079.html",
+      "pubDate": "2026-12-25T08:01:00.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "セカスト通販漏えい クレカ全桁も",
       "link": "https://news.yahoo.co.jp/pickup/6607576?source=rss",
       "pubDate": "2026-12-25T07:52:39.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] ASUSがROGブランド20周年記念のフルタワーゲーミングPC「ROG G1000 Edition 20」を発表　220万円を想定",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news085.html",
-      "pubDate": "2026-12-25T07:40:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「iPad mini（A20 Pro）」の実力検証　有機EL採用でスマホ並みの軽さに、11万9800円～の価値はある？",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news092.html",
-      "pubDate": "2026-12-25T07:36:00.000Z"
     },
     {
       "category": "経済",
