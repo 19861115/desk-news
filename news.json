@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-25T01:15:42.392Z",
+  "updatedAt": "2026-12-25T01:30:57.118Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "pubDate": "2026-12-25T01:04:20.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -16,6 +24,30 @@
       "title": "一般会計歳出151.7兆円 閣議決定",
       "link": "https://news.yahoo.co.jp/pickup/6607527?source=rss",
       "pubDate": "2026-12-25T01:02:23.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 【ITmedia Mobile25周年祝辞】オプテージ：異色のKDDI回線から130万回線へ　レッドオーシャンで光る「mineoらしさ」",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news063.html",
+      "pubDate": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 約4.1型カバーディスプレイ搭載　縦折りスマホ「Galaxy Z Flip7（512GB）」がAmazonで最大12％オフ",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news059.html",
+      "pubDate": "2026-12-25T01:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] DeNAでさえ苦戦した　「AIで生まれた余力」、どう再配分するか問題を考える",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
+      "pubDate": "2026-12-25T01:00:00.000Z"
     },
     {
       "category": "国際",
@@ -48,38 +80,6 @@
       "title": "ローマ教皇 聖夜のミサで祈り",
       "link": "https://news.yahoo.co.jp/pickup/6607520?source=rss",
       "pubDate": "2026-12-25T00:31:56.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 食品の消費税1％、小売はどう備える？　本当の山場は2029年4月「一斉値上げ」のタイミング",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news011.html",
-      "pubDate": "2026-12-25T00:15:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] スーパーの総菜売り場のライバルは牛丼チェーンに？　食品の消費税1％で変わる小売と外食",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/25/news010.html",
-      "pubDate": "2026-12-25T00:15:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] サカタのタネ、基幹刷新に200超のAIエージェントを活用　実装着手から約6カ月で先行稼働",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news036.html",
-      "pubDate": "2026-12-25T00:15:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 不正取引被害の「お名前.com」FX用VPS終了　ユーザー領域内に不正プログラム、データ返却不能",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004396/",
-      "pubDate": "2026-12-25T00:13:44.000Z"
     },
     {
       "category": "国内",
