@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-25T02:45:43.808Z",
+  "updatedAt": "2026-12-25T03:01:01.902Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「楽天ペイ」全iOSで一部機能停止　残高の銀行出金など　iOS 26未満はチャージも不可",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004403/",
+      "pubDate": "2026-12-25T02:56:02.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "利上げ 20-30代への影響識者指摘",
+      "link": "https://news.yahoo.co.jp/pickup/6607538?source=rss",
+      "pubDate": "2026-12-25T02:55:46.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "最新ゲーム字小さい? 中高年に壁",
+      "link": "https://news.yahoo.co.jp/pickup/6607539?source=rss",
+      "pubDate": "2026-12-25T02:55:19.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -16,6 +40,14 @@
       "title": "電車内「編み物」賛否 JR東回答",
       "link": "https://news.yahoo.co.jp/pickup/6607535?source=rss",
       "pubDate": "2026-12-25T02:31:52.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] ASUS JAPANが「株式会社」から「合同会社」に　事業内容などに変更はなし",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news070.html",
+      "pubDate": "2026-12-25T02:30:00.000Z"
     },
     {
       "category": "国内",
@@ -56,22 +88,6 @@
       "title": "[ITmedia News] 「GMOイエラエ」上場承認　「ネットのセキュリティもGMO」の中核、連結から外し「独立性尊重」",
       "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004398/",
       "pubDate": "2026-12-25T01:29:51.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 手の届くハイエンド「arrows Alpha2」実機レビュー　先代からの進化点と“買い”の判断基準",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news069.html",
-      "pubDate": "2026-12-25T01:15:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
-      "pubDate": "2026-12-25T01:04:20.000Z"
     },
     {
       "category": "国内",
@@ -178,14 +194,6 @@
       "pubDate": "2026-12-24T12:21:55.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "京成押上線 25日か26日再開目指す",
-      "link": "https://news.yahoo.co.jp/pickup/6607478?source=rss",
-      "pubDate": "2026-12-24T12:04:51.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -248,14 +256,6 @@
       "title": "ミヤマクワガタ352日生存 日本新",
       "link": "https://news.yahoo.co.jp/pickup/6607396?source=rss",
       "pubDate": "2026-12-23T23:35:13.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "福島廃炉 カギはAIロボットの開発",
-      "link": "https://news.yahoo.co.jp/pickup/6607353?source=rss",
-      "pubDate": "2026-12-23T13:09:21.000Z"
     },
     {
       "category": "デジカメinfo",
