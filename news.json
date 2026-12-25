@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-25T05:15:43.214Z",
+  "updatedAt": "2026-12-25T05:30:54.824Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] MapFan30周年の節目に新サイト誕生　街の新たな魅力やトレンドに出会える「Commu-city」とは",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news081.html",
+      "pubDate": "2026-12-25T05:16:00.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -10,12 +18,28 @@
       "pubDate": "2026-12-25T05:09:14.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 刑事手続きデジタル化の新システム　弁護士の利用開始を延期　最高裁が追加でサイバー対策",
+      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
+      "pubDate": "2026-12-25T05:07:07.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "マイナポータル 30万人分漏えいか",
       "link": "https://news.yahoo.co.jp/pickup/6607560?source=rss",
       "pubDate": "2026-12-25T05:00:45.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 手のひらサイズのAIペット「ELFy（エルフィ）」がMakuakeで先行販売　月額費用なしで会話と育成を楽しめる",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news078.html",
+      "pubDate": "2026-12-25T05:00:00.000Z"
     },
     {
       "category": "国内",
@@ -66,14 +90,6 @@
       "pubDate": "2026-12-25T04:15:28.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] サンワサプライのICカードリーダーが「Arm版Windows 11」に対応　Snapdragon搭載PCで利用可能に",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news074.html",
-      "pubDate": "2026-12-25T04:15:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -88,22 +104,6 @@
       "title": "大人用ランドセル なぜ注目集まる",
       "link": "https://news.yahoo.co.jp/pickup/6607550?source=rss",
       "pubDate": "2026-12-25T03:49:21.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
-      "pubDate": "2026-12-25T03:49:11.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 通話／SMS特化の「INFOBAR ZERO」発売記念、セカンドナンバーを最大4カ月無料に　ローソンでも販売",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news075.html",
-      "pubDate": "2026-12-25T03:24:00.000Z"
     },
     {
       "category": "経済",
