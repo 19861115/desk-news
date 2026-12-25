@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-25T05:45:44.206Z",
+  "updatedAt": "2026-12-25T06:01:02.493Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 「INFOBAR ZERO」を買った人は気を付けて　“2つ目の電話番号”の設定には別端末が必要",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news083.html",
+      "pubDate": "2026-12-25T05:30:00.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -80,14 +88,6 @@
       "title": "セカスト カード番号などが漏えい",
       "link": "https://news.yahoo.co.jp/pickup/6607553?source=rss",
       "pubDate": "2026-12-25T04:18:01.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] チューリッヒ生命、個人情報など最大150万件漏えい　解約済みや資料請求者も対象",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/",
-      "pubDate": "2026-12-25T04:15:28.000Z"
     },
     {
       "category": "経済",
