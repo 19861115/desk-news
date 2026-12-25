@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-25T00:30:54.546Z",
+  "updatedAt": "2026-12-25T00:45:41.204Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "露 日本企業社長ら16人入国禁止に",
+      "link": "https://news.yahoo.co.jp/pickup/6607519?source=rss",
+      "pubDate": "2026-12-25T00:37:26.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ファストリ初任給40万円 27年入社",
+      "link": "https://news.yahoo.co.jp/pickup/6607522?source=rss",
+      "pubDate": "2026-12-25T00:32:40.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "ローマ教皇 聖夜のミサで祈り",
+      "link": "https://news.yahoo.co.jp/pickup/6607520?source=rss",
+      "pubDate": "2026-12-25T00:31:56.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -210,36 +234,12 @@
       "pubDate": "2026-12-24T09:20:33.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ホンダ 日産に資本提携含め打診",
-      "link": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
-      "pubDate": "2026-12-24T08:44:48.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
       "title": "パナソニック、富士フイルム、キヤノンが認証機関に未発表カメラを登録（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/post-1979.html",
       "pubDate": "2026-12-24T05:04:54.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "拘束記者と日本大使館3回目の面会",
-      "link": "https://news.yahoo.co.jp/pickup/6607422?source=rss",
-      "pubDate": "2026-12-24T04:17:54.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "トランプ氏 イーストウッド氏追悼",
-      "link": "https://news.yahoo.co.jp/pickup/6607402?source=rss",
-      "pubDate": "2026-12-24T00:36:33.000Z"
     },
     {
       "category": "科学",
