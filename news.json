@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:30:52.435Z",
+  "updatedAt": "2026-12-25T10:45:48.703Z",
   "items": [
     {
       "category": "ITmedia",
@@ -80,14 +80,6 @@
       "title": "[ITmedia Mobile] auの「iPhone 17e（512GB）」がMNPで2年間47円に　2027年1月11日まで",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/25/news094.html",
       "pubDate": "2026-12-25T08:47:00.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "登場が噂されているニコンの新製品リスト（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1980.html",
-      "pubDate": "2026-12-25T08:45:54.000Z"
     },
     {
       "category": "国内",
@@ -242,44 +234,12 @@
       "pubDate": "2026-12-24T10:52:19.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが2027年に発表する新製品は？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7ciii7crii2027.html",
-      "pubDate": "2026-12-24T10:27:22.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "天気予報巡る制度 米と日本で違い",
       "link": "https://news.yahoo.co.jp/pickup/6607456?source=rss",
       "pubDate": "2026-12-24T10:19:55.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニック、富士フイルム、キヤノンが認証機関に未発表カメラを登録（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1979.html",
-      "pubDate": "2026-12-24T05:04:54.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンがクラシックデザインの非常に小さいフルサイズカメラを発表？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1978.html",
-      "pubDate": "2026-12-23T04:56:10.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニーが2027年初めにαに関する3回の新製品発表を行う？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/20273.html",
-      "pubDate": "2026-12-23T04:12:14.000Z"
     }
   ]
 }
