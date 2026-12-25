@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-25T07:30:53.327Z",
+  "updatedAt": "2026-12-25T07:45:41.431Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ANA国内線「翼の王国」搭載再開",
+      "link": "https://news.yahoo.co.jp/pickup/6607571?source=rss",
+      "pubDate": "2026-12-25T07:39:45.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "「万博EVバス」190台を廃棄方針",
+      "link": "https://news.yahoo.co.jp/pickup/6607573?source=rss",
+      "pubDate": "2026-12-25T07:33:36.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -101,14 +117,6 @@
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
-      "title": "セカスト カード番号などが漏えい",
-      "link": "https://news.yahoo.co.jp/pickup/6607553?source=rss",
-      "pubDate": "2026-12-25T04:18:01.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
       "title": "崎陽軒 シウマイ弁当値上げへ",
       "link": "https://news.yahoo.co.jp/pickup/6607551?source=rss",
       "pubDate": "2026-12-25T03:55:53.000Z"
@@ -128,14 +136,6 @@
       "title": "利上げ 若者の住宅ローン事情変化",
       "link": "https://news.yahoo.co.jp/pickup/6607547?source=rss",
       "pubDate": "2026-12-25T03:23:10.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "深刻「見えないホームレス」問題",
-      "link": "https://news.yahoo.co.jp/pickup/6607546?source=rss",
-      "pubDate": "2026-12-25T03:21:36.000Z"
     },
     {
       "category": "国内",
