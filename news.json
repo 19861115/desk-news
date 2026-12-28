@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-28T08:45:45.645Z",
+  "updatedAt": "2026-12-28T09:01:07.215Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「AI台頭」加速で「将来仕事を奪われる」不安、20代4割　離職には繋がらず　民間調査",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
+      "pubDate": "2026-12-28T08:45:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -16,6 +24,14 @@
       "title": "ハワイで住民流出 住宅価格が高騰",
       "link": "https://news.yahoo.co.jp/pickup/6607935?source=rss",
       "pubDate": "2026-12-28T08:18:43.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] FeliCa対応のミッドレンジ「moto g37j」が27％オフの2万7999円から",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news068.html",
+      "pubDate": "2026-12-28T08:15:00.000Z"
     },
     {
       "category": "経済",
@@ -82,6 +98,14 @@
       "pubDate": "2026-12-28T06:25:29.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 100GBを最長5年間備蓄できる　バッテリーレスの防災用Wi-Fiルーター「AN-S117＋」",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news060.html",
+      "pubDate": "2026-12-28T06:24:00.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -130,36 +154,12 @@
       "pubDate": "2026-12-28T05:13:20.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] “期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証",
-      "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
-      "pubDate": "2026-12-28T05:06:29.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
-      "link": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-      "pubDate": "2026-12-28T05:05:51.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "死刑執行 山下法相「慎重な検討」",
       "link": "https://news.yahoo.co.jp/pickup/6607908?source=rss",
       "pubDate": "2026-12-28T05:02:17.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 生成AI一色の裏で実は大豊作！　2026年にグッと来た「デジタル仕事道具」ベスト5",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/28/news059.html",
-      "pubDate": "2026-12-28T05:00:00.000Z"
     },
     {
       "category": "IT",
