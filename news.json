@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T06:30:55.265Z",
+  "updatedAt": "2026-12-28T06:46:02.951Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "イオンネットスーパー 利用停止",
+      "link": "https://news.yahoo.co.jp/pickup/6607925?source=rss",
+      "pubDate": "2026-12-28T06:34:09.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "常陸宮さまが退院 脳梗塞と診断",
+      "link": "https://news.yahoo.co.jp/pickup/6607927?source=rss",
+      "pubDate": "2026-12-28T06:30:52.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -122,14 +138,6 @@
       "pubDate": "2026-12-28T04:05:07.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "関文科相 辞任の決意は「昨日」",
-      "link": "https://news.yahoo.co.jp/pickup/6607897?source=rss",
-      "pubDate": "2026-12-28T03:16:28.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -224,14 +232,6 @@
       "title": "漏えいした個人情報 売買の実態",
       "link": "https://news.yahoo.co.jp/pickup/6607787?source=rss",
       "pubDate": "2026-12-27T06:11:08.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "AIエージェント 想定しない行動も",
-      "link": "https://news.yahoo.co.jp/pickup/6607788?source=rss",
-      "pubDate": "2026-12-27T06:08:38.000Z"
     },
     {
       "category": "デジカメinfo",
