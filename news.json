@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-27T23:45:48.676Z",
+  "updatedAt": "2026-12-28T00:01:05.440Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "民泊なぜ「公害」に 研究員が解説",
+      "link": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
+      "pubDate": "2026-12-27T23:48:13.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止　小学校の宿題も「メンテ中」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
+      "pubDate": "2026-12-27T23:29:47.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -55,14 +71,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia News] 【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
       "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
-      "pubDate": "2026-12-27T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
       "pubDate": "2026-12-27T23:00:00.000Z"
     },
     {
@@ -168,14 +176,6 @@
       "title": "米で麻雀ブーム 独自ルールも",
       "link": "https://news.yahoo.co.jp/pickup/6607800?source=rss",
       "pubDate": "2026-12-27T07:52:10.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "国内観光客の京都離れ 変化の兆し",
-      "link": "https://news.yahoo.co.jp/pickup/6607793?source=rss",
-      "pubDate": "2026-12-27T07:18:14.000Z"
     },
     {
       "category": "国際",
