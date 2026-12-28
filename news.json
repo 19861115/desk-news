@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T02:15:46.190Z",
+  "updatedAt": "2026-12-28T02:30:55.957Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] クレディセゾン、不正アクセスで顧客情報が一部漏えいか　「組み込みIDの無効化が完全ではなかった」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
+      "pubDate": "2026-12-28T02:22:32.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "海外赴任の妻に同行 30歳で主夫に",
+      "link": "https://news.yahoo.co.jp/pickup/6607891?source=rss",
+      "pubDate": "2026-12-28T02:19:06.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -50,14 +66,6 @@
       "pubDate": "2026-12-28T01:00:00.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "植松聖死刑囚含む2人の死刑執行",
-      "link": "https://news.yahoo.co.jp/pickup/6607885?source=rss",
-      "pubDate": "2026-12-28T00:50:37.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
@@ -88,14 +96,6 @@
       "title": "半導体輸出規制 米大統領が容認へ",
       "link": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
       "pubDate": "2026-12-28T00:08:17.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] モンストの会社が、なぜ競輪に？　MIXIのスポーツ事業が売り上げの柱に育ったワケ",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/28/news010.html",
-      "pubDate": "2026-12-28T00:00:00.000Z"
     },
     {
       "category": "経済",
