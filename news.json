@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T01:45:57.882Z",
+  "updatedAt": "2026-12-28T02:01:06.596Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "植松死刑囚 11月に3度目再審請求",
+      "link": "https://news.yahoo.co.jp/pickup/6607888?source=rss",
+      "pubDate": "2026-12-28T01:58:50.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "関文科相が辞任 事実上の更迭",
+      "link": "https://news.yahoo.co.jp/pickup/6607889?source=rss",
+      "pubDate": "2026-12-28T01:55:18.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -26,6 +42,14 @@
       "pubDate": "2026-12-28T01:00:00.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] au販売ランキング：「iPhone 17」が3カ月ぶりに首位、「AQUOS sense10」は10位から4位に【2026年11月】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/26/news012.html",
+      "pubDate": "2026-12-28T01:00:00.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -40,14 +64,6 @@
       "title": "[ITmedia エグゼクティブ] 地域商品券で返礼「旅先（おでかけ）納税」急成長　高級リゾートや町中華、帰省先でも…",
       "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/28/2000004448/",
       "pubDate": "2026-12-28T00:41:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "関文科相 首相に辞表を提出",
-      "link": "https://news.yahoo.co.jp/pickup/6607884?source=rss",
-      "pubDate": "2026-12-28T00:39:05.000Z"
     },
     {
       "category": "ITmedia",
@@ -90,28 +106,12 @@
       "pubDate": "2026-12-27T23:48:13.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止　小学校の宿題も「メンテ中」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
-      "pubDate": "2026-12-27T23:29:47.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
       "title": "パリ百貨店BHV 170年の歴史に幕",
       "link": "https://news.yahoo.co.jp/pickup/6607870?source=rss",
       "pubDate": "2026-12-27T23:25:05.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "施設外分娩 24年に全国で651件",
-      "link": "https://news.yahoo.co.jp/pickup/6607869?source=rss",
-      "pubDate": "2026-12-27T23:22:52.000Z"
     },
     {
       "category": "科学",
@@ -218,6 +218,14 @@
       "pubDate": "2026-12-27T06:08:38.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/k-9.html",
+      "pubDate": "2026-12-27T04:29:31.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +248,38 @@
       "title": "Anthropic広報が明かす AI実践術",
       "link": "https://news.yahoo.co.jp/pickup/6607707?source=rss",
       "pubDate": "2026-12-26T11:00:39.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ヨドバシの12月上期のランキングで「α7V」「α7CII」がワンツー、「PEN」はランク外に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/127v7ciipen.html",
+      "pubDate": "2026-12-26T10:47:11.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニック「LUMIX S1H」がディスコンに（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/lumix-s1h-1.html",
+      "pubDate": "2026-12-26T09:53:49.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "登場が噂されているニコンの新製品リスト（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1980.html",
+      "pubDate": "2026-12-25T08:45:54.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニーが2027年に発表する新製品は？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7ciii7crii2027.html",
+      "pubDate": "2026-12-24T10:27:22.000Z"
     }
   ]
 }
