@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-28T00:30:58.385Z",
+  "updatedAt": "2026-12-28T00:45:44.078Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "関文科相 首相に辞表を提出",
+      "link": "https://news.yahoo.co.jp/pickup/6607884?source=rss",
+      "pubDate": "2026-12-28T00:39:05.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -208,14 +216,6 @@
       "title": "AIエージェント 想定しない行動も",
       "link": "https://news.yahoo.co.jp/pickup/6607788?source=rss",
       "pubDate": "2026-12-27T06:08:38.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "16歳で首損傷 後遺症続く41歳の今",
-      "link": "https://news.yahoo.co.jp/pickup/6607782?source=rss",
-      "pubDate": "2026-12-27T05:10:35.000Z"
     },
     {
       "category": "デジカメinfo",
