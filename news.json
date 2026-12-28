@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-28T06:15:45.028Z",
+  "updatedAt": "2026-12-28T06:30:55.265Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "おにぎり店「ぼんご」女将の半生",
+      "link": "https://news.yahoo.co.jp/pickup/6607926?source=rss",
+      "pubDate": "2026-12-28T06:25:29.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "植松死刑囚執行巡り 代理人が批判",
+      "link": "https://news.yahoo.co.jp/pickup/6607921?source=rss",
+      "pubDate": "2026-12-28T06:19:29.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "LNG船の国内建造再開へ 国が支援",
+      "link": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
+      "pubDate": "2026-12-28T06:18:35.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -10,20 +34,20 @@
       "pubDate": "2026-12-28T06:11:03.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] AIエージェントの成果物、8割が「人が手直し」　想定外の挙動への対策は",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news015.html",
+      "pubDate": "2026-12-28T06:00:00.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "松屋 年末年始期間のみ値上げ",
       "link": "https://news.yahoo.co.jp/pickup/6607915?source=rss",
       "pubDate": "2026-12-28T05:29:55.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "行列できるおにぎり店 女将の半生",
-      "link": "https://news.yahoo.co.jp/pickup/6607914?source=rss",
-      "pubDate": "2026-12-28T05:24:33.000Z"
     },
     {
       "category": "国内",
@@ -106,22 +130,6 @@
       "pubDate": "2026-12-28T03:16:28.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 40万円のRTX 5080など5製品――MSIの40周年記念「DRACO EPIC EDITION」が年末のアキバに登場",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/28/news056.html",
-      "pubDate": "2026-12-28T03:00:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "関文科相辞任 後任に高階恵美子氏",
-      "link": "https://news.yahoo.co.jp/pickup/6607894?source=rss",
-      "pubDate": "2026-12-28T02:54:49.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -176,14 +184,6 @@
       "title": "スクイーズなど 今年の流行その後",
       "link": "https://news.yahoo.co.jp/pickup/6607849?source=rss",
       "pubDate": "2026-12-27T13:55:08.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "三井住友FG 印大手銀の買収検討",
-      "link": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
-      "pubDate": "2026-12-27T13:41:55.000Z"
     },
     {
       "category": "国際",
