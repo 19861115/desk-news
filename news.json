@@ -1,13 +1,173 @@
 {
-  "updatedAt": "2026-12-28T11:45:44.110Z",
+  "updatedAt": "2026-12-28T23:01:03.811Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "コミケに長蛇の列 45万人来場想定",
+      "link": "https://news.yahoo.co.jp/pickup/6607999?source=rss",
+      "pubDate": "2026-12-28T22:50:07.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
-      "title": "キューバ政府 米国の攻撃を非難",
-      "link": "https://news.yahoo.co.jp/pickup/6607962?source=rss",
-      "pubDate": "2026-12-28T11:25:28.000Z"
+      "title": "キューバ大統領 威圧下の対話拒否",
+      "link": "https://news.yahoo.co.jp/pickup/6607998?source=rss",
+      "pubDate": "2026-12-28T22:49:25.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "佳子さま32歳 共生社会の実現望む",
+      "link": "https://news.yahoo.co.jp/pickup/6607997?source=rss",
+      "pubDate": "2026-12-28T22:43:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 【話題】企業不正・残業規制緩和・AI普及――注目ニュースから「2027年の働き方」を予想すると……",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/29/news002.html",
+      "pubDate": "2026-12-28T22:29:00.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米大統領 キューバ攻撃の成功強調",
+      "link": "https://news.yahoo.co.jp/pickup/6607992?source=rss",
+      "pubDate": "2026-12-28T22:09:51.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 脱・三日坊主！　MetaのAIエージェント「Muse」にカレンダー・メールを連携して「新年の目標設定」をする方法",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/29/news015.html",
+      "pubDate": "2026-12-28T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 攻撃者の独自ドメイン、9割前後が「DMARC認証成功」　フィッシング月次報告11カ月分で見えた変化",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news026.html",
+      "pubDate": "2026-12-28T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 慕われる“雑談おじさん”を切り捨てた企業の末路　ギスギス職場を救う「見えない貢献」の正体",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/29/news007.html",
+      "pubDate": "2026-12-28T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 【2026年ヒット記事・CX編】AIで激変するマーケティング、現場でいま何が？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/29/news013.html",
+      "pubDate": "2026-12-28T22:00:00.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-3.html",
+      "pubDate": "2026-12-28T15:32:18.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "たかた創業者 息子に経営託した訳",
+      "link": "https://news.yahoo.co.jp/pickup/6607990?source=rss",
+      "pubDate": "2026-12-28T15:05:33.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "キューバ外相 米との外交断絶表明",
+      "link": "https://news.yahoo.co.jp/pickup/6607989?source=rss",
+      "pubDate": "2026-12-28T14:36:37.000Z"
+    },
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "広島のカキ大量死 水質改善影響か",
+      "link": "https://news.yahoo.co.jp/pickup/6607986?source=rss",
+      "pubDate": "2026-12-28T14:09:26.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "植松死刑囚の刑執行 遺族らの願い",
+      "link": "https://news.yahoo.co.jp/pickup/6607977?source=rss",
+      "pubDate": "2026-12-28T13:36:45.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "中国・ロシア キューバ攻撃を非難",
+      "link": "https://news.yahoo.co.jp/pickup/6607981?source=rss",
+      "pubDate": "2026-12-28T13:25:24.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "キューバ大統領 米の攻撃受け訴え",
+      "link": "https://news.yahoo.co.jp/pickup/6607976?source=rss",
+      "pubDate": "2026-12-28T12:59:55.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "死刑執行の西山省三死刑囚とは",
+      "link": "https://news.yahoo.co.jp/pickup/6607975?source=rss",
+      "pubDate": "2026-12-28T12:58:16.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "円下落 一時1ドル162円台後半に",
+      "link": "https://news.yahoo.co.jp/pickup/6607971?source=rss",
+      "pubDate": "2026-12-28T12:22:01.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "文科相辞任 野党側から批判の声",
+      "link": "https://news.yahoo.co.jp/pickup/6607969?source=rss",
+      "pubDate": "2026-12-28T12:16:22.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "宇宙での建築事業始動 竹中工務店",
+      "link": "https://news.yahoo.co.jp/pickup/6607968?source=rss",
+      "pubDate": "2026-12-28T11:53:24.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "元日は全国的に冬の嵐に 注意",
+      "link": "https://news.yahoo.co.jp/pickup/6607967?source=rss",
+      "pubDate": "2026-12-28T11:47:44.000Z"
     },
     {
       "category": "IT",
@@ -18,100 +178,12 @@
       "pubDate": "2026-12-28T10:56:10.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ハバナ住民「6回ほど爆発」米報道",
-      "link": "https://news.yahoo.co.jp/pickup/6607956?source=rss",
-      "pubDate": "2026-12-28T10:37:35.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "AI性暴力 18歳未満時に3.7%被害",
       "link": "https://news.yahoo.co.jp/pickup/6607953?source=rss",
       "pubDate": "2026-12-28T10:20:33.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] auが「Galaxy Z Flip8（256GB）」を値下げ　MNPだと2年4万9300円に【スマホお得情報】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news064.html",
-      "pubDate": "2026-12-28T10:12:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "高市首相 邦人の安全確保を最優先",
-      "link": "https://news.yahoo.co.jp/pickup/6607954?source=rss",
-      "pubDate": "2026-12-28T10:11:54.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「広告を見ただけ」でiPhoneを乗っ取られる？　古いiOS狙う攻撃、なぜ急増　専門家に聞く",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
-      "pubDate": "2026-12-28T10:04:15.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] サイバー攻撃の情報漏えいは前年比約18倍、連絡先は延べ7億9900万件に　MM総研",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news066.html",
-      "pubDate": "2026-12-28T09:53:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 【ITmedia Mobile25周年祝辞】OPPO：日本専用「Reno A」シリーズへの方針転換が成功、先進技術で驚きも",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news071.html",
-      "pubDate": "2026-12-28T09:37:00.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "キューバ指導者に亡命圧力 米報道",
-      "link": "https://news.yahoo.co.jp/pickup/6607948?source=rss",
-      "pubDate": "2026-12-28T09:31:41.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 新幹線のビジネス席「S Work」「TRAIN DESK」って使ってますか？――2026年8月を振り返る",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news069.html",
-      "pubDate": "2026-12-28T09:15:00.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "反撃ならキューバに更なる攻撃 米",
-      "link": "https://news.yahoo.co.jp/pickup/6607942?source=rss",
-      "pubDate": "2026-12-28T08:34:57.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "ハワイで住民流出 住宅価格が高騰",
-      "link": "https://news.yahoo.co.jp/pickup/6607935?source=rss",
-      "pubDate": "2026-12-28T08:18:43.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ハウステンボス 2年ぶり値上げへ",
-      "link": "https://news.yahoo.co.jp/pickup/6607936?source=rss",
-      "pubDate": "2026-12-28T08:03:01.000Z"
     },
     {
       "category": "IT",
@@ -136,62 +208,6 @@
       "title": "イオンネットスーパー 利用停止",
       "link": "https://news.yahoo.co.jp/pickup/6607925?source=rss",
       "pubDate": "2026-12-28T06:34:09.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "常陸宮さまが退院 脳梗塞と診断",
-      "link": "https://news.yahoo.co.jp/pickup/6607927?source=rss",
-      "pubDate": "2026-12-28T06:30:52.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "おにぎり店「ぼんご」女将の半生",
-      "link": "https://news.yahoo.co.jp/pickup/6607926?source=rss",
-      "pubDate": "2026-12-28T06:25:29.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "植松死刑囚執行巡り 代理人が批判",
-      "link": "https://news.yahoo.co.jp/pickup/6607921?source=rss",
-      "pubDate": "2026-12-28T06:19:29.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "LNG船の国内建造再開へ 国が支援",
-      "link": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
-      "pubDate": "2026-12-28T06:18:35.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "植松聖死刑囚 最期まで持論曲げず",
-      "link": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
-      "pubDate": "2026-12-28T06:11:03.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "松屋 年末年始期間のみ値上げ",
-      "link": "https://news.yahoo.co.jp/pickup/6607915?source=rss",
-      "pubDate": "2026-12-28T05:29:55.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "文科相辞任 首相「任命責任私に」",
-      "link": "https://news.yahoo.co.jp/pickup/6607912?source=rss",
-      "pubDate": "2026-12-28T05:13:20.000Z"
     },
     {
       "category": "IT",
@@ -250,14 +266,6 @@
       "pubDate": "2026-12-27T04:10:58.000Z"
     },
     {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "自ら舌を切る方法が拡散 リスクも",
-      "link": "https://news.yahoo.co.jp/pickup/6607776?source=rss",
-      "pubDate": "2026-12-27T03:50:09.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
@@ -272,14 +280,6 @@
       "title": "パナソニック「LUMIX S1H」がディスコンに（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/lumix-s1h-1.html",
       "pubDate": "2026-12-26T09:53:49.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "登場が噂されているニコンの新製品リスト（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/post-1980.html",
-      "pubDate": "2026-12-25T08:45:54.000Z"
     }
   ]
 }
