@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-28T09:15:41.521Z",
+  "updatedAt": "2026-12-28T09:31:01.731Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 新幹線のビジネス席「S Work」「TRAIN DESK」って使ってますか？――2026年8月を振り返る",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news069.html",
+      "pubDate": "2026-12-28T09:15:00.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -128,14 +136,6 @@
       "title": "植松聖死刑囚 最期まで持論曲げず",
       "link": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
       "pubDate": "2026-12-28T06:11:03.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] AIエージェントの成果物、8割が「人が手直し」　想定外の挙動への対策は",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news015.html",
-      "pubDate": "2026-12-28T06:00:00.000Z"
     },
     {
       "category": "経済",
