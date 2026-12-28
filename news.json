@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T23:01:03.811Z",
+  "updatedAt": "2026-12-28T23:16:44.255Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "寒い日の子どもの水難 なぜ起きる",
+      "link": "https://news.yahoo.co.jp/pickup/6608001?source=rss",
+      "pubDate": "2026-12-28T23:02:27.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "防衛相 Xで訓示投稿「深く反省」",
+      "link": "https://news.yahoo.co.jp/pickup/6608002?source=rss",
+      "pubDate": "2026-12-28T23:00:32.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -162,14 +178,6 @@
       "pubDate": "2026-12-28T11:53:24.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "元日は全国的に冬の嵐に 注意",
-      "link": "https://news.yahoo.co.jp/pickup/6607967?source=rss",
-      "pubDate": "2026-12-28T11:47:44.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -256,14 +264,6 @@
       "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/k-9.html",
       "pubDate": "2026-12-27T04:29:31.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "深海水族館 捕獲も飼育も一苦労",
-      "link": "https://news.yahoo.co.jp/pickup/6607777?source=rss",
-      "pubDate": "2026-12-27T04:10:58.000Z"
     },
     {
       "category": "デジカメinfo",
