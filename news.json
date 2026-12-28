@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-28T01:15:44.615Z",
+  "updatedAt": "2026-12-28T01:30:59.219Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "文科相の後任 高階恵美子氏で調整",
+      "link": "https://news.yahoo.co.jp/pickup/6607886?source=rss",
+      "pubDate": "2026-12-28T01:24:51.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "子10人産んだ40歳母の暮らしぶり",
+      "link": "https://news.yahoo.co.jp/pickup/6607881?source=rss",
+      "pubDate": "2026-12-28T01:23:11.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 【3COINS】手のひらサイズに折りたためる、3台同時充電可能な「3IN1チャージャーセット」　3850円",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news040.html",
+      "pubDate": "2026-12-28T01:00:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -98,28 +122,12 @@
       "pubDate": "2026-12-27T23:16:25.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] マルチクラウドでも回避できない「AIインフラ不足」　IT部門が取るべき対策は？",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news020.html",
-      "pubDate": "2026-12-27T23:00:00.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "脳死下の臓器提供 2年連続最多",
       "link": "https://news.yahoo.co.jp/pickup/6607861?source=rss",
       "pubDate": "2026-12-27T22:37:20.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "積雪や凍結 30日にかけ道路影響大",
-      "link": "https://news.yahoo.co.jp/pickup/6607858?source=rss",
-      "pubDate": "2026-12-27T22:07:30.000Z"
     },
     {
       "category": "経済",
@@ -176,14 +184,6 @@
       "title": "イスラエルでデモ 暴徒100人逮捕",
       "link": "https://news.yahoo.co.jp/pickup/6607829?source=rss",
       "pubDate": "2026-12-27T11:37:32.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "今年の漢字「旺」呼びかけた思い",
-      "link": "https://news.yahoo.co.jp/pickup/6607819?source=rss",
-      "pubDate": "2026-12-27T10:19:35.000Z"
     },
     {
       "category": "科学",
