@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-28T06:01:07.453Z",
+  "updatedAt": "2026-12-28T06:15:45.028Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "植松聖死刑囚 最期まで持論曲げず",
+      "link": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
+      "pubDate": "2026-12-28T06:11:03.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -104,14 +112,6 @@
       "title": "[ITmedia PC USER] 40万円のRTX 5080など5製品――MSIの40周年記念「DRACO EPIC EDITION」が年末のアキバに登場",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/28/news056.html",
       "pubDate": "2026-12-28T03:00:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "30歳 会社辞め妻の海外赴任に同行",
-      "link": "https://news.yahoo.co.jp/pickup/6607895?source=rss",
-      "pubDate": "2026-12-28T02:59:52.000Z"
     },
     {
       "category": "国内",
