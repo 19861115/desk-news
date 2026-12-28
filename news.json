@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-28T00:15:45.469Z",
+  "updatedAt": "2026-12-28T00:30:58.385Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "漏えい 問われるデータ「持ち方」",
+      "link": "https://news.yahoo.co.jp/pickup/6607879?source=rss",
+      "pubDate": "2026-12-28T00:28:36.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "半導体輸出規制 米大統領が容認へ",
       "link": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
       "pubDate": "2026-12-28T00:08:17.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] モンストの会社が、なぜ競輪に？　MIXIのスポーツ事業が売り上げの柱に育ったワケ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/28/news010.html",
+      "pubDate": "2026-12-28T00:00:00.000Z"
     },
     {
       "category": "経済",
@@ -71,14 +87,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] 内製化の内部設計は「作らない開発」へ　製造業に学ぶ部品活用と品質保証",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news013.html",
-      "pubDate": "2026-12-27T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 【最終話】漫画「1週間後に生成AIで恥をかく新入社員」",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004315/",
       "pubDate": "2026-12-27T23:00:00.000Z"
     },
     {
@@ -256,14 +264,6 @@
       "title": "パナソニック「LUMIX S1H」がディスコンに（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/lumix-s1h-1.html",
       "pubDate": "2026-12-26T09:53:49.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "AIでは満たされぬ何か くれる場所",
-      "link": "https://news.yahoo.co.jp/pickup/6607685?source=rss",
-      "pubDate": "2026-12-26T08:00:19.000Z"
     },
     {
       "category": "デジカメinfo",
