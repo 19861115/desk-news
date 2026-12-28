@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T04:45:46.513Z",
+  "updatedAt": "2026-12-28T05:01:13.273Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "「ギュられる」AI世代の考え方",
+      "link": "https://news.yahoo.co.jp/pickup/6607909?source=rss",
+      "pubDate": "2026-12-28T04:59:55.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 海南の家庭用品76社、AIで新分野へ　国のクラスター計画承認　ペット・介護用品に挑む",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004457/",
+      "pubDate": "2026-12-28T04:31:46.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -80,14 +96,6 @@
       "title": "植松死刑囚 11月に3度目再審請求",
       "link": "https://news.yahoo.co.jp/pickup/6607888?source=rss",
       "pubDate": "2026-12-28T01:58:50.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 【3COINS】手のひらサイズに折りたためる、3台同時充電可能な「3IN1チャージャーセット」　3850円",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news040.html",
-      "pubDate": "2026-12-28T01:00:00.000Z"
     },
     {
       "category": "IT",
@@ -240,14 +248,6 @@
       "title": "自ら舌を切る方法が拡散 リスクも",
       "link": "https://news.yahoo.co.jp/pickup/6607776?source=rss",
       "pubDate": "2026-12-27T03:50:09.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "Anthropic広報が明かす AI実践術",
-      "link": "https://news.yahoo.co.jp/pickup/6607707?source=rss",
-      "pubDate": "2026-12-26T11:00:39.000Z"
     },
     {
       "category": "デジカメinfo",
