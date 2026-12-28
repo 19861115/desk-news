@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-28T10:01:15.599Z",
+  "updatedAt": "2026-12-28T10:15:53.268Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "高市首相 邦人の安全確保を最優先",
+      "link": "https://news.yahoo.co.jp/pickup/6607954?source=rss",
+      "pubDate": "2026-12-28T10:11:54.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -160,14 +168,6 @@
       "title": "文科相辞任 首相「任命責任私に」",
       "link": "https://news.yahoo.co.jp/pickup/6607912?source=rss",
       "pubDate": "2026-12-28T05:13:20.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "死刑執行 山下法相「慎重な検討」",
-      "link": "https://news.yahoo.co.jp/pickup/6607908?source=rss",
-      "pubDate": "2026-12-28T05:02:17.000Z"
     },
     {
       "category": "IT",
