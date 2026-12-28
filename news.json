@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-28T00:01:05.440Z",
+  "updatedAt": "2026-12-28T00:15:45.469Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "半導体輸出規制 米大統領が容認へ",
+      "link": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
+      "pubDate": "2026-12-28T00:08:17.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -176,14 +184,6 @@
       "title": "米で麻雀ブーム 独自ルールも",
       "link": "https://news.yahoo.co.jp/pickup/6607800?source=rss",
       "pubDate": "2026-12-27T07:52:10.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "露が「挑発」 防衛強化を急ぐ欧州",
-      "link": "https://news.yahoo.co.jp/pickup/6607792?source=rss",
-      "pubDate": "2026-12-27T06:33:10.000Z"
     },
     {
       "category": "IT",
