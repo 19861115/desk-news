@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-28T06:46:02.951Z",
+  "updatedAt": "2026-12-28T07:01:06.384Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "麻生コンクリ 福岡市が排除措置",
+      "link": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
+      "pubDate": "2026-12-28T06:48:03.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -184,14 +192,6 @@
       "title": "脳死下の臓器提供 2年連続最多",
       "link": "https://news.yahoo.co.jp/pickup/6607861?source=rss",
       "pubDate": "2026-12-27T22:37:20.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "スクイーズなど 今年の流行その後",
-      "link": "https://news.yahoo.co.jp/pickup/6607849?source=rss",
-      "pubDate": "2026-12-27T13:55:08.000Z"
     },
     {
       "category": "国際",
