@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T07:45:42.192Z",
+  "updatedAt": "2026-12-28T08:01:05.431Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] イオンネットスーパーに不正アクセス、サービスを一時停止　影響範囲は調査中",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
+      "pubDate": "2026-12-28T07:53:46.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米軍がキューバに精密攻撃を実施",
+      "link": "https://news.yahoo.co.jp/pickup/6607939?source=rss",
+      "pubDate": "2026-12-28T07:46:20.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -8,14 +24,6 @@
       "title": "SNSやAI追い風 一人旅じわり人気",
       "link": "https://news.yahoo.co.jp/pickup/6607934?source=rss",
       "pubDate": "2026-12-28T07:43:04.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米大統領 キューバへの攻撃を表明",
-      "link": "https://news.yahoo.co.jp/pickup/6607938?source=rss",
-      "pubDate": "2026-12-28T07:33:18.000Z"
     },
     {
       "category": "経済",
@@ -144,14 +152,6 @@
       "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
       "pubDate": "2026-12-28T04:50:39.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 海南の家庭用品76社、AIで新分野へ　国のクラスター計画承認　ペット・介護用品に挑む",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004457/",
-      "pubDate": "2026-12-28T04:31:46.000Z"
     },
     {
       "category": "国際",
