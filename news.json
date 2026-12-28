@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-28T11:15:46.819Z",
+  "updatedAt": "2026-12-28T11:30:57.403Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "キューバ政府 米国の攻撃を非難",
+      "link": "https://news.yahoo.co.jp/pickup/6607962?source=rss",
+      "pubDate": "2026-12-28T11:25:28.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -26,6 +34,14 @@
       "pubDate": "2026-12-28T10:20:33.000Z"
     },
     {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] auが「Galaxy Z Flip8（256GB）」を値下げ　MNPだと2年4万9300円に【スマホお得情報】",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news064.html",
+      "pubDate": "2026-12-28T10:12:00.000Z"
+    },
+    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -40,6 +56,14 @@
       "title": "[ITmedia News] 「広告を見ただけ」でiPhoneを乗っ取られる？　古いiOS狙う攻撃、なぜ急増　専門家に聞く",
       "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
       "pubDate": "2026-12-28T10:04:15.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] サイバー攻撃の情報漏えいは前年比約18倍、連絡先は延べ7億9900万件に　MM総研",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news066.html",
+      "pubDate": "2026-12-28T09:53:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -66,14 +90,6 @@
       "pubDate": "2026-12-28T09:15:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「AI台頭」加速で「将来仕事を奪われる」不安、20代4割　離職には繋がらず　民間調査",
-      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
-      "pubDate": "2026-12-28T08:45:00.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -90,28 +106,12 @@
       "pubDate": "2026-12-28T08:18:43.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] FeliCa対応のミッドレンジ「moto g37j」が27％オフの2万7999円から",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news068.html",
-      "pubDate": "2026-12-28T08:15:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "ハウステンボス 2年ぶり値上げへ",
       "link": "https://news.yahoo.co.jp/pickup/6607936?source=rss",
       "pubDate": "2026-12-28T08:03:01.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米軍がキューバに精密攻撃を実施",
-      "link": "https://news.yahoo.co.jp/pickup/6607939?source=rss",
-      "pubDate": "2026-12-28T07:46:20.000Z"
     },
     {
       "category": "IT",
