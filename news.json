@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T03:15:42.391Z",
+  "updatedAt": "2026-12-28T03:30:56.371Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "関文科相 辞任の決意は「昨日」",
+      "link": "https://news.yahoo.co.jp/pickup/6607897?source=rss",
+      "pubDate": "2026-12-28T03:16:28.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 40万円のRTX 5080など5製品――MSIの40周年記念「DRACO EPIC EDITION」が年末のアキバに登場",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/28/news056.html",
+      "pubDate": "2026-12-28T03:00:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -29,6 +45,14 @@
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Appleが初売り　対象製品購入でApple Gift CardやDarumaデザインのAirTagをプレゼント",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news055.html",
+      "pubDate": "2026-12-28T02:25:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
       "title": "[ITmedia News] クレディセゾン、不正アクセスで顧客情報が一部漏えいか　「組み込みIDの無効化が完全ではなかった」",
       "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
       "pubDate": "2026-12-28T02:22:32.000Z"
@@ -50,36 +74,12 @@
       "pubDate": "2026-12-28T01:55:18.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "子10人産んだ40歳母の暮らしぶり",
-      "link": "https://news.yahoo.co.jp/pickup/6607881?source=rss",
-      "pubDate": "2026-12-28T01:23:11.000Z"
-    },
-    {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia Mobile] 【3COINS】手のひらサイズに折りたためる、3台同時充電可能な「3IN1チャージャーセット」　3850円",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/28/news040.html",
       "pubDate": "2026-12-28T01:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] au販売ランキング：「iPhone 17」が3カ月ぶりに首位、「AQUOS sense10」は10位から4位に【2026年11月】",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/26/news012.html",
-      "pubDate": "2026-12-28T01:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エグゼクティブ] 地域商品券で返礼「旅先（おでかけ）納税」急成長　高級リゾートや町中華、帰省先でも…",
-      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/28/2000004448/",
-      "pubDate": "2026-12-28T00:41:00.000Z"
     },
     {
       "category": "IT",
