@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-28T00:45:44.078Z",
+  "updatedAt": "2026-12-28T01:01:08.835Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "植松聖死刑囚含む2人の死刑執行",
+      "link": "https://news.yahoo.co.jp/pickup/6607885?source=rss",
+      "pubDate": "2026-12-28T00:50:37.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エグゼクティブ] 地域商品券で返礼「旅先（おでかけ）納税」急成長　高級リゾートや町中華、帰省先でも…",
+      "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/28/2000004448/",
+      "pubDate": "2026-12-28T00:41:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +24,14 @@
       "title": "関文科相 首相に辞表を提出",
       "link": "https://news.yahoo.co.jp/pickup/6607884?source=rss",
       "pubDate": "2026-12-28T00:39:05.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] イケア、約288万人の会員情報漏えいの可能性　委託先に不正アクセス",
+      "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
+      "pubDate": "2026-12-28T00:35:10.000Z"
     },
     {
       "category": "IT",
@@ -79,22 +103,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] マルチクラウドでも回避できない「AIインフラ不足」　IT部門が取るべき対策は？",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news020.html",
-      "pubDate": "2026-12-27T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 九州電力、1.6万人が使うM365管理を自動化　作業時間を75％削減した手法は？",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
-      "pubDate": "2026-12-27T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 内製化の内部設計は「作らない開発」へ　製造業に学ぶ部品活用と品質保証",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news013.html",
       "pubDate": "2026-12-27T23:00:00.000Z"
     },
     {
@@ -184,14 +192,6 @@
       "title": "冬は要注意 侮れないドライアイ",
       "link": "https://news.yahoo.co.jp/pickup/6607807?source=rss",
       "pubDate": "2026-12-27T08:55:38.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "維新 不同意性交罪の見直しに着手",
-      "link": "https://news.yahoo.co.jp/pickup/6607801?source=rss",
-      "pubDate": "2026-12-27T08:04:52.000Z"
     },
     {
       "category": "国際",
