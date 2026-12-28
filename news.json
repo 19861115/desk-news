@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-28T08:31:05.774Z",
+  "updatedAt": "2026-12-28T08:45:45.645Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "反撃ならキューバに更なる攻撃 米",
+      "link": "https://news.yahoo.co.jp/pickup/6607942?source=rss",
+      "pubDate": "2026-12-28T08:34:57.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -40,6 +48,14 @@
       "title": "SNSやAI追い風 一人旅じわり人気",
       "link": "https://news.yahoo.co.jp/pickup/6607934?source=rss",
       "pubDate": "2026-12-28T07:43:04.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "麻生コンクリ 福岡市が排除措置",
+      "link": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
+      "pubDate": "2026-12-28T06:48:03.000Z"
     },
     {
       "category": "IT",
@@ -154,12 +170,12 @@
       "pubDate": "2026-12-28T04:59:55.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米大統領 キューバ解放の機会ある",
-      "link": "https://news.yahoo.co.jp/pickup/6607905?source=rss",
-      "pubDate": "2026-12-28T04:05:07.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
+      "pubDate": "2026-12-28T04:50:39.000Z"
     },
     {
       "category": "IT",
@@ -176,14 +192,6 @@
       "title": "半導体輸出規制 米大統領が容認へ",
       "link": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
       "pubDate": "2026-12-28T00:08:17.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "民泊なぜ「公害」に 研究員が解説",
-      "link": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
-      "pubDate": "2026-12-27T23:48:13.000Z"
     },
     {
       "category": "国際",
@@ -226,6 +234,14 @@
       "pubDate": "2026-12-27T08:55:38.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/k-9.html",
+      "pubDate": "2026-12-27T04:29:31.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +256,30 @@
       "title": "自ら舌を切る方法が拡散 リスクも",
       "link": "https://news.yahoo.co.jp/pickup/6607776?source=rss",
       "pubDate": "2026-12-27T03:50:09.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ヨドバシの12月上期のランキングで「α7V」「α7CII」がワンツー、「PEN」はランク外に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/127v7ciipen.html",
+      "pubDate": "2026-12-26T10:47:11.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニック「LUMIX S1H」がディスコンに（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/lumix-s1h-1.html",
+      "pubDate": "2026-12-26T09:53:49.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "登場が噂されているニコンの新製品リスト（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/post-1980.html",
+      "pubDate": "2026-12-25T08:45:54.000Z"
     }
   ]
 }
