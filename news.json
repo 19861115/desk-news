@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-29T06:45:54.707Z",
+  "updatedAt": "2026-12-29T07:01:05.454Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "江東恒死刑囚が死亡 慢性心不全",
+      "link": "https://news.yahoo.co.jp/pickup/6608048?source=rss",
+      "pubDate": "2026-12-29T06:58:59.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "流出する日本の高級フルーツ 実態",
+      "link": "https://news.yahoo.co.jp/pickup/6608046?source=rss",
+      "pubDate": "2026-12-29T06:47:45.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] フォルダブルスマホの宿命の「折り目」　付かなくなる日は来るのか？――2026年9月を振り返る",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/29/news030.html",
+      "pubDate": "2026-12-29T06:30:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -32,14 +56,6 @@
       "title": "[ITmedia PC USER] 「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news027.html",
       "pubDate": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "堺市夫婦殺害 江東恒死刑囚が病死",
-      "link": "https://news.yahoo.co.jp/pickup/6608034?source=rss",
-      "pubDate": "2026-12-29T04:56:56.000Z"
     },
     {
       "category": "経済",
@@ -98,14 +114,6 @@
       "pubDate": "2026-12-29T03:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
-      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-      "pubDate": "2026-12-29T02:54:02.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -128,6 +136,14 @@
       "title": "国際法違反との批判 米大統領反発",
       "link": "https://news.yahoo.co.jp/pickup/6608017?source=rss",
       "pubDate": "2026-12-29T01:47:18.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z-853.html",
+      "pubDate": "2026-12-29T01:30:35.000Z"
     },
     {
       "category": "国内",
@@ -194,12 +210,12 @@
       "pubDate": "2026-12-28T22:50:07.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "たかた創業者 息子に経営託した訳",
-      "link": "https://news.yahoo.co.jp/pickup/6607990?source=rss",
-      "pubDate": "2026-12-28T15:05:33.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-3.html",
+      "pubDate": "2026-12-28T15:32:18.000Z"
     },
     {
       "category": "科学",
@@ -226,6 +242,14 @@
       "pubDate": "2026-12-28T10:20:33.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
+      "pubDate": "2026-12-28T04:50:39.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +264,22 @@
       "title": "脳死下の臓器提供 2年連続最多",
       "link": "https://news.yahoo.co.jp/pickup/6607861?source=rss",
       "pubDate": "2026-12-27T22:37:20.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/k-9.html",
+      "pubDate": "2026-12-27T04:29:31.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ヨドバシの12月上期のランキングで「α7V」「α7CII」がワンツー、「PEN」はランク外に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/127v7ciipen.html",
+      "pubDate": "2026-12-26T10:47:11.000Z"
     }
   ]
 }
