@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:45:44.314Z",
+  "updatedAt": "2026-12-29T00:01:06.558Z",
   "items": [
     {
       "category": "IT",
@@ -16,6 +16,14 @@
       "title": "中国飲食店 ダンスで集客過熱気味",
       "link": "https://news.yahoo.co.jp/pickup/6608006?source=rss",
       "pubDate": "2026-12-28T23:31:36.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 1社では割に合わない小口配送をどう運ぶ？　さとふる「フルーツセンター」の勝算",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/29/news023.html",
+      "pubDate": "2026-12-28T23:30:00.000Z"
     },
     {
       "category": "IT",
@@ -71,14 +79,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] 中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」　1300社調査で判明",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
-      "pubDate": "2026-12-28T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] GMO謝罪会見、なぜここまで炎上？【危機管理のプロが徹底解説】",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/29/news011.html",
       "pubDate": "2026-12-28T23:00:00.000Z"
     },
     {
