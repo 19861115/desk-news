@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:15:42.572Z",
+  "updatedAt": "2026-12-29T23:30:51.090Z",
   "items": [
     {
       "category": "経済",
@@ -8,6 +8,46 @@
       "title": "米当局 ドア巡りテスラ車調査拡大",
       "link": "https://news.yahoo.co.jp/pickup/6608117?source=rss",
       "pubDate": "2026-12-29T23:07:56.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] なぜ6割超が「ウチの情シスは大丈夫」と思うのか　調査から見る、経営者の「ちぐはぐな認識」",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news010.html",
+      "pubDate": "2026-12-29T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 「AIでCOBOL変換」は百害あって一利なし？ 日立撤退で揺れた2026年「レガシー刷新」記事トップ10【年間ランキング】",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news098.html",
+      "pubDate": "2026-12-29T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 【2027年の技術トレンド10選】　半導体、防衛、宇宙……日本の勝機は？　OpenAIに出資した米投資家が解説",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+      "pubDate": "2026-12-29T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 結局、「M365 Copilot」は元が取れるのか？　2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
+      "pubDate": "2026-12-29T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+      "pubDate": "2026-12-29T23:00:00.000Z"
     },
     {
       "category": "経済",
@@ -32,46 +72,6 @@
       "title": "安保理で米孤立 キューバ攻撃巡り",
       "link": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
       "pubDate": "2026-12-29T22:31:07.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
-      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
-      "pubDate": "2026-12-29T22:29:31.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 英語学習アプリ「Duolingo」、ユーザーが目標宣言→継続率UP　背景に「宣伝」をうまく使った設計アリ",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news003.html",
-      "pubDate": "2026-12-29T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 【ヒット記事まとめ】無人店舗、店頭サイネージ、エージェンティックコマース……リテールテックの現在地は？",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news008.html",
-      "pubDate": "2026-12-29T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news004.html",
-      "pubDate": "2026-12-29T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 「電動キックボードで通勤したい」と社員に言われたら？　会社は禁止できるのか",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news002.html",
-      "pubDate": "2026-12-29T22:00:00.000Z"
     },
     {
       "category": "国際",
