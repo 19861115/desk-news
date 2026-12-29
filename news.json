@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T01:01:04.111Z",
+  "updatedAt": "2026-12-29T01:15:40.660Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "高市首相 つかの間の冬休みに入る",
+      "link": "https://news.yahoo.co.jp/pickup/6608015?source=rss",
+      "pubDate": "2026-12-29T01:12:27.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -176,14 +184,6 @@
       "title": "広島のカキ大量死 水質改善影響か",
       "link": "https://news.yahoo.co.jp/pickup/6607986?source=rss",
       "pubDate": "2026-12-28T14:09:26.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "植松死刑囚の刑執行 遺族らの願い",
-      "link": "https://news.yahoo.co.jp/pickup/6607977?source=rss",
-      "pubDate": "2026-12-28T13:36:45.000Z"
     },
     {
       "category": "経済",
