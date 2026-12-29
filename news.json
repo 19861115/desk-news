@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T11:15:47.561Z",
+  "updatedAt": "2026-12-29T11:31:01.414Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米が攻撃 キューバとの対話不透明",
+      "link": "https://news.yahoo.co.jp/pickup/6608084?source=rss",
+      "pubDate": "2026-12-29T11:24:23.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -184,14 +192,6 @@
       "title": "マイナポータル1/4朝まで全て停止",
       "link": "https://news.yahoo.co.jp/pickup/6608010?source=rss",
       "pubDate": "2026-12-29T00:14:17.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "爆発音 現地邦人語るキューバ攻撃",
-      "link": "https://news.yahoo.co.jp/pickup/6608009?source=rss",
-      "pubDate": "2026-12-29T00:06:15.000Z"
     },
     {
       "category": "IT",
