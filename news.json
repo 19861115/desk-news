@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-29T00:01:06.558Z",
+  "updatedAt": "2026-12-29T00:15:46.054Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "閣僚2人目辞任 高市政権に打撃",
+      "link": "https://news.yahoo.co.jp/pickup/6608008?source=rss",
+      "pubDate": "2026-12-29T00:10:29.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "爆発音 現地邦人語るキューバ攻撃",
+      "link": "https://news.yahoo.co.jp/pickup/6608009?source=rss",
+      "pubDate": "2026-12-29T00:06:15.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -154,14 +170,6 @@
       "pubDate": "2026-12-28T13:36:45.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "中国・ロシア キューバ攻撃を非難",
-      "link": "https://news.yahoo.co.jp/pickup/6607981?source=rss",
-      "pubDate": "2026-12-28T13:25:24.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -176,14 +184,6 @@
       "title": "円下落 一時1ドル162円台後半に",
       "link": "https://news.yahoo.co.jp/pickup/6607971?source=rss",
       "pubDate": "2026-12-28T12:22:01.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "文科相辞任 野党側から批判の声",
-      "link": "https://news.yahoo.co.jp/pickup/6607969?source=rss",
-      "pubDate": "2026-12-28T12:16:22.000Z"
     },
     {
       "category": "経済",
