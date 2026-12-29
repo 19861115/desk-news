@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T09:45:43.340Z",
+  "updatedAt": "2026-12-29T10:01:07.890Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "なぜ円安は続く 日本経済の現状",
+      "link": "https://news.yahoo.co.jp/pickup/6608074?source=rss",
+      "pubDate": "2026-12-29T09:52:35.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -40,14 +48,6 @@
       "title": "27年幕開け飾る しぶんぎ座流星群",
       "link": "https://news.yahoo.co.jp/pickup/6608057?source=rss",
       "pubDate": "2026-12-29T07:59:25.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "物価高に影響? なぜ円安は続く",
-      "link": "https://news.yahoo.co.jp/pickup/6608051?source=rss",
-      "pubDate": "2026-12-29T07:49:12.000Z"
     },
     {
       "category": "国内",
