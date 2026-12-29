@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-29T11:45:44.539Z",
+  "updatedAt": "2026-12-29T23:01:17.301Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "「カラオケ＋α」業界で進む変化",
+      "link": "https://news.yahoo.co.jp/pickup/6608115?source=rss",
+      "pubDate": "2026-12-29T22:50:07.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "路面凍結 帰省ラッシュに影響大",
+      "link": "https://news.yahoo.co.jp/pickup/6608116?source=rss",
+      "pubDate": "2026-12-29T22:46:00.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "安保理で米孤立 キューバ攻撃巡り",
+      "link": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
+      "pubDate": "2026-12-29T22:31:07.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
+      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+      "pubDate": "2026-12-29T22:29:31.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 英語学習アプリ「Duolingo」、ユーザーが目標宣言→継続率UP　背景に「宣伝」をうまく使った設計アリ",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news003.html",
+      "pubDate": "2026-12-29T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 【ヒット記事まとめ】無人店舗、店頭サイネージ、エージェンティックコマース……リテールテックの現在地は？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news008.html",
+      "pubDate": "2026-12-29T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 2026年「生成AI」の進化、押さえたいポイントは？【注目の話題をまとめて紹介】",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news004.html",
+      "pubDate": "2026-12-29T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 「電動キックボードで通勤したい」と社員に言われたら？　会社は禁止できるのか",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news002.html",
+      "pubDate": "2026-12-29T22:00:00.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "ロシア クマによる死者前年比6倍",
+      "link": "https://news.yahoo.co.jp/pickup/6608103?source=rss",
+      "pubDate": "2026-12-29T14:01:44.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "小学館 約228万人分情報漏えいか",
+      "link": "https://news.yahoo.co.jp/pickup/6608102?source=rss",
+      "pubDate": "2026-12-29T13:45:38.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "外務省 キューバ危険情報引き上げ",
+      "link": "https://news.yahoo.co.jp/pickup/6608099?source=rss",
+      "pubDate": "2026-12-29T13:31:15.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ワタミへのTOBが成立 上場廃止へ",
+      "link": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
+      "pubDate": "2026-12-29T13:00:10.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "不正生コン マンション40件で使用",
+      "link": "https://news.yahoo.co.jp/pickup/6608089?source=rss",
+      "pubDate": "2026-12-29T12:07:09.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "露大統領 軍のミス認める異例対応",
+      "link": "https://news.yahoo.co.jp/pickup/6608087?source=rss",
+      "pubDate": "2026-12-29T11:58:44.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "維新与党入り1年「次の一手」語る",
+      "link": "https://news.yahoo.co.jp/pickup/6608086?source=rss",
+      "pubDate": "2026-12-29T11:45:21.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -26,44 +146,12 @@
       "pubDate": "2026-12-29T10:41:03.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "なぜ円安は続く 日本経済の現状",
-      "link": "https://news.yahoo.co.jp/pickup/6608074?source=rss",
-      "pubDate": "2026-12-29T09:52:35.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
       "title": "キューバ 緊張緩和重要と茂木外相",
       "link": "https://news.yahoo.co.jp/pickup/6608065?source=rss",
       "pubDate": "2026-12-29T09:20:13.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「マイナポータル」不正アクセス、死角はどこにあったのか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
-      "pubDate": "2026-12-29T08:12:13.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "元日から警報級の暴風や大雪恐れ",
-      "link": "https://news.yahoo.co.jp/pickup/6608058?source=rss",
-      "pubDate": "2026-12-29T08:04:58.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] ドコモが人混みコミケ109会場で“高速だった”理由　「Tri-Band Massive MIMO」首都圏初導入など対策を聞いた",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/29/news029.html",
-      "pubDate": "2026-12-29T08:00:00.000Z"
     },
     {
       "category": "科学",
@@ -77,73 +165,9 @@
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
-      "title": "関氏「自発的辞任」与党内に不満",
-      "link": "https://news.yahoo.co.jp/pickup/6608055?source=rss",
-      "pubDate": "2026-12-29T07:42:04.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
       "title": "江東恒死刑囚が死亡 慢性心不全",
       "link": "https://news.yahoo.co.jp/pickup/6608048?source=rss",
       "pubDate": "2026-12-29T06:58:59.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "流出する日本の高級フルーツ 実態",
-      "link": "https://news.yahoo.co.jp/pickup/6608046?source=rss",
-      "pubDate": "2026-12-29T06:47:45.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] フォルダブルスマホの宿命の「折り目」　付かなくなる日は来るのか？――2026年9月を振り返る",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/29/news030.html",
-      "pubDate": "2026-12-29T06:30:00.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "キューバ攻撃 米への亡命者は歓迎",
-      "link": "https://news.yahoo.co.jp/pickup/6608041?source=rss",
-      "pubDate": "2026-12-29T06:22:03.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "2027年「初日の出」各地の時刻は",
-      "link": "https://news.yahoo.co.jp/pickup/6608040?source=rss",
-      "pubDate": "2026-12-29T06:17:37.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "漁獲枠上限 クロマグロ大漁も放流",
-      "link": "https://news.yahoo.co.jp/pickup/6608036?source=rss",
-      "pubDate": "2026-12-29T05:34:03.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news027.html",
-      "pubDate": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] プロが選ぶ「2026年を代表するスマホ」は？　ハイエンド／コスパ部門で厳選した5機種を語り尽くす",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/29/news028.html",
-      "pubDate": "2026-12-29T04:10:00.000Z"
     },
     {
       "category": "国際",
@@ -154,36 +178,12 @@
       "pubDate": "2026-12-29T03:24:49.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "韓国機事故2年 政府と遺族に溝",
-      "link": "https://news.yahoo.co.jp/pickup/6608027?source=rss",
-      "pubDate": "2026-12-29T03:23:03.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "店頭から水族館に ホテイウオ人気",
       "link": "https://news.yahoo.co.jp/pickup/6608026?source=rss",
       "pubDate": "2026-12-29T03:09:39.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "国際法違反との批判 米大統領反発",
-      "link": "https://news.yahoo.co.jp/pickup/6608017?source=rss",
-      "pubDate": "2026-12-29T01:47:18.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z-853.html",
-      "pubDate": "2026-12-29T01:30:35.000Z"
     },
     {
       "category": "IT",
@@ -218,14 +218,6 @@
       "pubDate": "2026-12-28T23:02:27.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7siv-3.html",
-      "pubDate": "2026-12-28T15:32:18.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -242,44 +234,12 @@
       "pubDate": "2026-12-28T10:56:10.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "AI性暴力 18歳未満時に3.7%被害",
-      "link": "https://news.yahoo.co.jp/pickup/6607953?source=rss",
-      "pubDate": "2026-12-28T10:20:33.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
-      "pubDate": "2026-12-28T04:50:39.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "35歳で体に異変 2児の母難病に",
       "link": "https://news.yahoo.co.jp/pickup/6607872?source=rss",
       "pubDate": "2026-12-27T23:16:25.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/k-9.html",
-      "pubDate": "2026-12-27T04:29:31.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの12月上期のランキングで「α7V」「α7CII」がワンツー、「PEN」はランク外に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/127v7ciipen.html",
-      "pubDate": "2026-12-26T10:47:11.000Z"
     }
   ]
 }
