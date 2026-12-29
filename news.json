@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T07:15:47.510Z",
+  "updatedAt": "2026-12-29T07:30:54.979Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「マイナポータル」不正アクセス、死角はどこにあったのか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+      "pubDate": "2026-12-29T07:20:09.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -106,14 +114,6 @@
       "pubDate": "2026-12-29T03:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
-      "pubDate": "2026-12-29T03:00:00.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -136,6 +136,14 @@
       "title": "国際法違反との批判 米大統領反発",
       "link": "https://news.yahoo.co.jp/pickup/6608017?source=rss",
       "pubDate": "2026-12-29T01:47:18.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z-853.html",
+      "pubDate": "2026-12-29T01:30:35.000Z"
     },
     {
       "category": "国内",
@@ -202,6 +210,14 @@
       "pubDate": "2026-12-28T22:50:07.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-3.html",
+      "pubDate": "2026-12-28T15:32:18.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -226,6 +242,14 @@
       "pubDate": "2026-12-28T10:20:33.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
+      "pubDate": "2026-12-28T04:50:39.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +264,22 @@
       "title": "脳死下の臓器提供 2年連続最多",
       "link": "https://news.yahoo.co.jp/pickup/6607861?source=rss",
       "pubDate": "2026-12-27T22:37:20.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/k-9.html",
+      "pubDate": "2026-12-27T04:29:31.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ヨドバシの12月上期のランキングで「α7V」「α7CII」がワンツー、「PEN」はランク外に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/127v7ciipen.html",
+      "pubDate": "2026-12-26T10:47:11.000Z"
     }
   ]
 }
