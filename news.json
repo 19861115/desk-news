@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T01:45:43.603Z",
+  "updatedAt": "2026-12-29T02:01:04.229Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "国際法違反との批判 米大統領反発",
+      "link": "https://news.yahoo.co.jp/pickup/6608017?source=rss",
+      "pubDate": "2026-12-29T01:47:18.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -168,14 +176,6 @@
       "title": "たかた創業者 息子に経営託した訳",
       "link": "https://news.yahoo.co.jp/pickup/6607990?source=rss",
       "pubDate": "2026-12-28T15:05:33.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "キューバ外相 米との外交断絶表明",
-      "link": "https://news.yahoo.co.jp/pickup/6607989?source=rss",
-      "pubDate": "2026-12-28T14:36:37.000Z"
     },
     {
       "category": "科学",
