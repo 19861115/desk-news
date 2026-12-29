@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T03:01:20.868Z",
+  "updatedAt": "2026-12-29T03:15:45.744Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "店頭から水族館に ホテイウオ人気",
+      "link": "https://news.yahoo.co.jp/pickup/6608026?source=rss",
+      "pubDate": "2026-12-29T03:09:39.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -32,6 +40,14 @@
       "title": "国際法違反との批判 米大統領反発",
       "link": "https://news.yahoo.co.jp/pickup/6608017?source=rss",
       "pubDate": "2026-12-29T01:47:18.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z-853.html",
+      "pubDate": "2026-12-29T01:30:35.000Z"
     },
     {
       "category": "国内",
@@ -170,6 +186,14 @@
       "pubDate": "2026-12-28T22:09:51.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-3.html",
+      "pubDate": "2026-12-28T15:32:18.000Z"
+    },
+    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -218,6 +242,14 @@
       "pubDate": "2026-12-28T06:48:03.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
+      "pubDate": "2026-12-28T04:50:39.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -234,12 +266,20 @@
       "pubDate": "2026-12-27T22:37:20.000Z"
     },
     {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "冬は要注意 侮れないドライアイ",
-      "link": "https://news.yahoo.co.jp/pickup/6607807?source=rss",
-      "pubDate": "2026-12-27T08:55:38.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/k-9.html",
+      "pubDate": "2026-12-27T04:29:31.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ヨドバシの12月上期のランキングで「α7V」「α7CII」がワンツー、「PEN」はランク外に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/127v7ciipen.html",
+      "pubDate": "2026-12-26T10:47:11.000Z"
     }
   ]
 }
