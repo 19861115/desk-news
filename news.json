@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T10:30:58.670Z",
+  "updatedAt": "2026-12-29T10:46:22.545Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "みずほ銀 ネットバンク年明け休止",
+      "link": "https://news.yahoo.co.jp/pickup/6608077?source=rss",
+      "pubDate": "2026-12-29T10:41:03.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -152,14 +160,6 @@
       "title": "店頭から水族館に ホテイウオ人気",
       "link": "https://news.yahoo.co.jp/pickup/6608026?source=rss",
       "pubDate": "2026-12-29T03:09:39.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "食品値上げ 来年1-4月に4919品目",
-      "link": "https://news.yahoo.co.jp/pickup/6608022?source=rss",
-      "pubDate": "2026-12-29T02:12:01.000Z"
     },
     {
       "category": "国際",
