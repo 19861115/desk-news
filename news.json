@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T11:31:01.414Z",
+  "updatedAt": "2026-12-29T11:45:44.539Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ヨーカ堂 中国法人株式9割を譲渡",
+      "link": "https://news.yahoo.co.jp/pickup/6608085?source=rss",
+      "pubDate": "2026-12-29T11:40:44.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -128,14 +136,6 @@
       "title": "[ITmedia PC USER] 「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news027.html",
       "pubDate": "2026-12-29T05:00:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "連合会長 賃金水準は世界に見劣り",
-      "link": "https://news.yahoo.co.jp/pickup/6608031?source=rss",
-      "pubDate": "2026-12-29T04:35:09.000Z"
     },
     {
       "category": "ITmedia",
