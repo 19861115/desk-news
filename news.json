@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T09:15:45.924Z",
+  "updatedAt": "2026-12-29T09:30:55.603Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "キューバ 緊張緩和重要と茂木外相",
+      "link": "https://news.yahoo.co.jp/pickup/6608065?source=rss",
+      "pubDate": "2026-12-29T09:20:13.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -144,14 +152,6 @@
       "title": "店頭から水族館に ホテイウオ人気",
       "link": "https://news.yahoo.co.jp/pickup/6608026?source=rss",
       "pubDate": "2026-12-29T03:09:39.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "キューバ邦人約40人 全員安全確認",
-      "link": "https://news.yahoo.co.jp/pickup/6608020?source=rss",
-      "pubDate": "2026-12-29T02:29:22.000Z"
     },
     {
       "category": "経済",
