@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-29T03:15:45.744Z",
+  "updatedAt": "2026-12-29T03:30:55.579Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米のキューバ攻撃 夜間の奇襲作戦",
+      "link": "https://news.yahoo.co.jp/pickup/6608028?source=rss",
+      "pubDate": "2026-12-29T03:24:49.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "韓国機事故2年 政府と遺族に溝",
+      "link": "https://news.yahoo.co.jp/pickup/6608027?source=rss",
+      "pubDate": "2026-12-29T03:23:03.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -8,6 +24,22 @@
       "title": "店頭から水族館に ホテイウオ人気",
       "link": "https://news.yahoo.co.jp/pickup/6608026?source=rss",
       "pubDate": "2026-12-29T03:09:39.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 92万円超で「Mac Studio」を2台購入、8カ月後に1台を売却　それでもローカルLLM用に“残してよかった”理由",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news018.html",
+      "pubDate": "2026-12-29T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "pubDate": "2026-12-29T03:00:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -130,14 +162,6 @@
       "pubDate": "2026-12-28T23:31:36.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 1社では割に合わない小口配送をどう運ぶ？　さとふる「フルーツセンター」の勝算",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/29/news023.html",
-      "pubDate": "2026-12-28T23:30:00.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -154,36 +178,12 @@
       "pubDate": "2026-12-28T23:02:27.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
-      "pubDate": "2026-12-28T23:00:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "コミケに長蛇の列 45万人来場想定",
       "link": "https://news.yahoo.co.jp/pickup/6607999?source=rss",
       "pubDate": "2026-12-28T22:50:07.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "キューバ大統領 威圧下の対話拒否",
-      "link": "https://news.yahoo.co.jp/pickup/6607998?source=rss",
-      "pubDate": "2026-12-28T22:49:25.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米大統領 キューバ攻撃の成功強調",
-      "link": "https://news.yahoo.co.jp/pickup/6607992?source=rss",
-      "pubDate": "2026-12-28T22:09:51.000Z"
     },
     {
       "category": "デジカメinfo",
