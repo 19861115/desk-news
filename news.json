@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T00:30:59.452Z",
+  "updatedAt": "2026-12-29T00:57:24.949Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "PTA会費を学校で流用 保護者憤り",
+      "link": "https://news.yahoo.co.jp/pickup/6608011?source=rss",
+      "pubDate": "2026-12-29T00:31:40.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -176,14 +184,6 @@
       "title": "植松死刑囚の刑執行 遺族らの願い",
       "link": "https://news.yahoo.co.jp/pickup/6607977?source=rss",
       "pubDate": "2026-12-28T13:36:45.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "死刑執行の西山省三死刑囚とは",
-      "link": "https://news.yahoo.co.jp/pickup/6607975?source=rss",
-      "pubDate": "2026-12-28T12:58:16.000Z"
     },
     {
       "category": "経済",
