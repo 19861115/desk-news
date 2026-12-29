@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T08:15:55.925Z",
+  "updatedAt": "2026-12-29T08:30:52.023Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 「マイナポータル」不正アクセス、死角はどこにあったのか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+      "pubDate": "2026-12-29T08:12:13.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -8,6 +16,14 @@
       "title": "元日から警報級の暴風や大雪恐れ",
       "link": "https://news.yahoo.co.jp/pickup/6608058?source=rss",
       "pubDate": "2026-12-29T08:04:58.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] ドコモが人混みコミケ109会場で“高速だった”理由　「Tri-Band Massive MIMO」首都圏初導入など対策を聞いた",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/29/news029.html",
+      "pubDate": "2026-12-29T08:00:00.000Z"
     },
     {
       "category": "科学",
@@ -32,14 +48,6 @@
       "title": "関氏「自発的辞任」与党内に不満",
       "link": "https://news.yahoo.co.jp/pickup/6608055?source=rss",
       "pubDate": "2026-12-29T07:42:04.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 「マイナポータル」不正アクセス、死角はどこにあったのか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
-      "pubDate": "2026-12-29T07:20:09.000Z"
     },
     {
       "category": "国内",
@@ -136,14 +144,6 @@
       "title": "店頭から水族館に ホテイウオ人気",
       "link": "https://news.yahoo.co.jp/pickup/6608026?source=rss",
       "pubDate": "2026-12-29T03:09:39.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 92万円超で「Mac Studio」を2台購入、8カ月後に1台を売却　それでもローカルLLM用に“残してよかった”理由",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news018.html",
-      "pubDate": "2026-12-29T03:00:00.000Z"
     },
     {
       "category": "国内",
