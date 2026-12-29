@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T00:15:46.054Z",
+  "updatedAt": "2026-12-29T00:30:59.452Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "マイナポータル1/4朝まで全て停止",
+      "link": "https://news.yahoo.co.jp/pickup/6608010?source=rss",
+      "pubDate": "2026-12-29T00:14:17.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -208,14 +216,6 @@
       "title": "AI性暴力 18歳未満時に3.7%被害",
       "link": "https://news.yahoo.co.jp/pickup/6607953?source=rss",
       "pubDate": "2026-12-28T10:20:33.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "SNSやAI追い風 一人旅じわり人気",
-      "link": "https://news.yahoo.co.jp/pickup/6607934?source=rss",
-      "pubDate": "2026-12-28T07:43:04.000Z"
     },
     {
       "category": "経済",
