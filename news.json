@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-29T06:15:43.200Z",
+  "updatedAt": "2026-12-29T06:30:57.152Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "キューバ攻撃 米への亡命者は歓迎",
+      "link": "https://news.yahoo.co.jp/pickup/6608041?source=rss",
+      "pubDate": "2026-12-29T06:22:03.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "2027年「初日の出」各地の時刻は",
+      "link": "https://news.yahoo.co.jp/pickup/6608040?source=rss",
+      "pubDate": "2026-12-29T06:17:37.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -138,14 +154,6 @@
       "pubDate": "2026-12-29T01:12:27.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "PTA会費を学校で流用 保護者憤り",
-      "link": "https://news.yahoo.co.jp/pickup/6608011?source=rss",
-      "pubDate": "2026-12-29T00:31:40.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -168,14 +176,6 @@
       "title": "サイバー攻撃で漏洩 今年8.7億件",
       "link": "https://news.yahoo.co.jp/pickup/6608007?source=rss",
       "pubDate": "2026-12-28T23:39:13.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "中国飲食店 ダンスで集客過熱気味",
-      "link": "https://news.yahoo.co.jp/pickup/6608006?source=rss",
-      "pubDate": "2026-12-28T23:31:36.000Z"
     },
     {
       "category": "IT",
