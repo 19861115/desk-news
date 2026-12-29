@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-29T08:01:04.456Z",
+  "updatedAt": "2026-12-29T08:15:55.925Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "元日から警報級の暴風や大雪恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6608058?source=rss",
+      "pubDate": "2026-12-29T08:04:58.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -168,14 +176,6 @@
       "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/z-853.html",
       "pubDate": "2026-12-29T01:30:35.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "元日から寒波襲来 厳しい寒さ続く",
-      "link": "https://news.yahoo.co.jp/pickup/6608016?source=rss",
-      "pubDate": "2026-12-29T01:20:31.000Z"
     },
     {
       "category": "IT",
