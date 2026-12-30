@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T05:15:46.212Z",
+  "updatedAt": "2026-12-30T05:31:06.073Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+      "pubDate": "2026-12-30T05:12:48.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -24,14 +32,6 @@
       "title": "スパイ同義に指定 故郷露に帰れず",
       "link": "https://news.yahoo.co.jp/pickup/6608155?source=rss",
       "pubDate": "2026-12-30T03:47:55.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
-      "pubDate": "2026-12-30T03:35:45.000Z"
     },
     {
       "category": "国内",
@@ -226,14 +226,6 @@
       "pubDate": "2026-12-29T03:09:39.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z-853.html",
-      "pubDate": "2026-12-29T01:30:35.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -248,38 +240,6 @@
       "title": "寒い日の子どもの水難 なぜ起きる",
       "link": "https://news.yahoo.co.jp/pickup/6608001?source=rss",
       "pubDate": "2026-12-28T23:02:27.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7siv-3.html",
-      "pubDate": "2026-12-28T15:32:18.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
-      "pubDate": "2026-12-28T04:50:39.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/k-9.html",
-      "pubDate": "2026-12-27T04:29:31.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの12月上期のランキングで「α7V」「α7CII」がワンツー、「PEN」はランク外に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/127v7ciipen.html",
-      "pubDate": "2026-12-26T10:47:11.000Z"
     }
   ]
 }
