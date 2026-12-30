@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-30T01:15:41.581Z",
+  "updatedAt": "2026-12-30T01:31:06.391Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ピューロランドがV字回復 背景",
+      "link": "https://news.yahoo.co.jp/pickup/6608137?source=rss",
+      "pubDate": "2026-12-30T01:28:05.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 【3COINS】3080円の「ウォッチ充電＆ACアダプター」　Apple WatchとUSB Type-C機器を2台同時充電",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/30/news014.html",
+      "pubDate": "2026-12-30T01:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] AIが進化しても残る難題　「リアルタイム翻訳」は会話に合う訳し方を選べるか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
+      "pubDate": "2026-12-30T01:00:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -98,22 +122,6 @@
       "pubDate": "2026-12-29T23:00:00.000Z"
     },
     {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 結局、「M365 Copilot」は元が取れるのか？　2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
-      "pubDate": "2026-12-29T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
-      "pubDate": "2026-12-29T23:00:00.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
@@ -186,14 +194,6 @@
       "pubDate": "2026-12-29T11:45:21.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ヨーカ堂 中国法人株式9割を譲渡",
-      "link": "https://news.yahoo.co.jp/pickup/6608085?source=rss",
-      "pubDate": "2026-12-29T11:40:44.000Z"
-    },
-    {
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
@@ -218,14 +218,6 @@
       "pubDate": "2026-12-29T03:09:39.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z-853.html",
-      "pubDate": "2026-12-29T01:30:35.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -248,38 +240,6 @@
       "title": "寒い日の子どもの水難 なぜ起きる",
       "link": "https://news.yahoo.co.jp/pickup/6608001?source=rss",
       "pubDate": "2026-12-28T23:02:27.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7siv-3.html",
-      "pubDate": "2026-12-28T15:32:18.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
-      "pubDate": "2026-12-28T04:50:39.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/k-9.html",
-      "pubDate": "2026-12-27T04:29:31.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ヨドバシの12月上期のランキングで「α7V」「α7CII」がワンツー、「PEN」はランク外に（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/127v7ciipen.html",
-      "pubDate": "2026-12-26T10:47:11.000Z"
     }
   ]
 }
