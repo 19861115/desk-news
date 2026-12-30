@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-30T04:15:44.290Z",
+  "updatedAt": "2026-12-30T04:30:55.160Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "常温で保存できる牛乳 製造元解説",
+      "link": "https://news.yahoo.co.jp/pickup/6608156?source=rss",
+      "pubDate": "2026-12-30T04:20:30.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米の攻撃 キューバ住民が不安語る",
+      "link": "https://news.yahoo.co.jp/pickup/6608157?source=rss",
+      "pubDate": "2026-12-30T04:15:36.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -170,14 +186,6 @@
       "pubDate": "2026-12-29T22:50:07.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "安保理で米孤立 キューバ攻撃巡り",
-      "link": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
-      "pubDate": "2026-12-29T22:31:07.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -200,14 +208,6 @@
       "title": "ワタミへのTOBが成立 上場廃止へ",
       "link": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
       "pubDate": "2026-12-29T13:00:10.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "不正生コン マンション40件で使用",
-      "link": "https://news.yahoo.co.jp/pickup/6608089?source=rss",
-      "pubDate": "2026-12-29T12:07:09.000Z"
     },
     {
       "category": "科学",
