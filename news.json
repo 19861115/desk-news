@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T10:45:42.994Z",
+  "updatedAt": "2026-12-30T11:01:06.865Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "キューバ攻撃制限 米下院採決調整",
+      "link": "https://news.yahoo.co.jp/pickup/6608215?source=rss",
+      "pubDate": "2026-12-30T10:52:03.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -208,14 +216,6 @@
       "title": "年末年始「ほろ酔い入浴」に注意",
       "link": "https://news.yahoo.co.jp/pickup/6608128?source=rss",
       "pubDate": "2026-12-30T00:12:05.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "中国海警船 一部を南シナ海に融通",
-      "link": "https://news.yahoo.co.jp/pickup/6608130?source=rss",
-      "pubDate": "2026-12-30T00:08:57.000Z"
     },
     {
       "category": "IT",
