@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T02:45:47.030Z",
+  "updatedAt": "2026-12-30T03:01:05.005Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 創業以来「寄付額の前年割れゼロ」　さとふる流「物価高でも売れる」返礼品開発の極意",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news013.html",
+      "pubDate": "2026-12-30T02:30:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -135,14 +143,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia エンタープライズ] 「AIでCOBOL変換」は百害あって一利なし？ 日立撤退で揺れた2026年「レガシー刷新」記事トップ10【年間ランキング】",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news098.html",
-      "pubDate": "2026-12-29T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 【2027年の技術トレンド10選】　半導体、防衛、宇宙……日本の勝機は？　OpenAIに出資した米投資家が解説",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
       "pubDate": "2026-12-29T23:00:00.000Z"
     },
     {
