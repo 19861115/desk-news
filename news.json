@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T02:15:48.322Z",
+  "updatedAt": "2026-12-30T02:30:52.688Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "青森県で震度4 津波の心配なし",
+      "link": "https://news.yahoo.co.jp/pickup/6608144?source=rss",
+      "pubDate": "2026-12-30T02:18:51.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -200,14 +208,6 @@
       "title": "維新与党入り1年「次の一手」語る",
       "link": "https://news.yahoo.co.jp/pickup/6608086?source=rss",
       "pubDate": "2026-12-29T11:45:21.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "キューバ 緊張緩和重要と茂木外相",
-      "link": "https://news.yahoo.co.jp/pickup/6608065?source=rss",
-      "pubDate": "2026-12-29T09:20:13.000Z"
     },
     {
       "category": "科学",
