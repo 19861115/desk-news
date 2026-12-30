@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T01:45:43.345Z",
+  "updatedAt": "2026-12-30T02:01:02.678Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "「Gemini」2モデルのコード流出",
+      "link": "https://news.yahoo.co.jp/pickup/6608141?source=rss",
+      "pubDate": "2026-12-30T01:53:17.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -232,14 +240,6 @@
       "title": "マイナポータル1/4朝まで全て停止",
       "link": "https://news.yahoo.co.jp/pickup/6608010?source=rss",
       "pubDate": "2026-12-29T00:14:17.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "サイバー攻撃で漏洩 今年8.7億件",
-      "link": "https://news.yahoo.co.jp/pickup/6608007?source=rss",
-      "pubDate": "2026-12-28T23:39:13.000Z"
     },
     {
       "category": "科学",
