@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-30T08:15:54.953Z",
+  "updatedAt": "2026-12-30T08:30:59.420Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "年明け寒波がUターン直撃か 注意",
+      "link": "https://news.yahoo.co.jp/pickup/6608191?source=rss",
+      "pubDate": "2026-12-30T08:19:45.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] AIはPCで“やりたいこと”をどう変えたのか？　AIエージェントが広がった2026年を振り返る",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news018.html",
+      "pubDate": "2026-12-30T08:00:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -122,14 +138,6 @@
       "pubDate": "2026-12-30T02:30:00.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "都心 67年ぶり年越しに本降り雨か",
-      "link": "https://news.yahoo.co.jp/pickup/6608142?source=rss",
-      "pubDate": "2026-12-30T02:03:38.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -151,14 +159,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia Mobile] 【3COINS】3080円の「ウォッチ充電＆ACアダプター」　Apple WatchとUSB Type-C機器を2台同時充電",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/30/news014.html",
-      "pubDate": "2026-12-30T01:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] AIが進化しても残る難題　「リアルタイム翻訳」は会話に合う訳し方を選べるか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004456/",
       "pubDate": "2026-12-30T01:00:00.000Z"
     },
     {
@@ -240,6 +240,46 @@
       "title": "27年幕開け飾る しぶんぎ座流星群",
       "link": "https://news.yahoo.co.jp/pickup/6608057?source=rss",
       "pubDate": "2026-12-29T07:59:25.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z-853.html",
+      "pubDate": "2026-12-29T01:30:35.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-3.html",
+      "pubDate": "2026-12-28T15:32:18.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
+      "pubDate": "2026-12-28T04:50:39.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/k-9.html",
+      "pubDate": "2026-12-27T04:29:31.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ヨドバシの12月上期のランキングで「α7V」「α7CII」がワンツー、「PEN」はランク外に（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/127v7ciipen.html",
+      "pubDate": "2026-12-26T10:47:11.000Z"
     }
   ]
 }
