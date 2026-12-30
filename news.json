@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T09:45:47.431Z",
+  "updatedAt": "2026-12-30T10:01:08.591Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "グッチの社内会議流出 反発広がる",
+      "link": "https://news.yahoo.co.jp/pickup/6608208?source=rss",
+      "pubDate": "2026-12-30T09:54:41.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -24,14 +32,6 @@
       "title": "東北新幹線 全線で運転を再開",
       "link": "https://news.yahoo.co.jp/pickup/6608198?source=rss",
       "pubDate": "2026-12-30T08:56:20.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンは「Z9II」の完成を待たずにEXPEED8を次期種から投入するべき（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z9iiexpeed8.html",
-      "pubDate": "2026-12-30T08:29:36.000Z"
     },
     {
       "category": "国内",
@@ -162,14 +162,6 @@
       "pubDate": "2026-12-30T01:53:17.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "ピューロランドがV字回復 背景",
-      "link": "https://news.yahoo.co.jp/pickup/6608137?source=rss",
-      "pubDate": "2026-12-30T01:28:05.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -248,38 +240,6 @@
       "title": "27年幕開け飾る しぶんぎ座流星群",
       "link": "https://news.yahoo.co.jp/pickup/6608057?source=rss",
       "pubDate": "2026-12-29T07:59:25.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z-853.html",
-      "pubDate": "2026-12-29T01:30:35.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7siv-3.html",
-      "pubDate": "2026-12-28T15:32:18.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
-      "pubDate": "2026-12-28T04:50:39.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/k-9.html",
-      "pubDate": "2026-12-27T04:29:31.000Z"
     }
   ]
 }
