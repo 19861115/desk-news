@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T07:31:01.178Z",
+  "updatedAt": "2026-12-30T07:45:52.022Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "韓国の豚 日本の腎臓病患者救う?",
+      "link": "https://news.yahoo.co.jp/pickup/6608184?source=rss",
+      "pubDate": "2026-12-30T07:40:25.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -232,14 +240,6 @@
       "title": "店頭から水族館に ホテイウオ人気",
       "link": "https://news.yahoo.co.jp/pickup/6608026?source=rss",
       "pubDate": "2026-12-29T03:09:39.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "寒い日の子どもの水難 なぜ起きる",
-      "link": "https://news.yahoo.co.jp/pickup/6608001?source=rss",
-      "pubDate": "2026-12-28T23:02:27.000Z"
     }
   ]
 }
