@@ -1,13 +1,109 @@
 {
-  "updatedAt": "2026-12-30T11:45:56.468Z",
+  "updatedAt": "2026-12-30T23:01:06.110Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "あす東北や北陸は大雪予報 警戒を",
+      "link": "https://news.yahoo.co.jp/pickup/6608252?source=rss",
+      "pubDate": "2026-12-30T22:36:47.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
       "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Appleがついにスマートディスプレイを出すも日本では未発売／Androidのマイナカード開始――2026年10月を振り返る",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/30/news019.html",
-      "pubDate": "2026-12-30T11:00:00.000Z"
+      "title": "[ITmedia エンタープライズ] 「Windows+R」は押さないで！　2026年によく読まれた10本に見るセキュリティの新常識【年間ランキング】",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/31/news006.html",
+      "pubDate": "2026-12-30T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] スキのボタンを「星→ハート」に、「サポートする」→「チップで応援」　noteが実践する「デザインの工夫」の効果",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news002.html",
+      "pubDate": "2026-12-30T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 「自己都合退職」だと数千万円を損する!?　シリコンバレーのエンジニアが体験した“レイオフ天国“のリアル",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news001.html",
+      "pubDate": "2026-12-30T22:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 散財を控えた2026年　それでも自腹で買ってよかった4製品 「Galaxy Z Fold8」「XREAL AURA」に“Claude自作アプリ”も",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/31/news012.html",
+      "pubDate": "2026-12-30T21:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] AI革命、日本企業の勝ち筋は？　経産省、レゾナック、ダイキン、マクニカ、フジクラに聞く【ヒット記事まとめ読み】",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news007.html",
+      "pubDate": "2026-12-30T21:00:00.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "GMO攻撃 北朝鮮系の痕跡を確認",
+      "link": "https://news.yahoo.co.jp/pickup/6608240?source=rss",
+      "pubDate": "2026-12-30T14:05:28.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "同性婚訴訟原告ら8年にわたる思い",
+      "link": "https://news.yahoo.co.jp/pickup/6608239?source=rss",
+      "pubDate": "2026-12-30T13:59:20.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "「逆輸入車」が過去最多 品質向上",
+      "link": "https://news.yahoo.co.jp/pickup/6608238?source=rss",
+      "pubDate": "2026-12-30T13:33:11.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "チケ転売百枚超 メールで日常一変",
+      "link": "https://news.yahoo.co.jp/pickup/6608232?source=rss",
+      "pubDate": "2026-12-30T12:43:19.000Z"
+    },
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "メタAI責任者が謝罪 侮蔑的な言葉",
+      "link": "https://news.yahoo.co.jp/pickup/6608226?source=rss",
+      "pubDate": "2026-12-30T12:12:59.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "三井住友FG 印大手銀の買収発表",
+      "link": "https://news.yahoo.co.jp/pickup/6608224?source=rss",
+      "pubDate": "2026-12-30T11:53:09.000Z"
+    },
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米キューバ系住民 期待と不安の声",
+      "link": "https://news.yahoo.co.jp/pickup/6608222?source=rss",
+      "pubDate": "2026-12-30T11:46:57.000Z"
     },
     {
       "category": "国際",
@@ -42,44 +138,12 @@
       "pubDate": "2026-12-30T09:54:41.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "住宅ローン10年固定 3行金利下げ",
-      "link": "https://news.yahoo.co.jp/pickup/6608203?source=rss",
-      "pubDate": "2026-12-30T09:21:30.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] EVで長距離帰省、普段は意識しない「帰省先の充電」　横浜⇔岡山の往復で実感した自宅充電の価値",
-      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004476/",
-      "pubDate": "2026-12-30T09:06:58.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "東北新幹線 全線で運転を再開",
-      "link": "https://news.yahoo.co.jp/pickup/6608198?source=rss",
-      "pubDate": "2026-12-30T08:56:20.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "年明け寒波がUターン直撃か 注意",
-      "link": "https://news.yahoo.co.jp/pickup/6608191?source=rss",
-      "pubDate": "2026-12-30T08:19:45.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] AIはPCで“やりたいこと”をどう変えたのか？　AIエージェントが広がった2026年を振り返る",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news018.html",
-      "pubDate": "2026-12-30T08:00:00.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンは「Z9II」の完成を待たずにEXPEED8を次機種から投入するべき（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z9iiexpeed8.html",
+      "pubDate": "2026-12-30T08:29:36.000Z"
     },
     {
       "category": "科学",
@@ -114,36 +178,12 @@
       "pubDate": "2026-12-30T07:07:17.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "年末終値6万1060円 年1万円超上昇",
-      "link": "https://news.yahoo.co.jp/pickup/6608178?source=rss",
-      "pubDate": "2026-12-30T07:03:50.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "ファンがAIで作る原作の続き 波紋",
       "link": "https://news.yahoo.co.jp/pickup/6608170?source=rss",
       "pubDate": "2026-12-30T06:12:40.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] 海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
-      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
-      "pubDate": "2026-12-30T05:12:48.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米の攻撃 キューバ住民が不安語る",
-      "link": "https://news.yahoo.co.jp/pickup/6608157?source=rss",
-      "pubDate": "2026-12-30T04:15:36.000Z"
     },
     {
       "category": "国際",
@@ -160,14 +200,6 @@
       "title": "原発30km圏の全半壊1.4万件 能登",
       "link": "https://news.yahoo.co.jp/pickup/6608148?source=rss",
       "pubDate": "2026-12-30T03:01:49.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia News] パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」　原因はサイト側の実装　独大学が調査",
-      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
-      "pubDate": "2026-12-30T03:00:00.000Z"
     },
     {
       "category": "IT",
@@ -194,28 +226,12 @@
       "pubDate": "2026-12-30T00:38:03.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "毎日24時間開く子ども食堂の決意",
-      "link": "https://news.yahoo.co.jp/pickup/6608131?source=rss",
-      "pubDate": "2026-12-30T00:25:35.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "年末年始「ほろ酔い入浴」に注意",
       "link": "https://news.yahoo.co.jp/pickup/6608128?source=rss",
       "pubDate": "2026-12-30T00:12:05.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "AI時代のサイバー攻撃 どう備える",
-      "link": "https://news.yahoo.co.jp/pickup/6608122?source=rss",
-      "pubDate": "2026-12-29T23:51:16.000Z"
     },
     {
       "category": "科学",
@@ -226,20 +242,44 @@
       "pubDate": "2026-12-29T23:50:15.000Z"
     },
     {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "小学館 約228万人分情報漏えいか",
-      "link": "https://news.yahoo.co.jp/pickup/6608102?source=rss",
-      "pubDate": "2026-12-29T13:45:38.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "27年幕開け飾る しぶんぎ座流星群",
       "link": "https://news.yahoo.co.jp/pickup/6608057?source=rss",
       "pubDate": "2026-12-29T07:59:25.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z-853.html",
+      "pubDate": "2026-12-29T01:30:35.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-3.html",
+      "pubDate": "2026-12-28T15:32:18.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
+      "pubDate": "2026-12-28T04:50:39.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/k-9.html",
+      "pubDate": "2026-12-27T04:29:31.000Z"
     }
   ]
 }
