@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T03:15:44.032Z",
+  "updatedAt": "2026-12-30T03:30:54.874Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] 海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+      "pubDate": "2026-12-30T03:17:26.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -16,6 +24,14 @@
       "title": "原発30km圏の全半壊1.4万件 能登",
       "link": "https://news.yahoo.co.jp/pickup/6608148?source=rss",
       "pubDate": "2026-12-30T03:01:49.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」　原因はサイト側の実装　独大学が調査",
+      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+      "pubDate": "2026-12-30T03:00:00.000Z"
     },
     {
       "category": "ITmedia",
@@ -144,22 +160,6 @@
       "title": "米当局 ドア巡りテスラ車調査拡大",
       "link": "https://news.yahoo.co.jp/pickup/6608117?source=rss",
       "pubDate": "2026-12-29T23:07:56.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] なぜ6割超が「ウチの情シスは大丈夫」と思うのか　調査から見る、経営者の「ちぐはぐな認識」",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/30/news010.html",
-      "pubDate": "2026-12-29T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 「AIでCOBOL変換」は百害あって一利なし？ 日立撤退で揺れた2026年「レガシー刷新」記事トップ10【年間ランキング】",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news098.html",
-      "pubDate": "2026-12-29T23:00:00.000Z"
     },
     {
       "category": "経済",
