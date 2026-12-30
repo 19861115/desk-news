@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T08:45:43.042Z",
+  "updatedAt": "2026-12-30T09:01:04.786Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "東北新幹線 全線で運転を再開",
+      "link": "https://news.yahoo.co.jp/pickup/6608198?source=rss",
+      "pubDate": "2026-12-30T08:56:20.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -16,14 +24,6 @@
       "title": "[ITmedia PC USER] AIはPCで“やりたいこと”をどう変えたのか？　AIエージェントが広がった2026年を振り返る",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2612/30/news018.html",
       "pubDate": "2026-12-30T08:00:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "東北新幹線 東京-盛岡で見合わせ",
-      "link": "https://news.yahoo.co.jp/pickup/6608189?source=rss",
-      "pubDate": "2026-12-30T07:55:55.000Z"
     },
     {
       "category": "科学",
