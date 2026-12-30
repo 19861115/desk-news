@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T02:01:02.678Z",
+  "updatedAt": "2026-12-30T02:15:48.322Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "都心 67年ぶり年越しに本降り雨か",
+      "link": "https://news.yahoo.co.jp/pickup/6608142?source=rss",
+      "pubDate": "2026-12-30T02:03:38.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -136,14 +144,6 @@
       "title": "「カラオケ＋α」業界で進む変化",
       "link": "https://news.yahoo.co.jp/pickup/6608115?source=rss",
       "pubDate": "2026-12-29T22:50:07.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "路面凍結 帰省ラッシュに影響大",
-      "link": "https://news.yahoo.co.jp/pickup/6608116?source=rss",
-      "pubDate": "2026-12-29T22:46:00.000Z"
     },
     {
       "category": "国際",
