@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T02:01:09.210Z",
+  "updatedAt": "2026-12-31T02:15:45.852Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "キューバ大統領 米国に降伏しない",
+      "link": "https://news.yahoo.co.jp/pickup/6608276?source=rss",
+      "pubDate": "2026-12-31T02:07:25.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -160,14 +168,6 @@
       "title": "米キューバ系住民 期待と不安の声",
       "link": "https://news.yahoo.co.jp/pickup/6608222?source=rss",
       "pubDate": "2026-12-30T11:46:57.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "キューバ攻撃制限 米下院採決調整",
-      "link": "https://news.yahoo.co.jp/pickup/6608215?source=rss",
-      "pubDate": "2026-12-30T10:52:03.000Z"
     },
     {
       "category": "経済",
