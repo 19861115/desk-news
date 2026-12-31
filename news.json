@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-31T23:30:48.043Z",
+  "updatedAt": "2026-12-31T23:45:39.251Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "米のキューバ攻撃 展開は不透明",
+      "link": "https://news.yahoo.co.jp/pickup/6608405?source=rss",
+      "pubDate": "2026-12-31T23:40:31.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "郵便料金値上げ方針 はがき120円",
+      "link": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
+      "pubDate": "2026-12-31T23:36:33.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -178,14 +194,6 @@
       "pubDate": "2026-12-31T08:54:48.000Z"
     },
     {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "チョコ市場前半戦 2トップけん引",
-      "link": "https://news.yahoo.co.jp/pickup/6608309?source=rss",
-      "pubDate": "2026-12-31T07:40:00.000Z"
-    },
-    {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
       "badgeClass": "badge-camera",
@@ -200,14 +208,6 @@
       "title": "餅による窒息注意 有効な応急手当",
       "link": "https://news.yahoo.co.jp/pickup/6608277?source=rss",
       "pubDate": "2026-12-31T02:16:58.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "キューバ大統領 米国に降伏しない",
-      "link": "https://news.yahoo.co.jp/pickup/6608276?source=rss",
-      "pubDate": "2026-12-31T02:07:25.000Z"
     },
     {
       "category": "IT",
