@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-31T10:01:03.845Z",
+  "updatedAt": "2026-12-31T10:15:40.321Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "JR西 1日と2日で一部運休可能性",
+      "link": "https://news.yahoo.co.jp/pickup/6608340?source=rss",
+      "pubDate": "2026-12-31T10:12:40.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "お年玉もらわぬ小学生増加か 背景",
+      "link": "https://news.yahoo.co.jp/pickup/6608338?source=rss",
+      "pubDate": "2026-12-31T10:10:20.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -24,6 +40,14 @@
       "title": "もし雪道で立ち往生したら 注意点",
       "link": "https://news.yahoo.co.jp/pickup/6608329?source=rss",
       "pubDate": "2026-12-31T09:31:39.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "マップカメラの2026年カメラ販売数トップ10（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/202610-1.html",
+      "pubDate": "2026-12-31T08:59:51.000Z"
     },
     {
       "category": "科学",
@@ -96,22 +120,6 @@
       "title": "パナソニックが1月23日にイベントを開催、「LUMIX S9 II」発表の可能性あり？（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/123lumix-s9-ii.html",
       "pubDate": "2026-12-31T05:47:45.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "マチアプに疲れ どう距離縮める",
-      "link": "https://news.yahoo.co.jp/pickup/6608295?source=rss",
-      "pubDate": "2026-12-31T05:20:25.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "年末ジャンボ 当せん番号が決定",
-      "link": "https://news.yahoo.co.jp/pickup/6608287?source=rss",
-      "pubDate": "2026-12-31T04:04:22.000Z"
     },
     {
       "category": "ITmedia",
@@ -272,14 +280,6 @@
       "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/7siv-3.html",
       "pubDate": "2026-12-28T15:32:18.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
-      "pubDate": "2026-12-28T04:50:39.000Z"
     }
   ]
 }
