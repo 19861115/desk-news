@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-31T08:30:58.009Z",
+  "updatedAt": "2026-12-31T08:45:42.640Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "元日は全国的に大荒れ 移動時注意",
+      "link": "https://news.yahoo.co.jp/pickup/6608318?source=rss",
+      "pubDate": "2026-12-31T08:33:35.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "未年生まれ 干支別で9番目の多さ",
+      "link": "https://news.yahoo.co.jp/pickup/6608317?source=rss",
+      "pubDate": "2026-12-31T08:31:16.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "宝くじ抽せん会 ハプニングの嵐",
+      "link": "https://news.yahoo.co.jp/pickup/6608316?source=rss",
+      "pubDate": "2026-12-31T08:29:35.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -69,33 +93,9 @@
       "category": "国内",
       "group": "ニュース",
       "badgeClass": "badge-domestic",
-      "title": "「初日の出暴走」監視と摘発の今",
-      "link": "https://news.yahoo.co.jp/pickup/6608290?source=rss",
-      "pubDate": "2026-12-31T04:42:28.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
       "title": "年末ジャンボ 当せん番号が決定",
       "link": "https://news.yahoo.co.jp/pickup/6608287?source=rss",
       "pubDate": "2026-12-31T04:04:22.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "高校生の自殺増加 届かない支援",
-      "link": "https://news.yahoo.co.jp/pickup/6608285?source=rss",
-      "pubDate": "2026-12-31T03:45:55.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "少女雑誌の憲法付録巡り 識者見解",
-      "link": "https://news.yahoo.co.jp/pickup/6608284?source=rss",
-      "pubDate": "2026-12-31T03:35:16.000Z"
     },
     {
       "category": "ITmedia",
