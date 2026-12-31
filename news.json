@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-31T23:15:50.627Z",
+  "updatedAt": "2026-12-31T23:30:48.043Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "各地の「初日の出」SNS上の投稿",
+      "link": "https://news.yahoo.co.jp/pickup/6608404?source=rss",
+      "pubDate": "2026-12-31T23:19:23.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia エンタープライズ] 「英数・記号の混在」のパスワードはもう古い　2027年正月休みに押さえたい「まとめ読みeBook」トップ10",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2701/01/news002.html",
+      "pubDate": "2026-12-31T23:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia ビジネスオンライン] 図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "link": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "pubDate": "2026-12-31T23:00:00.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -66,28 +90,12 @@
       "pubDate": "2026-12-31T15:27:35.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "総裁選 対立候補現れるかが焦点",
-      "link": "https://news.yahoo.co.jp/pickup/6608382?source=rss",
-      "pubDate": "2026-12-31T14:54:54.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia PC USER] 「SwitchBot RGBIC フロアライト」があれば、1台で複数の色を同時に光らせて部屋の雰囲気を変えられる",
-      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/31/news024.html",
-      "pubDate": "2026-12-31T14:53:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] 「SwitchBot スマートロック Ultra 顔認証パッドProセット」があれば、鍵を取り出さずに顔や手のひらで玄関を解錠できる",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/31/news023.html",
-      "pubDate": "2026-12-31T14:49:00.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "あけましておめでとうございます（デジカメinfo）",
+      "link": "https://digicame-info.com/2027/01/post-1981.html",
+      "pubDate": "2026-12-31T15:01:30.000Z"
     },
     {
       "category": "国際",
@@ -154,6 +162,14 @@
       "pubDate": "2026-12-31T09:34:34.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "マップカメラの2026年カメラ販売数トップ10（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/202610-1.html",
+      "pubDate": "2026-12-31T08:59:51.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -168,6 +184,14 @@
       "title": "チョコ市場前半戦 2トップけん引",
       "link": "https://news.yahoo.co.jp/pickup/6608309?source=rss",
       "pubDate": "2026-12-31T07:40:00.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニックが1月23日にイベントを開催、「LUMIX S9 II」発表の可能性あり？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/123lumix-s9-ii.html",
+      "pubDate": "2026-12-31T05:47:45.000Z"
     },
     {
       "category": "科学",
@@ -218,6 +242,14 @@
       "pubDate": "2026-12-30T12:12:59.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンは「Z9II」の完成を待たずにEXPEED8を次機種から投入するべき（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z9iiexpeed8.html",
+      "pubDate": "2026-12-30T08:29:36.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +272,14 @@
       "title": "「Gemini」2モデルのコード流出",
       "link": "https://news.yahoo.co.jp/pickup/6608141?source=rss",
       "pubDate": "2026-12-30T01:53:17.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z-853.html",
+      "pubDate": "2026-12-29T01:30:35.000Z"
     }
   ]
 }
