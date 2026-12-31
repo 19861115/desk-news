@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T11:00:57.161Z",
+  "updatedAt": "2026-12-31T11:15:43.833Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "北海道から北陸 警報級の大雪恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6608348?source=rss",
+      "pubDate": "2026-12-31T11:10:02.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -80,14 +88,6 @@
       "title": "年末宝くじ抽せん ハプニング連発",
       "link": "https://news.yahoo.co.jp/pickup/6608324?source=rss",
       "pubDate": "2026-12-31T08:47:26.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "元日は全国的に大荒れ 移動時注意",
-      "link": "https://news.yahoo.co.jp/pickup/6608318?source=rss",
-      "pubDate": "2026-12-31T08:33:35.000Z"
     },
     {
       "category": "国内",
