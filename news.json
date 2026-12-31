@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T04:01:07.811Z",
+  "updatedAt": "2026-12-31T04:15:48.207Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "年末ジャンボ 当せん番号が決定",
+      "link": "https://news.yahoo.co.jp/pickup/6608287?source=rss",
+      "pubDate": "2026-12-31T04:04:22.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -136,14 +144,6 @@
       "title": "香港の駅構内に不審物 邦人を逮捕",
       "link": "https://news.yahoo.co.jp/pickup/6608261?source=rss",
       "pubDate": "2026-12-30T23:57:47.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "あす東北や北陸は大雪予報 警戒を",
-      "link": "https://news.yahoo.co.jp/pickup/6608252?source=rss",
-      "pubDate": "2026-12-30T22:36:47.000Z"
     },
     {
       "category": "IT",
