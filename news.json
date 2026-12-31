@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:01:14.093Z",
+  "updatedAt": "2026-12-31T08:15:44.850Z",
   "items": [
     {
       "category": "国際",
@@ -32,6 +32,14 @@
       "title": "「第4の肉」注目の羊 輸入量増加",
       "link": "https://news.yahoo.co.jp/pickup/6608302?source=rss",
       "pubDate": "2026-12-31T06:30:34.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニックが1月23日にイベントを開催、「LUMIX S9 II」発表の可能性あり？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/123lumix-s9-ii.html",
+      "pubDate": "2026-12-31T05:47:45.000Z"
     },
     {
       "category": "国内",
@@ -202,6 +210,14 @@
       "pubDate": "2026-12-30T12:12:59.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンは「Z9II」の完成を待たずにEXPEED8を次機種から投入するべき（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z9iiexpeed8.html",
+      "pubDate": "2026-12-30T08:29:36.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,6 +256,30 @@
       "title": "年末年始「ほろ酔い入浴」に注意",
       "link": "https://news.yahoo.co.jp/pickup/6608128?source=rss",
       "pubDate": "2026-12-30T00:12:05.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z-853.html",
+      "pubDate": "2026-12-29T01:30:35.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-3.html",
+      "pubDate": "2026-12-28T15:32:18.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
+      "pubDate": "2026-12-28T04:50:39.000Z"
     }
   ]
 }
