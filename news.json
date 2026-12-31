@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T04:45:54.586Z",
+  "updatedAt": "2026-12-31T05:01:19.032Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "中国車を2042年まで販売禁止 米国",
+      "link": "https://news.yahoo.co.jp/pickup/6608291?source=rss",
+      "pubDate": "2026-12-31T04:53:48.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -168,14 +176,6 @@
       "title": "GMO攻撃 北朝鮮系の痕跡を確認",
       "link": "https://news.yahoo.co.jp/pickup/6608240?source=rss",
       "pubDate": "2026-12-30T14:05:28.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "「逆輸入車」が過去最多 品質向上",
-      "link": "https://news.yahoo.co.jp/pickup/6608238?source=rss",
-      "pubDate": "2026-12-30T13:33:11.000Z"
     },
     {
       "category": "経済",
