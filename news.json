@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-31T03:15:58.968Z",
+  "updatedAt": "2026-12-31T03:31:01.845Z",
   "items": [
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia PC USER] 「同時充電でPCへの給電が止まる」問題を解決！　2万7500mAh／240Wモバイルバッテリーと“MagSafe重ね付け”“人感ライト付き”まで Belkinのモバイルバッテリー3製品を試す",
+      "link": "https://www.itmedia.co.jp/pcuser/articles/2612/31/news013.html",
+      "pubDate": "2026-12-31T03:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
+      "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "pubDate": "2026-12-31T03:00:00.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -104,22 +120,6 @@
       "title": "香港の駅構内に不審物 邦人を逮捕",
       "link": "https://news.yahoo.co.jp/pickup/6608261?source=rss",
       "pubDate": "2026-12-30T23:57:47.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 生成AIの「モデル」「ハーネス」「アプリ」どう違う？　知れば納得、AIシステムの仕組み",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
-      "pubDate": "2026-12-30T23:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 生成AIはなぜ「人間みたい」に文章を書けるの？　AI時代の“超基礎“を教えます",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
-      "pubDate": "2026-12-30T23:00:00.000Z"
     },
     {
       "category": "国内",
