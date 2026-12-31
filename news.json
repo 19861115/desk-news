@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:15:40.321Z",
+  "updatedAt": "2026-12-31T10:30:51.326Z",
   "items": [
     {
       "category": "経済",
@@ -16,6 +16,14 @@
       "title": "お年玉もらわぬ小学生増加か 背景",
       "link": "https://news.yahoo.co.jp/pickup/6608338?source=rss",
       "pubDate": "2026-12-31T10:10:20.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] 令和の世の中に「INFOBAR」が復活　ただしその姿は――2026年11月を振り返る",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/31/news014.html",
+      "pubDate": "2026-12-31T10:00:00.000Z"
     },
     {
       "category": "国際",
@@ -191,14 +199,6 @@
       "badgeClass": "badge-itmedia",
       "title": "[ITmedia Mobile] オーディオテクニカのワイヤレスイヤフォンが9％オフで3万8000円に　最大45時間再生＆ノイキャン対応",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/31/news009.html",
-      "pubDate": "2026-12-31T01:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia Mobile] Galaxy Z Fold8が2連覇、価格据え置きのarrows Alpha2が快挙　「スマホ・オブ・ザ・イヤー2026」全配点と講評",
-      "link": "https://www.itmedia.co.jp/mobile/articles/2612/31/news011.html",
       "pubDate": "2026-12-31T01:00:00.000Z"
     },
     {
