@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T06:45:44.928Z",
+  "updatedAt": "2026-12-31T07:01:10.581Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "荒天影響 新千歳発着便が34便欠航",
+      "link": "https://news.yahoo.co.jp/pickup/6608303?source=rss",
+      "pubDate": "2026-12-31T06:57:25.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -56,14 +64,6 @@
       "title": "「初日の出暴走」監視と摘発の今",
       "link": "https://news.yahoo.co.jp/pickup/6608290?source=rss",
       "pubDate": "2026-12-31T04:42:28.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "環境激変 倒産「過去最多」相次ぐ",
-      "link": "https://news.yahoo.co.jp/pickup/6608288?source=rss",
-      "pubDate": "2026-12-31T04:25:42.000Z"
     },
     {
       "category": "国内",
