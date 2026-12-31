@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T06:30:56.446Z",
+  "updatedAt": "2026-12-31T06:45:44.928Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "「第4の肉」注目の羊 輸入量増加",
+      "link": "https://news.yahoo.co.jp/pickup/6608302?source=rss",
+      "pubDate": "2026-12-31T06:30:34.000Z"
+    },
     {
       "category": "デジカメinfo",
       "group": "カメラ・ホビー",
@@ -192,14 +200,6 @@
       "title": "GMO攻撃 北朝鮮系の痕跡を確認",
       "link": "https://news.yahoo.co.jp/pickup/6608240?source=rss",
       "pubDate": "2026-12-30T14:05:28.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "チケ転売百枚超 メールで日常一変",
-      "link": "https://news.yahoo.co.jp/pickup/6608232?source=rss",
-      "pubDate": "2026-12-30T12:43:19.000Z"
     },
     {
       "category": "IT",
