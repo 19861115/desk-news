@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-31T04:31:11.104Z",
+  "updatedAt": "2026-12-31T04:45:54.586Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "年越しそば 物価高騰のあおりも",
+      "link": "https://news.yahoo.co.jp/pickup/6608292?source=rss",
+      "pubDate": "2026-12-31T04:43:55.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "「初日の出暴走」監視と摘発の今",
+      "link": "https://news.yahoo.co.jp/pickup/6608290?source=rss",
+      "pubDate": "2026-12-31T04:42:28.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -130,14 +146,6 @@
       "pubDate": "2026-12-31T00:55:49.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "浸水想定区域図に誤り 読売調査",
-      "link": "https://news.yahoo.co.jp/pickup/6608265?source=rss",
-      "pubDate": "2026-12-31T00:41:04.000Z"
-    },
-    {
       "category": "国際",
       "group": "ニュース",
       "badgeClass": "badge-world",
@@ -192,14 +200,6 @@
       "title": "三井住友FG 印大手銀の買収発表",
       "link": "https://news.yahoo.co.jp/pickup/6608224?source=rss",
       "pubDate": "2026-12-30T11:53:09.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "日本郵政 楽天G株で718億円損失",
-      "link": "https://news.yahoo.co.jp/pickup/6608210?source=rss",
-      "pubDate": "2026-12-30T10:12:59.000Z"
     },
     {
       "category": "科学",
