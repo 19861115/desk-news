@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-31T09:30:54.493Z",
+  "updatedAt": "2026-12-31T09:45:46.352Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "ケリングCEO謝罪 客への発言巡り",
+      "link": "https://news.yahoo.co.jp/pickup/6608331?source=rss",
+      "pubDate": "2026-12-31T09:34:34.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "もし雪道で立ち往生したら 注意点",
+      "link": "https://news.yahoo.co.jp/pickup/6608329?source=rss",
+      "pubDate": "2026-12-31T09:31:39.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -74,28 +90,12 @@
       "pubDate": "2026-12-31T05:47:45.000Z"
     },
     {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "元日～大雪予想 予定変更も検討を",
-      "link": "https://news.yahoo.co.jp/pickup/6608298?source=rss",
-      "pubDate": "2026-12-31T05:45:33.000Z"
-    },
-    {
       "category": "経済",
       "group": "ニュース",
       "badgeClass": "badge-business",
       "title": "マチアプに疲れ どう距離縮める",
       "link": "https://news.yahoo.co.jp/pickup/6608295?source=rss",
       "pubDate": "2026-12-31T05:20:25.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "中国車を2042年まで販売禁止 米国",
-      "link": "https://news.yahoo.co.jp/pickup/6608291?source=rss",
-      "pubDate": "2026-12-31T04:53:48.000Z"
     },
     {
       "category": "国内",
