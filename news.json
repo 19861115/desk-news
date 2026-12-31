@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T00:45:42.566Z",
+  "updatedAt": "2026-12-31T01:01:07.023Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "町長が急逝 冬に増える大動脈解離",
+      "link": "https://news.yahoo.co.jp/pickup/6608268?source=rss",
+      "pubDate": "2026-12-31T00:55:49.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -162,14 +170,6 @@
       "pubDate": "2026-12-30T09:54:41.000Z"
     },
     {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンは「Z9II」の完成を待たずにEXPEED8を次機種から投入するべき（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z9iiexpeed8.html",
-      "pubDate": "2026-12-30T08:29:36.000Z"
-    },
-    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -240,46 +240,6 @@
       "title": "ダラダラ飲み注意 歯溶かす酸蝕症",
       "link": "https://news.yahoo.co.jp/pickup/6608126?source=rss",
       "pubDate": "2026-12-29T23:50:15.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "27年幕開け飾る しぶんぎ座流星群",
-      "link": "https://news.yahoo.co.jp/pickup/6608057?source=rss",
-      "pubDate": "2026-12-29T07:59:25.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z-853.html",
-      "pubDate": "2026-12-29T01:30:35.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7siv-3.html",
-      "pubDate": "2026-12-28T15:32:18.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
-      "pubDate": "2026-12-28T04:50:39.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/k-9.html",
-      "pubDate": "2026-12-27T04:29:31.000Z"
     }
   ]
 }
