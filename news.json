@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T03:45:42.665Z",
+  "updatedAt": "2026-12-31T04:01:07.811Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "高校生の自殺増加 届かない支援",
+      "link": "https://news.yahoo.co.jp/pickup/6608285?source=rss",
+      "pubDate": "2026-12-31T03:45:55.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -144,14 +152,6 @@
       "title": "GMO攻撃 北朝鮮系の痕跡を確認",
       "link": "https://news.yahoo.co.jp/pickup/6608240?source=rss",
       "pubDate": "2026-12-30T14:05:28.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "同性婚訴訟原告ら8年にわたる思い",
-      "link": "https://news.yahoo.co.jp/pickup/6608239?source=rss",
-      "pubDate": "2026-12-30T13:59:20.000Z"
     },
     {
       "category": "経済",
