@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-31T07:30:57.021Z",
+  "updatedAt": "2026-12-31T07:45:49.094Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "国連事務総長 後任不在の中で退任",
+      "link": "https://news.yahoo.co.jp/pickup/6608307?source=rss",
+      "pubDate": "2026-12-31T07:41:04.000Z"
+    },
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "チョコ市場前半戦 2トップけん引",
+      "link": "https://news.yahoo.co.jp/pickup/6608309?source=rss",
+      "pubDate": "2026-12-31T07:40:00.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -16,14 +32,6 @@
       "title": "「第4の肉」注目の羊 輸入量増加",
       "link": "https://news.yahoo.co.jp/pickup/6608302?source=rss",
       "pubDate": "2026-12-31T06:30:34.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニックが1月23日にイベントを開催、「LUMIX S9 II」発表の可能性あり？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/123lumix-s9-ii.html",
-      "pubDate": "2026-12-31T05:47:45.000Z"
     },
     {
       "category": "国内",
@@ -48,14 +56,6 @@
       "title": "中国車を2042年まで販売禁止 米国",
       "link": "https://news.yahoo.co.jp/pickup/6608291?source=rss",
       "pubDate": "2026-12-31T04:53:48.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "年越しそば 物価高騰のあおりも",
-      "link": "https://news.yahoo.co.jp/pickup/6608292?source=rss",
-      "pubDate": "2026-12-31T04:43:55.000Z"
     },
     {
       "category": "国内",
@@ -186,14 +186,6 @@
       "pubDate": "2026-12-31T00:21:27.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "香港の駅構内に不審物 邦人を逮捕",
-      "link": "https://news.yahoo.co.jp/pickup/6608261?source=rss",
-      "pubDate": "2026-12-30T23:57:47.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -208,14 +200,6 @@
       "title": "メタAI責任者が謝罪 侮蔑的な言葉",
       "link": "https://news.yahoo.co.jp/pickup/6608226?source=rss",
       "pubDate": "2026-12-30T12:12:59.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンは「Z9II」の完成を待たずにEXPEED8を次機種から投入するべき（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z9iiexpeed8.html",
-      "pubDate": "2026-12-30T08:29:36.000Z"
     },
     {
       "category": "科学",
@@ -256,30 +240,6 @@
       "title": "年末年始「ほろ酔い入浴」に注意",
       "link": "https://news.yahoo.co.jp/pickup/6608128?source=rss",
       "pubDate": "2026-12-30T00:12:05.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/z-853.html",
-      "pubDate": "2026-12-29T01:30:35.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/7siv-3.html",
-      "pubDate": "2026-12-28T15:32:18.000Z"
-    },
-    {
-      "category": "デジカメinfo",
-      "group": "カメラ・ホビー",
-      "badgeClass": "badge-camera",
-      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
-      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
-      "pubDate": "2026-12-28T04:50:39.000Z"
     }
   ]
 }
