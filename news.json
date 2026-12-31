@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-31T08:45:42.640Z",
+  "updatedAt": "2026-12-31T09:01:02.799Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "融解する氷河 姿を現す貴重な遺物",
+      "link": "https://news.yahoo.co.jp/pickup/6608323?source=rss",
+      "pubDate": "2026-12-31T08:54:48.000Z"
+    },
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "年末宝くじ抽せん ハプニング連発",
+      "link": "https://news.yahoo.co.jp/pickup/6608324?source=rss",
+      "pubDate": "2026-12-31T08:47:26.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -16,14 +32,6 @@
       "title": "未年生まれ 干支別で9番目の多さ",
       "link": "https://news.yahoo.co.jp/pickup/6608317?source=rss",
       "pubDate": "2026-12-31T08:31:16.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "宝くじ抽せん会 ハプニングの嵐",
-      "link": "https://news.yahoo.co.jp/pickup/6608316?source=rss",
-      "pubDate": "2026-12-31T08:29:35.000Z"
     },
     {
       "category": "国際",
@@ -248,14 +256,6 @@
       "title": "「Gemini」2モデルのコード流出",
       "link": "https://news.yahoo.co.jp/pickup/6608141?source=rss",
       "pubDate": "2026-12-30T01:53:17.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "年末年始「ほろ酔い入浴」に注意",
-      "link": "https://news.yahoo.co.jp/pickup/6608128?source=rss",
-      "pubDate": "2026-12-30T00:12:05.000Z"
     },
     {
       "category": "デジカメinfo",
