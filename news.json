@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T01:15:41.799Z",
+  "updatedAt": "2026-12-31T01:30:49.564Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "細断した文書をAIが復元 対策は",
+      "link": "https://news.yahoo.co.jp/pickup/6608272?source=rss",
+      "pubDate": "2026-12-31T01:21:22.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -8,6 +16,30 @@
       "title": "キューバ攻撃 バンス副大統領沈黙",
       "link": "https://news.yahoo.co.jp/pickup/6608270?source=rss",
       "pubDate": "2026-12-31T01:12:10.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia News] PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
+      "link": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+      "pubDate": "2026-12-31T01:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] オーディオテクニカのワイヤレスイヤフォンが9％オフで3万8000円に　最大45時間再生＆ノイキャン対応",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/31/news009.html",
+      "pubDate": "2026-12-31T01:00:00.000Z"
+    },
+    {
+      "category": "ITmedia",
+      "group": "IT・メディア",
+      "badgeClass": "badge-itmedia",
+      "title": "[ITmedia Mobile] Galaxy Z Fold8が2連覇、価格据え置きのarrows Alpha2が快挙　「スマホ・オブ・ザ・イヤー2026」全配点と講評",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/31/news011.html",
+      "pubDate": "2026-12-31T01:00:00.000Z"
     },
     {
       "category": "科学",
@@ -64,30 +96,6 @@
       "title": "あす東北や北陸は大雪予報 警戒を",
       "link": "https://news.yahoo.co.jp/pickup/6608252?source=rss",
       "pubDate": "2026-12-30T22:36:47.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia エンタープライズ] 「Windows+R」は押さないで！　2026年によく読まれた10本に見るセキュリティの新常識【年間ランキング】",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/31/news006.html",
-      "pubDate": "2026-12-30T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] スキのボタンを「星→ハート」に、「サポートする」→「チップで応援」　noteが実践する「デザインの工夫」の効果",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news002.html",
-      "pubDate": "2026-12-30T22:00:00.000Z"
-    },
-    {
-      "category": "ITmedia",
-      "group": "IT・メディア",
-      "badgeClass": "badge-itmedia",
-      "title": "[ITmedia ビジネスオンライン] 「自己都合退職」だと数千万円を損する!?　シリコンバレーのエンジニアが体験した“レイオフ天国“のリアル",
-      "link": "https://www.itmedia.co.jp/business/articles/2612/31/news001.html",
-      "pubDate": "2026-12-30T22:00:00.000Z"
     },
     {
       "category": "IT",
@@ -224,14 +232,6 @@
       "title": "「Gemini」2モデルのコード流出",
       "link": "https://news.yahoo.co.jp/pickup/6608141?source=rss",
       "pubDate": "2026-12-30T01:53:17.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "世論ゆがめる? スマホ農場の実態",
-      "link": "https://news.yahoo.co.jp/pickup/6608132?source=rss",
-      "pubDate": "2026-12-30T00:38:03.000Z"
     },
     {
       "category": "科学",
