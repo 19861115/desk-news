@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T00:30:57.223Z",
+  "updatedAt": "2026-12-31T00:45:42.566Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "浸水想定区域図に誤り 読売調査",
+      "link": "https://news.yahoo.co.jp/pickup/6608265?source=rss",
+      "pubDate": "2026-12-31T00:41:04.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -200,14 +208,6 @@
       "title": "ファンがAIで作る原作の続き 波紋",
       "link": "https://news.yahoo.co.jp/pickup/6608170?source=rss",
       "pubDate": "2026-12-30T06:12:40.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "原発30km圏の全半壊1.4万件 能登",
-      "link": "https://news.yahoo.co.jp/pickup/6608148?source=rss",
-      "pubDate": "2026-12-30T03:01:49.000Z"
     },
     {
       "category": "IT",
