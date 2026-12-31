@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-30T23:45:54.784Z",
+  "updatedAt": "2026-12-31T00:01:05.534Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "香港の駅構内に不審物 邦人を逮捕",
+      "link": "https://news.yahoo.co.jp/pickup/6608261?source=rss",
+      "pubDate": "2026-12-30T23:57:47.000Z"
+    },
     {
       "category": "ITmedia",
       "group": "IT・メディア",
@@ -138,6 +146,14 @@
       "pubDate": "2026-12-30T09:54:41.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンは「Z9II」の完成を待たずにEXPEED8を次機種から投入するべき（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z9iiexpeed8.html",
+      "pubDate": "2026-12-30T08:29:36.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
@@ -202,14 +218,6 @@
       "pubDate": "2026-12-30T01:53:17.000Z"
     },
     {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "米国民58%キューバ攻撃反対 米紙",
-      "link": "https://news.yahoo.co.jp/pickup/6608134?source=rss",
-      "pubDate": "2026-12-30T00:53:50.000Z"
-    },
-    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
@@ -240,6 +248,38 @@
       "title": "27年幕開け飾る しぶんぎ座流星群",
       "link": "https://news.yahoo.co.jp/pickup/6608057?source=rss",
       "pubDate": "2026-12-29T07:59:25.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z-853.html",
+      "pubDate": "2026-12-29T01:30:35.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ソニー「α7SIV」のリーク画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/7siv-3.html",
+      "pubDate": "2026-12-28T15:32:18.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニック「LUMIX S9II」がCP+前に発表されるのは99%確実？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/lumix-s9iicp99.html",
+      "pubDate": "2026-12-28T04:50:39.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "多くのKマウントレンズがディスコンに（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/k-9.html",
+      "pubDate": "2026-12-27T04:29:31.000Z"
     }
   ]
 }
