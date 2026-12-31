@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-31T01:30:49.564Z",
+  "updatedAt": "2026-12-31T01:45:44.560Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "初日の出は見られる? 元日の天気",
+      "link": "https://news.yahoo.co.jp/pickup/6608273?source=rss",
+      "pubDate": "2026-12-31T01:43:09.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -208,14 +216,6 @@
       "title": "韓国の豚 日本の腎臓病患者救う?",
       "link": "https://news.yahoo.co.jp/pickup/6608184?source=rss",
       "pubDate": "2026-12-30T07:40:25.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "酒酔い運転の摘発 九州などで急増",
-      "link": "https://news.yahoo.co.jp/pickup/6608179?source=rss",
-      "pubDate": "2026-12-30T07:09:41.000Z"
     },
     {
       "category": "IT",
