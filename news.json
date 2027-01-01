@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T04:15:39.050Z",
+  "updatedAt": "2027-01-01T04:30:51.721Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "台湾総統 対米関係は「盤石」強調",
+      "link": "https://news.yahoo.co.jp/pickup/6608438?source=rss",
+      "pubDate": "2027-01-01T04:18:38.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -160,14 +168,6 @@
       "title": "あけましておめでとうございます（デジカメinfo）",
       "link": "https://digicame-info.com/2027/01/post-1981.html",
       "pubDate": "2026-12-31T15:01:30.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "人の漢字は支え合う形 習氏が演説",
-      "link": "https://news.yahoo.co.jp/pickup/6608379?source=rss",
-      "pubDate": "2026-12-31T14:17:00.000Z"
     },
     {
       "category": "経済",
