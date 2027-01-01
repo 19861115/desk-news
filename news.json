@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T08:30:51.237Z",
+  "updatedAt": "2027-01-01T08:45:42.714Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "まるで別班 ミシュラン調査員とは",
+      "link": "https://news.yahoo.co.jp/pickup/6608464?source=rss",
+      "pubDate": "2027-01-01T08:35:11.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -96,14 +104,6 @@
       "title": "年賀状の元日配達 3億通下回る",
       "link": "https://news.yahoo.co.jp/pickup/6608418?source=rss",
       "pubDate": "2027-01-01T01:24:21.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "こどもNISAスタート 年間60万円",
-      "link": "https://news.yahoo.co.jp/pickup/6608413?source=rss",
-      "pubDate": "2027-01-01T00:46:09.000Z"
     },
     {
       "category": "国際",
