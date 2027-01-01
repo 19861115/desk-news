@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T06:15:36.432Z",
+  "updatedAt": "2027-01-01T06:30:53.350Z",
   "items": [
+    {
+      "category": "IT",
+      "group": "ニュース",
+      "badgeClass": "badge-it",
+      "title": "26年の漏洩情報は前年の23倍 集計",
+      "link": "https://news.yahoo.co.jp/pickup/6608451?source=rss",
+      "pubDate": "2027-01-01T06:18:37.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -264,14 +272,6 @@
       "title": "ファンがAIで作る原作の続き 波紋",
       "link": "https://news.yahoo.co.jp/pickup/6608170?source=rss",
       "pubDate": "2026-12-30T06:12:40.000Z"
-    },
-    {
-      "category": "IT",
-      "group": "ニュース",
-      "badgeClass": "badge-it",
-      "title": "「Gemini」2モデルのコード流出",
-      "link": "https://news.yahoo.co.jp/pickup/6608141?source=rss",
-      "pubDate": "2026-12-30T01:53:17.000Z"
     },
     {
       "category": "デジカメinfo",
