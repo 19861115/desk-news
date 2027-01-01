@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T00:15:42.702Z",
+  "updatedAt": "2027-01-01T00:30:48.607Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "フーシ派 紅海南部に機雷敷設か",
+      "link": "https://news.yahoo.co.jp/pickup/6608411?source=rss",
+      "pubDate": "2027-01-01T00:28:36.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -160,14 +168,6 @@
       "title": "選手の生体情報を管理 構想が浮上",
       "link": "https://news.yahoo.co.jp/pickup/6608335?source=rss",
       "pubDate": "2026-12-31T10:35:45.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "09年以降生まれにたばこ売らず 英",
-      "link": "https://news.yahoo.co.jp/pickup/6608332?source=rss",
-      "pubDate": "2026-12-31T09:47:55.000Z"
     },
     {
       "category": "経済",
