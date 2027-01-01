@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T06:30:53.350Z",
+  "updatedAt": "2027-01-01T06:45:42.412Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "日本海側 7日頃まで雪続く恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6608453?source=rss",
+      "pubDate": "2027-01-01T06:44:05.000Z"
+    },
     {
       "category": "IT",
       "group": "ニュース",
@@ -40,14 +48,6 @@
       "title": "記憶など「おいしさ」を左右 分析",
       "link": "https://news.yahoo.co.jp/pickup/6608437?source=rss",
       "pubDate": "2027-01-01T04:09:58.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "三が日 日本海側を中心に冬の嵐",
-      "link": "https://news.yahoo.co.jp/pickup/6608432?source=rss",
-      "pubDate": "2027-01-01T03:15:41.000Z"
     },
     {
       "category": "国際",
