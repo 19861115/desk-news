@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T10:01:13.480Z",
+  "updatedAt": "2027-01-01T10:15:41.077Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "流星群4日未明〜見頃 晴れ予報は",
+      "link": "https://news.yahoo.co.jp/pickup/6608475?source=rss",
+      "pubDate": "2027-01-01T10:10:03.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -186,12 +194,28 @@
       "pubDate": "2026-12-31T21:00:00.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "あけましておめでとうございます（デジカメinfo）",
+      "link": "https://digicame-info.com/2027/01/post-1981.html",
+      "pubDate": "2026-12-31T15:01:30.000Z"
+    },
+    {
       "category": "科学",
       "group": "ニュース",
       "badgeClass": "badge-science",
       "title": "選手の生体情報を管理 構想が浮上",
       "link": "https://news.yahoo.co.jp/pickup/6608335?source=rss",
       "pubDate": "2026-12-31T10:35:45.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "マップカメラの2026年カメラ販売数トップ10（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/202610-1.html",
+      "pubDate": "2026-12-31T08:59:51.000Z"
     },
     {
       "category": "科学",
@@ -202,12 +226,12 @@
       "pubDate": "2026-12-31T08:54:48.000Z"
     },
     {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "餅による窒息注意 有効な応急手当",
-      "link": "https://news.yahoo.co.jp/pickup/6608277?source=rss",
-      "pubDate": "2026-12-31T02:16:58.000Z"
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "パナソニックが1月23日にイベントを開催、「LUMIX S9 II」発表の可能性あり？（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/123lumix-s9-ii.html",
+      "pubDate": "2026-12-31T05:47:45.000Z"
     },
     {
       "category": "IT",
@@ -234,12 +258,28 @@
       "pubDate": "2026-12-30T12:12:59.000Z"
     },
     {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンは「Z9II」の完成を待たずにEXPEED8を次機種から投入するべき（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z9iiexpeed8.html",
+      "pubDate": "2026-12-30T08:29:36.000Z"
+    },
+    {
       "category": "IT",
       "group": "ニュース",
       "badgeClass": "badge-it",
       "title": "ファンがAIで作る原作の続き 波紋",
       "link": "https://news.yahoo.co.jp/pickup/6608170?source=rss",
       "pubDate": "2026-12-30T06:12:40.000Z"
+    },
+    {
+      "category": "デジカメinfo",
+      "group": "カメラ・ホビー",
+      "badgeClass": "badge-camera",
+      "title": "ニコンのコンパクトZマウントカメラの予想画像と追加情報（デジカメinfo）",
+      "link": "https://digicame-info.com/2026/12/z-853.html",
+      "pubDate": "2026-12-29T01:30:35.000Z"
     }
   ]
 }
