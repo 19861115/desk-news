@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T10:15:41.077Z",
+  "updatedAt": "2027-01-01T10:30:50.118Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "日本海側 3日にかけ積雪急増恐れ",
+      "link": "https://news.yahoo.co.jp/pickup/6608476?source=rss",
+      "pubDate": "2027-01-01T10:18:05.000Z"
+    },
     {
       "category": "科学",
       "group": "ニュース",
@@ -56,14 +64,6 @@
       "title": "TDL 新アトラクションの仕掛けは",
       "link": "https://news.yahoo.co.jp/pickup/6608461?source=rss",
       "pubDate": "2027-01-01T08:02:05.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "日本海側 7日頃まで雪続く恐れ",
-      "link": "https://news.yahoo.co.jp/pickup/6608453?source=rss",
-      "pubDate": "2027-01-01T06:44:05.000Z"
     },
     {
       "category": "IT",
