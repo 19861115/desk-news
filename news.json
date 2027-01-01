@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T11:15:39.258Z",
+  "updatedAt": "2027-01-01T11:30:47.973Z",
   "items": [
+    {
+      "category": "国際",
+      "group": "ニュース",
+      "badgeClass": "badge-world",
+      "title": "ガザ住民を人間の盾に利用か 聴取",
+      "link": "https://news.yahoo.co.jp/pickup/6608483?source=rss",
+      "pubDate": "2027-01-01T11:26:44.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -128,14 +136,6 @@
       "title": "能登地震3年 あなたの感じたこと",
       "link": "https://news.yahoo.co.jp/pickup/6608423?source=rss",
       "pubDate": "2027-01-01T02:06:49.000Z"
-    },
-    {
-      "category": "国際",
-      "group": "ニュース",
-      "badgeClass": "badge-world",
-      "title": "習氏 新年演説で台湾側に呼びかけ",
-      "link": "https://news.yahoo.co.jp/pickup/6608420?source=rss",
-      "pubDate": "2027-01-01T01:31:16.000Z"
     },
     {
       "category": "経済",
