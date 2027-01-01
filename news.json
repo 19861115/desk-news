@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T08:01:00.231Z",
+  "updatedAt": "2027-01-01T08:15:37.386Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "TDL 新アトラクションの仕掛けは",
+      "link": "https://news.yahoo.co.jp/pickup/6608461?source=rss",
+      "pubDate": "2027-01-01T08:02:05.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -104,14 +112,6 @@
       "title": "米のキューバ攻撃 展開は不透明",
       "link": "https://news.yahoo.co.jp/pickup/6608405?source=rss",
       "pubDate": "2026-12-31T23:40:31.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "郵便料金値上げ方針 はがき120円",
-      "link": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
-      "pubDate": "2026-12-31T23:36:33.000Z"
     },
     {
       "category": "国内",
