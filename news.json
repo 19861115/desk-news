@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T05:45:40.540Z",
+  "updatedAt": "2027-01-01T06:00:56.379Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "大雪や強風影響 鉄道フライト情報",
+      "link": "https://news.yahoo.co.jp/pickup/6608450?source=rss",
+      "pubDate": "2027-01-01T05:46:20.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -160,14 +168,6 @@
       "title": "[ITmedia PC USER] 「お客さまの笑顔を見たい」――届かないAIサーバの壁を壊すレノボ・エンタープライズ・ソリューションズ張社長が明かす「3つの強み」",
       "link": "https://www.itmedia.co.jp/pcuser/articles/2701/01/news006.html",
       "pubDate": "2026-12-31T21:00:00.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "国内向けインプレッサ 生産終了へ",
-      "link": "https://news.yahoo.co.jp/pickup/6608391?source=rss",
-      "pubDate": "2026-12-31T15:32:18.000Z"
     },
     {
       "category": "デジカメinfo",
