@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T04:00:59.709Z",
+  "updatedAt": "2027-01-01T04:15:39.050Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "記憶など「おいしさ」を左右 分析",
+      "link": "https://news.yahoo.co.jp/pickup/6608437?source=rss",
+      "pubDate": "2027-01-01T04:09:58.000Z"
+    },
     {
       "category": "国内",
       "group": "ニュース",
@@ -248,14 +256,6 @@
       "title": "ニコンは「Z9II」の完成を待たずにEXPEED8を次機種から投入するべき（デジカメinfo）",
       "link": "https://digicame-info.com/2026/12/z9iiexpeed8.html",
       "pubDate": "2026-12-30T08:29:36.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "永山瑛太に診断 椎骨動脈解離とは",
-      "link": "https://news.yahoo.co.jp/pickup/6608186?source=rss",
-      "pubDate": "2026-12-30T07:55:40.000Z"
     },
     {
       "category": "IT",
