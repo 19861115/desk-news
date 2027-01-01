@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T09:15:43.596Z",
+  "updatedAt": "2027-01-01T09:30:50.704Z",
   "items": [
+    {
+      "category": "科学",
+      "group": "ニュース",
+      "badgeClass": "badge-science",
+      "title": "失敗続いても ロケットに夢託す町",
+      "link": "https://news.yahoo.co.jp/pickup/6608471?source=rss",
+      "pubDate": "2027-01-01T09:28:14.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -232,14 +240,6 @@
       "title": "細断した文書をAIが復元 対策は",
       "link": "https://news.yahoo.co.jp/pickup/6608272?source=rss",
       "pubDate": "2026-12-31T01:21:22.000Z"
-    },
-    {
-      "category": "科学",
-      "group": "ニュース",
-      "badgeClass": "badge-science",
-      "title": "町長が急逝 冬に増える大動脈解離",
-      "link": "https://news.yahoo.co.jp/pickup/6608268?source=rss",
-      "pubDate": "2026-12-31T00:55:49.000Z"
     },
     {
       "category": "IT",
