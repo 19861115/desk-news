@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T11:30:47.973Z",
+  "updatedAt": "2027-01-01T11:45:40.296Z",
   "items": [
+    {
+      "category": "国内",
+      "group": "ニュース",
+      "badgeClass": "badge-domestic",
+      "title": "自由党・小沢氏 党勢拡大を決意",
+      "link": "https://news.yahoo.co.jp/pickup/6608484?source=rss",
+      "pubDate": "2027-01-01T11:35:17.000Z"
+    },
     {
       "category": "国際",
       "group": "ニュース",
@@ -168,14 +176,6 @@
       "title": "逮捕の陸自OB 50人をグループ化",
       "link": "https://news.yahoo.co.jp/pickup/6608400?source=rss",
       "pubDate": "2026-12-31T22:36:19.000Z"
-    },
-    {
-      "category": "国内",
-      "group": "ニュース",
-      "badgeClass": "badge-domestic",
-      "title": "天皇陛下 希望を持って歩める年に",
-      "link": "https://news.yahoo.co.jp/pickup/6608397?source=rss",
-      "pubDate": "2026-12-31T22:18:27.000Z"
     },
     {
       "category": "ITmedia",
