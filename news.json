@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2027-01-01T01:15:38.101Z",
+  "updatedAt": "2027-01-01T01:30:48.765Z",
   "items": [
+    {
+      "category": "経済",
+      "group": "ニュース",
+      "badgeClass": "badge-business",
+      "title": "年賀状の元日配達 3億通下回る",
+      "link": "https://news.yahoo.co.jp/pickup/6608418?source=rss",
+      "pubDate": "2027-01-01T01:24:21.000Z"
+    },
     {
       "category": "経済",
       "group": "ニュース",
@@ -160,14 +168,6 @@
       "title": "カシミールで大規模雪崩 65人死亡",
       "link": "https://news.yahoo.co.jp/pickup/6608378?source=rss",
       "pubDate": "2026-12-31T13:58:06.000Z"
-    },
-    {
-      "category": "経済",
-      "group": "ニュース",
-      "badgeClass": "badge-business",
-      "title": "病院内ユニクロ 想定外のニーズも",
-      "link": "https://news.yahoo.co.jp/pickup/6608372?source=rss",
-      "pubDate": "2026-12-31T13:30:56.000Z"
     },
     {
       "category": "科学",
